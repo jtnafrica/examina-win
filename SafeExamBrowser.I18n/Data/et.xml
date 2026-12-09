@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Text>
     <Entry key="AboutWindow_LicenseInfo">
-        Selle rakenduse puhul kohaldatakse Mozilla avaliku litsentsi versiooni 2.0 tingimusi. Safe Exam Browser kasutab järgmisi raamistikke ja kolmandate osapoolte teeke:
+        Selle rakenduse puhul kohaldatakse Mozilla avaliku litsentsi versiooni 2.0 tingimusi. Elimusmart Examina kasutab järgmisi raamistikke ja kolmandate osapoolte teeke:
     </Entry>
     <Entry key="AboutWindow_Title">
         Versioon &amp; litsentsi teave
@@ -115,7 +115,7 @@
         Võrguautentimine nõutav
     </Entry>
     <Entry key="ErrorDialog_SessionStartMessage">
-        SEB'il ei õnnestunud uut seanssi alustada! Lisateabe saamiseks vaata logifaile.
+        Examina'il ei õnnestunud uut seanssi alustada! Lisateabe saamiseks vaata logifaile.
     </Entry>
     <Entry key="ErrorDialog_SessionStartTitle">
         Seansi alustamise viga
@@ -136,13 +136,13 @@
         Tühista
     </Entry>
     <Entry key="ExamSelectionDialog_Message">
-        Palun valige üks olemasolevatest SEB-serveri eksamitest:
+        Palun valige üks olemasolevatest Examina-serveri eksamitest:
     </Entry>
     <Entry key="ExamSelectionDialog_Select">
         Vali
     </Entry>
     <Entry key="ExamSelectionDialog_Title">
-        SEB-serveri eksamid
+        Examina-serveri eksamid
     </Entry>
     <Entry key="FileSystemDialog_Cancel">
         Tühista
@@ -184,79 +184,79 @@
         Rakendust "%%NAME%%" ei leitud süsteemist. Palun otsi üles kaust, mis sisaldab käivitatavat faili "%%EXECUTABLE%%".
     </Entry>
     <Entry key="LockScreen_ApplicationIntegrityMessage">
-        Kasutate SEB mitteametlikku versiooni! Kasutage kindlasti ametlikku Safe Exam Browser'it. SEB avamiseks sisestage õige avamisparool.
+        Kasutate Examina mitteametlikku versiooni! Kasutage kindlasti ametlikku Elimusmart Examina'it. Examina avamiseks sisestage õige avamisparool.
     </Entry>
     <Entry key="LockScreen_ApplicationSuspensionMessage">
-        Safe Exam Browser on peatatud! SEB avamiseks sisestage õige avamisparool.
+        Elimusmart Examina on peatatud! Examina avamiseks sisestage õige avamisparool.
     </Entry>
     <Entry key="LockScreen_ApplicationsAllowOption">
         Lubage ajutiselt musta nimekirja kantud rakendused. See kehtib ainult hetkel töös olevate juhtude ja seansi kohta!
     </Entry>
     <Entry key="LockScreen_ApplicationsMessage">
-        Allpool loetletud musta nimekirja rakendusi alustati ja neid ei saanud automaatselt lõpetada! SEB avamiseks vali üks saadaolevatest valikutest ja sisesta õige parooli avamine.
+        Allpool loetletud musta nimekirja rakendusi alustati ja neid ei saanud automaatselt lõpetada! Examina avamiseks vali üks saadaolevatest valikutest ja sisesta õige parooli avamine.
     </Entry>
     <Entry key="LockScreen_ApplicationsTerminateOption">
-        Sulge Safe Exam Browser. HOIATUS: andmete salvestamise ega edasiste toimingute tegemise võimalust ei ole, sulgemine käivitatakse kohe!
+        Sulge Elimusmart Examina. HOIATUS: andmete salvestamise ega edasiste toimingute tegemise võimalust ei ole, sulgemine käivitatakse kohe!
     </Entry>
     <Entry key="LockScreen_CursorContinueOption">
         Luba ajutiselt kursori seadistus. See kehtib ainult käimasoleva seansi kohta!
     </Entry>
     <Entry key="LockScreen_CursorMessage">
-        Tuvastati keelatud kursoriseadistus. SEB'i avamiseks vali üks saadaolevatest valikutest ja sisesta õige avamisparool.
+        Tuvastati keelatud kursoriseadistus. Examina'i avamiseks vali üks saadaolevatest valikutest ja sisesta õige avamisparool.
     </Entry>
     <Entry key="LockScreen_CursorTerminateOption">
-        Sulge Safe Exam Browser. HOIATUS: andmete salvestamise ega edasiste toimingute tegemise võimalust ei ole, sulgemine käivitatakse kohe!
+        Sulge Elimusmart Examina. HOIATUS: andmete salvestamise ega edasiste toimingute tegemise võimalust ei ole, sulgemine käivitatakse kohe!
     </Entry>
     <Entry key="LockScreen_DisplayConfigurationContinueOption">
         Luba ajutiselt ekraaniseadistus. See kehtib ainult käimasoleva seansi kohta!
     </Entry>
     <Entry key="LockScreen_DisplayConfigurationMessage">
-        Tuvastati keelatud ekraaniseadistust. SEB'i avamiseks vali üks saadaolevatest valikutest ja sisesta õige avamisparool.
+        Tuvastati keelatud ekraaniseadistust. Examina'i avamiseks vali üks saadaolevatest valikutest ja sisesta õige avamisparool.
     </Entry>
     <Entry key="LockScreen_DisplayConfigurationTerminateOption">
-        Sulge Safe Exam Browser. HOIATUS: andmete salvestamise ega edasiste toimingute tegemise võimalust ei ole, sulgemine käivitatakse kohe!
+        Sulge Elimusmart Examina. HOIATUS: andmete salvestamise ega edasiste toimingute tegemise võimalust ei ole, sulgemine käivitatakse kohe!
     </Entry>
     <Entry key="LockScreen_EaseOfAccessContinueOption">
         Lubada ajutiselt hõlbustusseadistuse kasutamine. See kehtib ainult käimasoleva seansi kohta!
     </Entry>
     <Entry key="LockScreen_EaseOfAccessMessage">
-        Tuvastati Windowsi hõlbustusseadistuse kasutamine. Palun sisesta SEB'i avamiseks õige parool.
+        Tuvastati Windowsi hõlbustusseadistuse kasutamine. Palun sisesta Examina'i avamiseks õige parool.
     </Entry>
     <Entry key="LockScreen_EaseOfAccessTerminateOption">
-        Sulge Safe Exam Browser. HOIATUS: andmete salvestamise ega edasiste toimingute tegemise võimalust ei ole, sulgemine käivitatakse kohe!
+        Sulge Elimusmart Examina. HOIATUS: andmete salvestamise ega edasiste toimingute tegemise võimalust ei ole, sulgemine käivitatakse kohe!
     </Entry>
     <Entry key="LockScreen_RuntimeIntegrityMessage">
-        Safe Exam Browser’i töökindlus on ohustatud! SEB-i lukustuse tühistamiseks sisestage palun õige parool.
+        Elimusmart Examina’i töökindlus on ohustatud! Examina-i lukustuse tühistamiseks sisestage palun õige parool.
     </Entry>
     <Entry key="LockScreen_SessionIntegrityMessage">
-        Viimast seanssi hetkel aktiivse seadistuse või algus-URL-iga ei suletud korrektselt! Palun sisestage SEB'i avamiseks õige parool.
+        Viimast seanssi hetkel aktiivse seadistuse või algus-URL-iga ei suletud korrektselt! Palun sisestage Examina'i avamiseks õige parool.
     </Entry>
     <Entry key="LockScreen_StickyKeysContinueOption">
         Lubab ajutiselt kleepuvate võtmete oleku. See kehtib ainult hetkel käimasoleva seansi kohta!
     </Entry>
     <Entry key="LockScreen_StickyKeysMessage">
-        Avastati kleepuvate võtmete keelatud olek. SEB avamiseks valige üks olemasolevatest võimalustest ja sisestage õige avamisparool.
+        Avastati kleepuvate võtmete keelatud olek. Examina avamiseks valige üks olemasolevatest võimalustest ja sisestage õige avamisparool.
     </Entry>
     <Entry key="LockScreen_StickyKeysTerminateOption">
-        Sulge Safe Exam Browser. HOIATUS: andmete salvestamise ega edasiste toimingute tegemise võimalust ei ole, sulgemine käivitatakse kohe!
+        Sulge Elimusmart Examina. HOIATUS: andmete salvestamise ega edasiste toimingute tegemise võimalust ei ole, sulgemine käivitatakse kohe!
     </Entry>
     <Entry key="LockScreen_Title">
-        SEB ON LUKUSTATUD
+        Examina ON LUKUSTATUD
     </Entry>
     <Entry key="LockScreen_UnlockButton">
         Tee lukust lahti
     </Entry>
     <Entry key="LockScreen_UserSessionContinueOption">
-        Lukusta Safe Exam Browser lahti.
+        Lukusta Elimusmart Examina lahti.
     </Entry>
     <Entry key="LockScreen_UserSessionMessage">
-        Aktiivne kasutaja on muutunud või arvuti on lukustatud! SEB avamiseks valige üks saadaolevatest valikutest ja sisestage õige avamisparool.
+        Aktiivne kasutaja on muutunud või arvuti on lukustatud! Examina avamiseks valige üks saadaolevatest valikutest ja sisestage õige avamisparool.
     </Entry>
     <Entry key="LockScreen_UserSessionTerminateOption">
-        Sulge Safe Exam Browser. HOIATUS: andmete salvestamise ega edasiste toimingute tegemise võimalust ei ole, sulgemine käivitatakse kohe!
+        Sulge Elimusmart Examina. HOIATUS: andmete salvestamise ega edasiste toimingute tegemise võimalust ei ole, sulgemine käivitatakse kohe!
     </Entry>
     <Entry key="LockScreen_UserSwitchMessage">
-        Aktiivne kasutaja on muutunud! SEB avamiseks valige üks olemasolevatest võimalustest ja sisestage õige avamisparool.
+        Aktiivne kasutaja on muutunud! Examina avamiseks valige üks olemasolevatest võimalustest ja sisestage õige avamisparool.
     </Entry>
     <Entry key="LogWindow_AlwaysOnTop">
         Alati peal
@@ -277,7 +277,7 @@
         HOIATUS: Kõik salvestamata rakenduse andmed võivad kaduma minna!
     </Entry>
     <Entry key="MessageBox_ApplicationError">
-        Ilmnes parandamatu viga! Lisateabe saamiseks vaata logifaile. SEB sulgub nüüd... 
+        Ilmnes parandamatu viga! Lisateabe saamiseks vaata logifaile. Examina sulgub nüüd... 
     </Entry>
     <Entry key="MessageBox_ApplicationErrorTitle">
         Rakenduse viga
@@ -313,7 +313,7 @@
         Lehekülg on blokeeritud
     </Entry>
     <Entry key="MessageBox_BrowserQuitUrlConfirmation">
-        Brauserirakendus tuvastas sulgemise URL-i! Kas soovid SEB'i kohe sulgeda?
+        Brauserirakendus tuvastas sulgemise URL-i! Kas soovid Examina'i kohe sulgeda?
     </Entry>
     <Entry key="MessageBox_BrowserQuitUrlConfirmationTitle">
         Tuvastati väljumise URL
@@ -322,13 +322,13 @@
         Tühista
     </Entry>
     <Entry key="MessageBox_ClientConfigurationError">
-        Kohaliku kliendi seadistamine ebaõnnestus! Lisateavet leiad logifailidest. SEB sulgub nüüd ...
+        Kohaliku kliendi seadistamine ebaõnnestus! Lisateavet leiad logifailidest. Examina sulgub nüüd ...
     </Entry>
     <Entry key="MessageBox_ClientConfigurationErrorTitle">
         Seadistusviga
     </Entry>
     <Entry key="MessageBox_ClientConfigurationQuestion">
-        Kliendi seadistus on salvestatud ja seda kasutatakse järgmisel SEB käivitamisel. Kas soovid praegu lõpetada?
+        Kliendi seadistus on salvestatud ja seda kasutatakse järgmisel Examina käivitamisel. Kas soovid praegu lõpetada?
     </Entry>
     <Entry key="MessageBox_ClientConfigurationQuestionTitle">
         Seadistamine oli edukas
@@ -340,7 +340,7 @@
         Allalaadimise viga
     </Entry>
     <Entry key="MessageBox_DisplayConfigurationError">
-        Praegune ekraaniseadistus ei ole lubatud. %%_ALLOWED_COUNT_%% %%_TYPE_%% ekraan(i) on lubatud, kuid tuvastati %%_INTERNAL_COUNT_%% sise- ja %%_EXTERNAL_COUNT_%% välisekraan(i). Lisateabe saamiseks vaadake logifaile. SEB sulgub nüüd ...
+        Praegune ekraaniseadistus ei ole lubatud. %%_ALLOWED_COUNT_%% %%_TYPE_%% ekraan(i) on lubatud, kuid tuvastati %%_INTERNAL_COUNT_%% sise- ja %%_EXTERNAL_COUNT_%% välisekraan(i). Lisateabe saamiseks vaadake logifaile. Examina sulgub nüüd ...
     </Entry>
     <Entry key="MessageBox_DisplayConfigurationErrorTitle">
         Keelatud ekraaniseadistus
@@ -352,7 +352,7 @@
         sisemine või välimine
     </Entry>
     <Entry key="MessageBox_DownloadNotAllowed">
-        Failide allalaadimine ei ole praeguse SEB seadistusega lubatud. Palun anna selles eksami korraldajale teada.
+        Failide allalaadimine ei ole praeguse Examina seadistusega lubatud. Palun anna selles eksami korraldajale teada.
     </Entry>
     <Entry key="MessageBox_DownloadNotAllowedTitle">
         Allalaadimine ei ole lubatud!
@@ -370,19 +370,19 @@
         Vale parool
     </Entry>
     <Entry key="MessageBox_InvalidPasswordError">
-        Sul ei õnnestunud 5 katsega õiget parooli sisestada. SEB sulgub nüüd ...
+        Sul ei õnnestunud 5 katsega õiget parooli sisestada. Examina sulgub nüüd ...
     </Entry>
     <Entry key="MessageBox_InvalidPasswordErrorTitle">
         Vale parool
     </Entry>
     <Entry key="MessageBox_InvalidQuitPassword">
-        SEB'i saab sulgeda ainult õige sulgemisparooli sisestamisega.
+        Examina'i saab sulgeda ainult õige sulgemisparooli sisestamisega.
     </Entry>
     <Entry key="MessageBox_InvalidQuitPasswordTitle">
         Sobimatu sulgemisparool
     </Entry>
     <Entry key="MessageBox_InvalidUnlockPassword">
-        SEB'i saab avada ainult õige parooli sisestamisega.
+        Examina'i saab avada ainult õige parooli sisestamisega.
     </Entry>
     <Entry key="MessageBox_InvalidUnlockPasswordTitle">
         Sobimatu avamisparool
@@ -412,13 +412,13 @@
         Kas laadida uuesti?
     </Entry>
     <Entry key="MessageBox_ProctoringInitializationFailure">
-        Eksamijärelevalve funktsiooni algseadistamine ebaõnnestus (nt ühendusvea tõttu). Lisateabe saamiseks vaadake palun logifaile. SEB sulgeb nüüd süsteemi...
+        Eksamijärelevalve funktsiooni algseadistamine ebaõnnestus (nt ühendusvea tõttu). Lisateabe saamiseks vaadake palun logifaile. Examina sulgeb nüüd süsteemi...
     </Entry>
     <Entry key="MessageBox_ProctoringInitializationFailureTitle">
         Järelevalve algatamise ebaõnnestumine
     </Entry>
     <Entry key="MessageBox_Quit">
-        Kas soovid SEB'ist väljuda?
+        Kas soovid Examina'ist väljuda?
     </Entry>
     <Entry key="MessageBox_QuitTitle">
         Lõpetada?
@@ -430,7 +430,7 @@
         Väljumise viga
     </Entry>
     <Entry key="MessageBox_ReconfigurationDenied">
-        Sul ei ole lubatud SEB'i ümber seadistada.
+        Sul ei ole lubatud Examina'i ümber seadistada.
     </Entry>
     <Entry key="MessageBox_ReconfigurationDeniedTitle">
         Ümberseadistamine keelatud
@@ -442,7 +442,7 @@
         Ümberseadistamise viga
     </Entry>
     <Entry key="MessageBox_RemoteSessionNotAllowed">
-        Süsteem näib töötavat kaugseansil. Valitud seadistus ei luba SEB'i kaugseansis käivitada.
+        Süsteem näib töötavat kaugseansil. Valitud seadistus ei luba Examina'i kaugseansis käivitada.
     </Entry>
     <Entry key="MessageBox_RemoteSessionNotAllowedTitle">
         Tuvastati kaugseanss
@@ -454,13 +454,13 @@
         Sessioon koos ekraaniprotektoriga
     </Entry>
     <Entry key="MessageBox_ServiceUnavailableError">
-        SEB teenuse käivitamine nurjus! SEB lõpetab nüüd tegevuse, kuna teenus on seadistatud kohustuslikuks.
+        Examina teenuse käivitamine nurjus! Examina lõpetab nüüd tegevuse, kuna teenus on seadistatud kohustuslikuks.
     </Entry>
     <Entry key="MessageBox_ServiceUnavailableErrorTitle">
         Teenus ei ole kättesaadav
     </Entry>
     <Entry key="MessageBox_ServiceUnavailableWarning">
-        SEB teenuse käivitamine ebaõnnestus. SEB jätkab käivitamist, kuna teenus on seadistatud valikuliseks.
+        Examina teenuse käivitamine ebaõnnestus. Examina jätkab käivitamist, kuna teenus on seadistatud valikuliseks.
     </Entry>
     <Entry key="MessageBox_ServiceUnavailableWarningTitle">
         Teenus ei ole kättesaadav
@@ -472,28 +472,28 @@
         Seadistuse viga
     </Entry>
     <Entry key="MessageBox_UploadNotAllowed">
-        Failide üleslaadimine ei ole praeguse SEB seadistusega lubatud. Palun anna selles eksami korraldajale teada.
+        Failide üleslaadimine ei ole praeguse Examina seadistusega lubatud. Palun anna selles eksami korraldajale teada.
     </Entry>
     <Entry key="MessageBox_UploadNotAllowedTitle">
         Üleslaadimine ei ole lubatud!
     </Entry>
     <Entry key="MessageBox_VersionRestrictionError">
-        Paigaldatud SEB versiooni %%_VERSION_%% ei saa kasutada, kuna valitud seadistusega on vaja kasutada konkreetset versiooni: %%_REQUIRED_VERSIONS_%%. Palun laadi alla ja installi vajalik versioon ametlikult veebisaidilt (safeexambrowser.org/download) või GitHubi SEB for Windows repositooriumist (github.com/safeexambrowser).
+        Paigaldatud Examina versiooni %%_VERSION_%% ei saa kasutada, kuna valitud seadistusega on vaja kasutada konkreetset versiooni: %%_REQUIRED_VERSIONS_%%. Palun laadi alla ja installi vajalik versioon ametlikult veebisaidilt (safeexambrowser.org/download) või GitHubi Examina for Windows repositooriumist (github.com/safeexambrowser).
     </Entry>
     <Entry key="MessageBox_VersionRestrictionErrorTitle">
-        Sobimatu SEB versioon
+        Sobimatu Examina versioon
     </Entry>
     <Entry key="MessageBox_VersionRestrictionMinimum">
-        SEB %%_VERSION_%% või uuem
+        Examina %%_VERSION_%% või uuem
     </Entry>
     <Entry key="MessageBox_VideoProctoringDisclaimer">
-        Praegust seanssi jälgitakse reaalajas video- ja helivoo abil, mis saadetakse eraldi seadistatud serverisse. Küsi eksamikorraldajalt nende privaatsuspoliitika kohta. SEB ise ei ole ühendatud ühegi jälgimisteenust pakkuva serveriga, eksami korraldaja otsustab, millist jälgimisteenust/serverit kasutada.
+        Praegust seanssi jälgitakse reaalajas video- ja helivoo abil, mis saadetakse eraldi seadistatud serverisse. Küsi eksamikorraldajalt nende privaatsuspoliitika kohta. Examina ise ei ole ühendatud ühegi jälgimisteenust pakkuva serveriga, eksami korraldaja otsustab, millist jälgimisteenust/serverit kasutada.
     </Entry>
     <Entry key="MessageBox_VideoProctoringDisclaimerTitle">
         Kaugkontrolliga seanss
     </Entry>
     <Entry key="MessageBox_VirtualMachineNotAllowed">
-        See arvuti tundub olevat virtuaalmasin. Valitud seadistus ei luba SEB'i virtuaalmasinas käivitada.
+        See arvuti tundub olevat virtuaalmasin. Valitud seadistus ei luba Examina'i virtuaalmasinas käivitada.
     </Entry>
     <Entry key="MessageBox_VirtualMachineNotAllowedTitle">
         Tuvastati virtuaalne masin
@@ -502,13 +502,13 @@
         Jah
     </Entry>
     <Entry key="MessageBox_ZoomNotSupported">
-        Valitud seadistus nõuab Zoomi kaugkontrolli, mida SEB versioon ei toeta. Palun laadi alla ja installi eksamikorraldaja poolt määratud SEB versioon. Vastavalt litsentsitingimustele on Zoom kaugkontroll kättesaadav ainult SEB Alliance'i liikmetele. Lisateavet leiate aadressilt https://safeexambrowser.org/alliance.
+        Valitud seadistus nõuab Zoomi kaugkontrolli, mida Examina versioon ei toeta. Palun laadi alla ja installi eksamikorraldaja poolt määratud Examina versioon. Vastavalt litsentsitingimustele on Zoom kaugkontroll kättesaadav ainult Examina Alliance'i liikmetele. Lisateavet leiate aadressilt https://safeexambrowser.org/alliance.
     </Entry>
     <Entry key="MessageBox_ZoomNotSupportedTitle">
         Nõutav Zoomi kaugkontroll
     </Entry>
     <Entry key="Notification_AboutTooltip">
-        Teave SEB kohta
+        Teave Examina kohta
     </Entry>
     <Entry key="Notification_LogTooltip">
         Rakenduse logi
@@ -541,7 +541,7 @@
         Lõikepuhvri sulgemine
     </Entry>
     <Entry key="OperationStatus_FinalizeServer">
-        SEB-serveri sulgemine
+        Examina-serveri sulgemine
     </Entry>
     <Entry key="OperationStatus_FinalizeServiceSession">
         Teenuseseansi lõpetamine
@@ -574,7 +574,7 @@
         Käitusaja ühenduse käivitamine
     </Entry>
     <Entry key="OperationStatus_InitializeServer">
-        SEB-serveri käivitamine
+        Examina-serveri käivitamine
     </Entry>
     <Entry key="OperationStatus_InitializeServiceSession">
         Teenuse seansi käivitamine
@@ -694,7 +694,7 @@
         Parool nõutav
     </Entry>
     <Entry key="PasswordDialog_QuitPasswordRequired">
-        Palun sisestage SEB sulgemiseks sulgemisparool:
+        Palun sisestage Examina sulgemiseks sulgemisparool:
     </Entry>
     <Entry key="PasswordDialog_QuitPasswordRequiredTitle">
         Parool nõutav
@@ -736,7 +736,7 @@
         Ekraani kontrollimise lõpuleviimine
     </Entry>
     <Entry key="RuntimeWindow_ApplicationRunning">
-        SEB töötab.
+        Examina töötab.
     </Entry>
     <Entry key="ServerFailureDialog_Abort">
         Katkesta
@@ -745,13 +745,13 @@
         Varukoopia
     </Entry>
     <Entry key="ServerFailureDialog_Message">
-        SEB serveriga suhtlemisel ilmnes tõrge.
+        Examina serveriga suhtlemisel ilmnes tõrge.
     </Entry>
     <Entry key="ServerFailureDialog_Retry">
         Proovi uuesti
     </Entry>
     <Entry key="ServerFailureDialog_Title">
-        SEB-serveri viga
+        Examina-serveri viga
     </Entry>
     <Entry key="Shell_QuitButton">
         Seansi lõpetamine

@@ -139,7 +139,7 @@
     <value>The processes below are running, they need to be closed before starting the exam. Do you want to close those processes now (this may lead to loss of data!)? Otherwise SEB will quit and you can close those applications yourself before trying to start the exam again.</value>
   </data>
   <data name="confirmQuitting" xml:space="preserve">
-    <value>Quit Safe Exam Browser</value>
+    <value>Quit Elimusmart Examina</value>
   </data>
   <data name="confirmQuittingQuestion" xml:space="preserve">
     <value>Are you sure you want to quit SEB?</value>

@@ -1,7 +1,7 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <Text>
     <Entry key="AboutWindow_LicenseInfo">
-        This application is subject to the terms of the Mozilla Public License, version 2.0. Safe Exam Browser uses the following frameworks and third-party libraries:
+        This application is subject to the terms of the Mozilla Public License, version 2.0. Elimusmart Examina uses the following frameworks and third-party libraries:
     </Entry>
     <Entry key="AboutWindow_Title">
         Version &amp; License Information
@@ -115,7 +115,7 @@
         Network Authentication Required
     </Entry>
     <Entry key="ErrorDialog_CrashMessage">
-        SEB appears to have crashed in a previous session. Please consult the log files for more information.
+        Examina appears to have crashed in a previous session. Please consult the log files for more information.
     </Entry>
     <Entry key="ErrorDialog_CrashTitle">
         Error In Previous Session
@@ -130,7 +130,7 @@
         Send Logs via E-Mail
     </Entry>
     <Entry key="ErrorDialog_SessionStartMessage">
-        SEB failed to start a new session! Please consult the log files for more information.
+        Examina failed to start a new session! Please consult the log files for more information.
     </Entry>
     <Entry key="ErrorDialog_SessionStartTitle">
         Session Start Error
@@ -151,13 +151,13 @@
         Cancel
     </Entry>
     <Entry key="ExamSelectionDialog_Message">
-        Please select one of the available SEB-Server exams:
+        Please select one of the available Examina-Server exams:
     </Entry>
     <Entry key="ExamSelectionDialog_Select">
         Select
     </Entry>
     <Entry key="ExamSelectionDialog_Title">
-        SEB-Server Exams
+        Examina-Server Exams
     </Entry>
     <Entry key="FileSystemDialog_Cancel">
         Cancel
@@ -199,79 +199,79 @@
         Application "%%NAME%%" could not be found on the system! Please locate the folder containing the main executable "%%EXECUTABLE%%".
     </Entry>
     <Entry key="LockScreen_ApplicationIntegrityMessage">
-        You are using an unofficial SEB version! Please make sure to use an official Safe Exam Browser. In order to unlock SEB, please enter the correct unlock password.
+        You are using an unofficial Examina version! Please make sure to use an official Elimusmart Examina. In order to unlock Examina, please enter the correct unlock password.
     </Entry>
     <Entry key="LockScreen_ApplicationSuspensionMessage">
-        Safe Exam Browser has been suspended! In order to unlock SEB, please enter the correct unlock password.
+        Elimusmart Examina has been suspended! In order to unlock Examina, please enter the correct unlock password.
     </Entry>
     <Entry key="LockScreen_ApplicationsAllowOption">
         Temporarily allow the blacklisted applications. This applies only to the currently running instances and session!
     </Entry>
     <Entry key="LockScreen_ApplicationsMessage">
-        The blacklisted applications listed below were started and could not be automatically terminated! In order to unlock SEB, please select one of the available options and enter the correct unlock password.
+        The blacklisted applications listed below were started and could not be automatically terminated! In order to unlock Examina, please select one of the available options and enter the correct unlock password.
     </Entry>
     <Entry key="LockScreen_ApplicationsTerminateOption">
-        Terminate Safe Exam Browser. WARNING: There will be no possibility to save data or perform any further actions, the shutdown will be initiated immediately!
+        Terminate Elimusmart Examina. WARNING: There will be no possibility to save data or perform any further actions, the shutdown will be initiated immediately!
     </Entry>
     <Entry key="LockScreen_CursorContinueOption">
         Temporarily allow the cursor configuration. This applies only to the currently running session!
     </Entry>
     <Entry key="LockScreen_CursorMessage">
-        A prohibited cursor configuration has been detected. In order to unlock SEB, please select one of the available options and enter the correct unlock password.
+        A prohibited cursor configuration has been detected. In order to unlock Examina, please select one of the available options and enter the correct unlock password.
     </Entry>
     <Entry key="LockScreen_CursorTerminateOption">
-        Terminate Safe Exam Browser. WARNING: There will be no possibility to save data or perform any further actions, the shutdown will be initiated immediately!
+        Terminate Elimusmart Examina. WARNING: There will be no possibility to save data or perform any further actions, the shutdown will be initiated immediately!
     </Entry>
     <Entry key="LockScreen_DisplayConfigurationContinueOption">
         Temporarily allow the display configuration. This applies only to the currently running session!
     </Entry>
     <Entry key="LockScreen_DisplayConfigurationMessage">
-        A prohibited display configuration has been detected. In order to unlock SEB, please select one of the available options and enter the correct unlock password.
+        A prohibited display configuration has been detected. In order to unlock Examina, please select one of the available options and enter the correct unlock password.
     </Entry>
     <Entry key="LockScreen_DisplayConfigurationTerminateOption">
-        Terminate Safe Exam Browser. WARNING: There will be no possibility to save data or perform any further actions, the shutdown will be initiated immediately!
+        Terminate Elimusmart Examina. WARNING: There will be no possibility to save data or perform any further actions, the shutdown will be initiated immediately!
     </Entry>
     <Entry key="LockScreen_EaseOfAccessContinueOption">
         Temporarily allow the ease of access configuration. This applies only to the currently running session!
     </Entry>
     <Entry key="LockScreen_EaseOfAccessMessage">
-        A prohibited ease of access configuration for the Windows Security Screen has been detected. In order to unlock SEB, please select one of the available options and enter the correct unlock password.
+        A prohibited ease of access configuration for the Windows Security Screen has been detected. In order to unlock Examina, please select one of the available options and enter the correct unlock password.
     </Entry>
     <Entry key="LockScreen_EaseOfAccessTerminateOption">
-        Terminate Safe Exam Browser. WARNING: There will be no possibility to save data or perform any further actions, the shutdown will be initiated immediately!
+        Terminate Elimusmart Examina. WARNING: There will be no possibility to save data or perform any further actions, the shutdown will be initiated immediately!
     </Entry>
     <Entry key="LockScreen_RuntimeIntegrityMessage">
-        The runtime integrity of Safe Exam Browser has been compromised! In order to unlock SEB, please enter the correct unlock password.
+        The runtime integrity of Elimusmart Examina has been compromised! In order to unlock Examina, please enter the correct unlock password.
     </Entry>
     <Entry key="LockScreen_SessionIntegrityMessage">
-        The last session with the currently active configuration or start URL was not terminated properly! Please enter the correct password to unlock SEB.
+        The last session with the currently active configuration or start URL was not terminated properly! Please enter the correct password to unlock Examina.
     </Entry>
     <Entry key="LockScreen_StickyKeysContinueOption">
         Temporarily allow the state of the sticky keys. This applies only to the currently running session!
     </Entry>
     <Entry key="LockScreen_StickyKeysMessage">
-        A prohibited state of the sticky keys has been detected. In order to unlock SEB, please select one of the available options and enter the correct unlock password.
+        A prohibited state of the sticky keys has been detected. In order to unlock Examina, please select one of the available options and enter the correct unlock password.
     </Entry>
     <Entry key="LockScreen_StickyKeysTerminateOption">
-        Terminate Safe Exam Browser. WARNING: There will be no possibility to save data or perform any further actions, the shutdown will be initiated immediately!
+        Terminate Elimusmart Examina. WARNING: There will be no possibility to save data or perform any further actions, the shutdown will be initiated immediately!
     </Entry>
     <Entry key="LockScreen_Title">
-        SEB LOCKED
+        Examina LOCKED
     </Entry>
     <Entry key="LockScreen_UnlockButton">
         Unlock
     </Entry>
     <Entry key="LockScreen_UserSessionContinueOption">
-        Unlock Safe Exam Browser.
+        Unlock Elimusmart Examina.
     </Entry>
     <Entry key="LockScreen_UserSessionMessage">
-        The active user has changed or the computer has been locked! In order to unlock SEB, please select one of the available options and enter the correct unlock password.
+        The active user has changed or the computer has been locked! In order to unlock Examina, please select one of the available options and enter the correct unlock password.
     </Entry>
     <Entry key="LockScreen_UserSessionTerminateOption">
-        Terminate Safe Exam Browser. WARNING: There will be no possibility to save data or perform any further actions, the shutdown will be initiated immediately!
+        Terminate Elimusmart Examina. WARNING: There will be no possibility to save data or perform any further actions, the shutdown will be initiated immediately!
     </Entry>
     <Entry key="LockScreen_UserSwitchMessage">
-        The active user has changed! In order to unlock SEB, please select one of the available options and enter the correct unlock password.
+        The active user has changed! In order to unlock Examina, please select one of the available options and enter the correct unlock password.
     </Entry>
     <Entry key="LogWindow_AlwaysOnTop">
         Always on top
@@ -292,7 +292,7 @@
         WARNING: Any unsaved application data might be lost!
     </Entry>
     <Entry key="MessageBox_ApplicationError">
-        An unrecoverable error has occurred! Please consult the log files for more information. SEB will now shut down...
+        An unrecoverable error has occurred! Please consult the log files for more information. Examina will now shut down...
     </Entry>
     <Entry key="MessageBox_ApplicationErrorTitle">
         Application Error
@@ -328,7 +328,7 @@
         Page Blocked
     </Entry>
     <Entry key="MessageBox_BrowserQuitUrlConfirmation">
-        The browser application has detected a quit URL! Would you like to terminate SEB now?
+        The browser application has detected a quit URL! Would you like to terminate Examina now?
     </Entry>
     <Entry key="MessageBox_BrowserQuitUrlConfirmationTitle">
         Quit URL Detected
@@ -337,13 +337,13 @@
         Cancel
     </Entry>
     <Entry key="MessageBox_ClientConfigurationError">
-        The local client configuration has failed! Please consult the log files for more information. SEB will now shut down...
+        The local client configuration has failed! Please consult the log files for more information. Examina will now shut down...
     </Entry>
     <Entry key="MessageBox_ClientConfigurationErrorTitle">
         Configuration Error
     </Entry>
     <Entry key="MessageBox_ClientConfigurationQuestion">
-        The client configuration has been saved and will be used when you start SEB the next time. Do you want to quit for now?
+        The client configuration has been saved and will be used when you start Examina the next time. Do you want to quit for now?
     </Entry>
     <Entry key="MessageBox_ClientConfigurationQuestionTitle">
         Configuration Successful
@@ -355,7 +355,7 @@
         Download Error
     </Entry>
     <Entry key="MessageBox_DisplayConfigurationError">
-        The active display configuration is not permitted. %%_ALLOWED_COUNT_%% %%_TYPE_%% display(s) are allowed, but %%_INTERNAL_COUNT_%% internal and %%_EXTERNAL_COUNT_%% external display(s) were detected. Please consult the log files for more information. SEB will now shut down...
+        The active display configuration is not permitted. %%_ALLOWED_COUNT_%% %%_TYPE_%% display(s) are allowed, but %%_INTERNAL_COUNT_%% internal and %%_EXTERNAL_COUNT_%% external display(s) were detected. Please consult the log files for more information. Examina will now shut down...
     </Entry>
     <Entry key="MessageBox_DisplayConfigurationErrorTitle">
         Prohibited Display Configuration
@@ -367,7 +367,7 @@
         internal or external
     </Entry>
     <Entry key="MessageBox_DownloadNotAllowed">
-        Downloading files is not allowed in the current SEB settings. Please report this to your exam provider.
+        Downloading files is not allowed in the current Examina settings. Please report this to your exam provider.
     </Entry>
     <Entry key="MessageBox_DownloadNotAllowedTitle">
         Downloading Not Allowed!
@@ -385,19 +385,19 @@
         Invalid Password
     </Entry>
     <Entry key="MessageBox_InvalidPasswordError">
-        You failed to enter the correct password within 5 attempts. SEB will now terminate...
+        You failed to enter the correct password within 5 attempts. Examina will now terminate...
     </Entry>
     <Entry key="MessageBox_InvalidPasswordErrorTitle">
         Invalid Password
     </Entry>
     <Entry key="MessageBox_InvalidQuitPassword">
-        SEB can only be terminated by entering the correct quit password.
+        Examina can only be terminated by entering the correct quit password.
     </Entry>
     <Entry key="MessageBox_InvalidQuitPasswordTitle">
         Invalid Quit Password
     </Entry>
     <Entry key="MessageBox_InvalidUnlockPassword">
-        SEB can only be unlocked by entering the correct password.
+        Examina can only be unlocked by entering the correct password.
     </Entry>
     <Entry key="MessageBox_InvalidUnlockPasswordTitle">
         Invalid Unlock Password
@@ -427,13 +427,13 @@
         Reload?
     </Entry>
     <Entry key="MessageBox_ProctoringInitializationFailure">
-        The initialization of the proctoring functionality has failed (e.g. due to a connection error). Please consult the log files for more information. SEB will now shut down...
+        The initialization of the proctoring functionality has failed (e.g. due to a connection error). Please consult the log files for more information. Examina will now shut down...
     </Entry>
     <Entry key="MessageBox_ProctoringInitializationFailureTitle">
         Proctoring Initialization Failure
     </Entry>
     <Entry key="MessageBox_Quit">
-        Do you want to quit SEB?
+        Do you want to quit Examina?
     </Entry>
     <Entry key="MessageBox_QuitTitle">
         Quit?
@@ -445,7 +445,7 @@
         Quit Error
     </Entry>
     <Entry key="MessageBox_ReconfigurationDenied">
-        You are not allowed to reconfigure SEB.
+        You are not allowed to reconfigure Examina.
     </Entry>
     <Entry key="MessageBox_ReconfigurationDeniedTitle">
         Reconfiguration Denied
@@ -457,7 +457,7 @@
         Reconfiguration Error
     </Entry>
     <Entry key="MessageBox_RemoteSessionNotAllowed">
-        The system appears to be running in a remote session. The selected configuration does not allow SEB to be run in a remote session.
+        The system appears to be running in a remote session. The selected configuration does not allow Examina to be run in a remote session.
     </Entry>
     <Entry key="MessageBox_RemoteSessionNotAllowedTitle">
         Remote Session Detected
@@ -469,13 +469,13 @@
         Session with Screen Proctoring
     </Entry>
     <Entry key="MessageBox_ServiceUnavailableError">
-        Failed to initialize the SEB service! SEB will now terminate since the service is configured to be mandatory.
+        Failed to initialize the Examina service! Examina will now terminate since the service is configured to be mandatory.
     </Entry>
     <Entry key="MessageBox_ServiceUnavailableErrorTitle">
         Service Unavailable
     </Entry>
     <Entry key="MessageBox_ServiceUnavailableWarning">
-        Failed to initialize the SEB service. SEB will continue initialization since the service is configured to be optional.
+        Failed to initialize the Examina service. Examina will continue initialization since the service is configured to be optional.
     </Entry>
     <Entry key="MessageBox_ServiceUnavailableWarningTitle">
         Service Unavailable
@@ -487,7 +487,7 @@
         Configuration Error
     </Entry>
     <Entry key="MessageBox_UploadNotAllowed">
-        Uploading files is not allowed in the current SEB settings. Please report this to your exam provider.
+        Uploading files is not allowed in the current Examina settings. Please report this to your exam provider.
     </Entry>
     <Entry key="MessageBox_UploadNotAllowedTitle">
         Uploading Not Allowed!
@@ -505,22 +505,22 @@
         No Internet Connection
     </Entry>
     <Entry key="MessageBox_VersionRestrictionError">
-        The installed SEB version %%_VERSION_%% cannot be used as the selected configuration requires to use a specific version:%%_REQUIRED_VERSIONS_%%Please download and install the required version from the official website (safeexambrowser.org/download) or from the repository of SEB for Windows on GitHub (github.com/safeexambrowser).
+        The installed Examina version %%_VERSION_%% cannot be used as the selected configuration requires to use a specific version:%%_REQUIRED_VERSIONS_%%Please download and install the required version from the official website (safeexambrowser.org/download) or from the repository of Examina for Windows on GitHub (github.com/safeexambrowser).
     </Entry>
     <Entry key="MessageBox_VersionRestrictionErrorTitle">
-        Invalid SEB Version
+        Invalid Examina Version
     </Entry>
     <Entry key="MessageBox_VersionRestrictionMinimum">
-        SEB %%_VERSION_%% or newer
+        Examina %%_VERSION_%% or newer
     </Entry>
     <Entry key="MessageBox_VideoProctoringDisclaimer">
-        The current session will be remote proctored using a live video and audio stream, which is sent to an individually configured server. Ask your examinator about their privacy policy. SEB itself doesn't connect to any centralized SEB proctoring server, your exam provider decides which proctoring service/server to use.
+        The current session will be remote proctored using a live video and audio stream, which is sent to an individually configured server. Ask your examinator about their privacy policy. Examina itself doesn't connect to any centralized Examina proctoring server, your exam provider decides which proctoring service/server to use.
     </Entry>
     <Entry key="MessageBox_VideoProctoringDisclaimerTitle">
         Session with Remote Proctoring
     </Entry>
     <Entry key="MessageBox_VirtualMachineNotAllowed">
-        This computer appears to be a virtual machine. The selected configuration does not allow SEB to be run in a virtual machine.
+        This computer appears to be a virtual machine. The selected configuration does not allow Examina to be run in a virtual machine.
     </Entry>
     <Entry key="MessageBox_VirtualMachineNotAllowedTitle">
         Virtual Machine Detected
@@ -529,13 +529,13 @@
         Yes
     </Entry>
     <Entry key="MessageBox_ZoomNotSupported">
-        The selected configuration requires remote proctoring with Zoom, which this SEB version does not support. Please download and install the SEB version specified by your exam organizer. Due to licensing issues, remote proctoring with Zoom is only available for SEB Alliance members. Please refer to https://safeexambrowser.org/alliance for more information.
+        The selected configuration requires remote proctoring with Zoom, which this Examina version does not support. Please download and install the Examina version specified by your exam organizer. Due to licensing issues, remote proctoring with Zoom is only available for Examina Alliance members. Please refer to https://safeexambrowser.org/alliance for more information.
     </Entry>
     <Entry key="MessageBox_ZoomNotSupportedTitle">
         Zoom Proctoring Required
     </Entry>
     <Entry key="Notification_AboutTooltip">
-        Information about SEB
+        Information about Examina
     </Entry>
     <Entry key="Notification_LogTooltip">
         Application Log
@@ -559,7 +559,7 @@
         Raise hand
     </Entry>
     <Entry key="Notification_VerificatorTooltip">
-        Show QR code for SEB Verificator App
+        Show QR code for Examina Verificator App
     </Entry>
     <Entry key="OperationStatus_CloseRuntimeConnection">
         Closing runtime connection
@@ -571,7 +571,7 @@
         Finalizing clipboard
     </Entry>
     <Entry key="OperationStatus_FinalizeServer">
-        Finalizing SEB-Server
+        Finalizing Examina-Server
     </Entry>
     <Entry key="OperationStatus_FinalizeServiceSession">
         Finalizing service session
@@ -604,7 +604,7 @@
         Initializing runtime connection
     </Entry>
     <Entry key="OperationStatus_InitializeServer">
-        Initializing SEB-Server
+        Initializing Examina-Server
     </Entry>
     <Entry key="OperationStatus_InitializeServiceSession">
         Initializing service session
@@ -724,7 +724,7 @@
         Password Required
     </Entry>
     <Entry key="PasswordDialog_QuitPasswordRequired">
-        Please enter the quit password in order to terminate SEB:
+        Please enter the quit password in order to terminate Examina:
     </Entry>
     <Entry key="PasswordDialog_QuitPasswordRequiredTitle">
         Password Required
@@ -766,7 +766,7 @@
         Screen Proctoring Finalization
     </Entry>
     <Entry key="RuntimeWindow_ApplicationRunning">
-        SEB is running.
+        Examina is running.
     </Entry>
     <Entry key="ServerFailureDialog_Abort">
         Abort
@@ -775,13 +775,13 @@
         Fallback
     </Entry>
     <Entry key="ServerFailureDialog_Message">
-        An error occurred while trying to communicate with the SEB server.
+        An error occurred while trying to communicate with the Examina server.
     </Entry>
     <Entry key="ServerFailureDialog_Retry">
         Retry
     </Entry>
     <Entry key="ServerFailureDialog_Title">
-        SEB-Server Error
+        Examina-Server Error
     </Entry>
     <Entry key="Shell_QuitButton">
         Terminate Session
