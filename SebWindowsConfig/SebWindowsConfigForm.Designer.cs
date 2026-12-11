@@ -6341,7 +6341,7 @@ namespace SebWindowsConfig
 			this.MaximizeBox = false;
 			this.Name = "SebWindowsConfigForm";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-			this.Text = "SEB Windows Configuration Editor";
+			this.Text = "Examina Configuration Editor";
 			this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.SebWindowsConfigForm_FormClosing);
 			this.Load += new System.EventHandler(this.SebWindowsConfigForm_Load);
 			this.DragDrop += new System.Windows.Forms.DragEventHandler(this.SebWindowsConfigForm_DragDrop);
