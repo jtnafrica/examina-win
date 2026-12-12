@@ -1,4 +1,4 @@
-namespace SebWindowsConfig
+﻿namespace SebWindowsConfig
 {
 	partial class SebWindowsConfigForm
     {
@@ -553,12 +553,12 @@ namespace SebWindowsConfig
 			// openFileDialogSebConfigFile
 			// 
 			this.openFileDialogSebConfigFile.DefaultExt = "seb";
-			this.openFileDialogSebConfigFile.Title = "Open SEB config file";
+			this.openFileDialogSebConfigFile.Title = "Open Examina config file";
 			// 
 			// saveFileDialogSebConfigFile
 			// 
 			this.saveFileDialogSebConfigFile.DefaultExt = "seb";
-			this.saveFileDialogSebConfigFile.Title = "Save SEB config file";
+			this.saveFileDialogSebConfigFile.Title = "Save Examina config file";
 			// 
 			// imageListTabIcons
 			// 
@@ -629,7 +629,7 @@ namespace SebWindowsConfig
 			this.groupBoxFunctionKeys.TabIndex = 41;
 			this.groupBoxFunctionKeys.TabStop = false;
 			this.groupBoxFunctionKeys.Text = "Function Keys";
-			this.toolTip1.SetToolTip(this.groupBoxFunctionKeys, "Enable or block function keys. This doesn\'t have any effect on the SEB exit seque" +
+			this.toolTip1.SetToolTip(this.groupBoxFunctionKeys, "Enable or block function keys. This doesn\'t have any effect on the Examina exit seque" +
         "nce. Depending on specific keyboards some function keys cannot be blocked.");
 			// 
 			// checkBoxEnableF1
@@ -995,7 +995,7 @@ namespace SebWindowsConfig
 			this.groupBoxInsideSeb.Size = new System.Drawing.Size(305, 264);
 			this.groupBoxInsideSeb.TabIndex = 25;
 			this.groupBoxInsideSeb.TabStop = false;
-			this.groupBoxInsideSeb.Text = "While running SEB";
+			this.groupBoxInsideSeb.Text = "While running Examina";
 			// 
 			// checkBoxEnableFindPrinter
 			// 
@@ -1019,7 +1019,7 @@ namespace SebWindowsConfig
 			this.checkBoxSetVmwareConfiguration.TabIndex = 77;
 			this.checkBoxSetVmwareConfiguration.Text = "Set VMware configuration";
 			this.toolTip1.SetToolTip(this.checkBoxSetVmwareConfiguration, "Determines whether the configuration value for VMware Client Shade will be set by" +
-        " SEB.");
+        " Examina.");
 			this.checkBoxSetVmwareConfiguration.UseVisualStyleBackColor = true;
 			this.checkBoxSetVmwareConfiguration.CheckedChanged += new System.EventHandler(this.checkBoxSetVmwareConfiguration_CheckedChanged);
 			// 
@@ -1191,7 +1191,7 @@ namespace SebWindowsConfig
 			this.checkBoxAllowStickyKeys.TabIndex = 113;
 			this.checkBoxAllowStickyKeys.Text = "Allow to use sticky keys (Win)";
 			this.toolTip1.SetToolTip(this.checkBoxAllowStickyKeys, "Indicates whether the sticky keys accessibility feature of the operating system m" +
-        "ay be used while SEB is running.");
+        "ay be used while Examina is running.");
 			this.checkBoxAllowStickyKeys.UseVisualStyleBackColor = true;
 			this.checkBoxAllowStickyKeys.CheckedChanged += new System.EventHandler(this.checkBoxAllowStickyKeys_CheckedChanged);
 			// 
@@ -1239,7 +1239,7 @@ namespace SebWindowsConfig
 			this.label33.Size = new System.Drawing.Size(598, 28);
 			this.label33.TabIndex = 9;
 			this.label33.Text = "Continuously clears the content of the system clipboard and enables an isolated c" +
-    "lipboard only working within the browser application of SEB.";
+    "lipboard only working within the browser application of Examina.";
 			// 
 			// label32
 			// 
@@ -1268,7 +1268,7 @@ namespace SebWindowsConfig
 			this.radioButtonClipboardPolicyIsolated.Size = new System.Drawing.Size(78, 17);
 			this.radioButtonClipboardPolicyIsolated.TabIndex = 6;
 			this.radioButtonClipboardPolicyIsolated.TabStop = true;
-			this.radioButtonClipboardPolicyIsolated.Text = "SEB Only";
+			this.radioButtonClipboardPolicyIsolated.Text = "Examina Only";
 			this.radioButtonClipboardPolicyIsolated.UseVisualStyleBackColor = true;
 			this.radioButtonClipboardPolicyIsolated.CheckedChanged += new System.EventHandler(this.radioButtonClipboardPolicyIsolated_CheckedChanged);
 			// 
@@ -1327,8 +1327,8 @@ namespace SebWindowsConfig
 			this.label30.Name = "label30";
 			this.label30.Size = new System.Drawing.Size(515, 31);
 			this.label30.TabIndex = 2;
-			this.label30.Text = "Please enter one restriction per line, e.g. \"Win.3.4.min\" to allow all SEB for Wi" +
-    "ndows versions starting with 3.4 or newer, or \"Win.3.5.0.544\" to only allow SEB " +
+			this.label30.Text = "Please enter one restriction per line, e.g. \"Win.3.4.min\" to allow all Examina for Wi" +
+    "ndows versions starting with 3.4 or newer, or \"Win.3.5.0.544\" to only allow Examina " +
     "for Windows version 3.5.0.544.";
 			// 
 			// label29
@@ -1347,7 +1347,7 @@ namespace SebWindowsConfig
 			this.label28.Name = "label28";
 			this.label28.Size = new System.Drawing.Size(514, 29);
 			this.label28.TabIndex = 0;
-			this.label28.Text = "Allows to specify one or more specific SEB version(s) which are required in order" +
+			this.label28.Text = "Allows to specify one or more specific Examina version(s) which are required in order" +
     " to be able to use this configuration. A version restriction needs to have the f" +
     "ollowing format in order to be valid:";
 			// 
@@ -1388,7 +1388,7 @@ namespace SebWindowsConfig
 			this.groupBoxSebService.Size = new System.Drawing.Size(540, 212);
 			this.groupBoxSebService.TabIndex = 106;
 			this.groupBoxSebService.TabStop = false;
-			this.groupBoxSebService.Text = "SEB Service (Win)";
+			this.groupBoxSebService.Text = "Examina Service (Win)";
 			// 
 			// checkBoxSebServiceIgnore
 			// 
@@ -1397,7 +1397,7 @@ namespace SebWindowsConfig
 			this.checkBoxSebServiceIgnore.Name = "checkBoxSebServiceIgnore";
 			this.checkBoxSebServiceIgnore.Size = new System.Drawing.Size(179, 17);
 			this.checkBoxSebServiceIgnore.TabIndex = 104;
-			this.checkBoxSebServiceIgnore.Text = "Enable SEB Service Component";
+			this.checkBoxSebServiceIgnore.Text = "Enable Examina Service Component";
 			this.checkBoxSebServiceIgnore.UseVisualStyleBackColor = true;
 			this.checkBoxSebServiceIgnore.CheckedChanged += new System.EventHandler(this.checkBoxSebServiceIgnore_CheckedChanged);
 			// 
@@ -1419,7 +1419,7 @@ namespace SebWindowsConfig
 			this.checkBoxAllowWindowsUpdate.Name = "checkBoxAllowWindowsUpdate";
 			this.checkBoxAllowWindowsUpdate.Size = new System.Drawing.Size(265, 17);
 			this.checkBoxAllowWindowsUpdate.TabIndex = 103;
-			this.checkBoxAllowWindowsUpdate.Text = "Allow Windows Update to run while SEB is running";
+			this.checkBoxAllowWindowsUpdate.Text = "Allow Windows Update to run while Examina is running";
 			this.checkBoxAllowWindowsUpdate.UseVisualStyleBackColor = true;
 			this.checkBoxAllowWindowsUpdate.CheckedChanged += new System.EventHandler(this.checkBoxAllowWindowsUpdate_CheckedChanged);
 			// 
@@ -1441,7 +1441,7 @@ namespace SebWindowsConfig
 			this.listBoxSebServicePolicy.Name = "listBoxSebServicePolicy";
 			this.listBoxSebServicePolicy.Size = new System.Drawing.Size(512, 43);
 			this.listBoxSebServicePolicy.TabIndex = 0;
-			this.toolTip1.SetToolTip(this.listBoxSebServicePolicy, "Policy that applies when an exam client doesn\'t have the SEB Service running.");
+			this.toolTip1.SetToolTip(this.listBoxSebServicePolicy, "Policy that applies when an exam client doesn\'t have the Examina Service running.");
 			this.listBoxSebServicePolicy.SelectedIndexChanged += new System.EventHandler(this.listBoxSebServicePolicy_SelectedIndexChanged);
 			// 
 			// labelSebServicePolicy
@@ -1452,7 +1452,7 @@ namespace SebWindowsConfig
 			this.labelSebServicePolicy.Name = "labelSebServicePolicy";
 			this.labelSebServicePolicy.Size = new System.Drawing.Size(101, 13);
 			this.labelSebServicePolicy.TabIndex = 75;
-			this.labelSebServicePolicy.Text = "SEB Service Policy:";
+			this.labelSebServicePolicy.Text = "Examina Service Policy:";
 			// 
 			// checkBoxAllowScreenSharing
 			// 
@@ -1575,7 +1575,7 @@ namespace SebWindowsConfig
 			this.comboBoxMinMacOSVersion.Name = "comboBoxMinMacOSVersion";
 			this.comboBoxMinMacOSVersion.Size = new System.Drawing.Size(328, 21);
 			this.comboBoxMinMacOSVersion.TabIndex = 102;
-			this.toolTip1.SetToolTip(this.comboBoxMinMacOSVersion, "SEB refuses to run on an older system version");
+			this.toolTip1.SetToolTip(this.comboBoxMinMacOSVersion, "Examina refuses to run on an older system version");
 			this.comboBoxMinMacOSVersion.SelectedIndexChanged += new System.EventHandler(this.comboBoxMinMacOSVersion_SelectedIndexChanged);
 			this.comboBoxMinMacOSVersion.TextChanged += new System.EventHandler(this.comboBoxMinMacOSVersion_TextChanged);
 			// 
@@ -1605,7 +1605,7 @@ namespace SebWindowsConfig
 			this.checkBoxAllowDisplayMirroring.Size = new System.Drawing.Size(263, 17);
 			this.checkBoxAllowDisplayMirroring.TabIndex = 98;
 			this.checkBoxAllowDisplayMirroring.Text = "Allow display mirroring (affects also AirPlay Display)";
-			this.toolTip1.SetToolTip(this.checkBoxAllowDisplayMirroring, "If not selected, SEB prevents to mirror the main display to another (for example " +
+			this.toolTip1.SetToolTip(this.checkBoxAllowDisplayMirroring, "If not selected, Examina prevents to mirror the main display to another (for example " +
         "an AirPlay Display)");
 			this.checkBoxAllowDisplayMirroring.UseVisualStyleBackColor = true;
 			this.checkBoxAllowDisplayMirroring.CheckedChanged += new System.EventHandler(this.checkBoxAllowDisplayMirroring_CheckedChanged);
@@ -1619,8 +1619,8 @@ namespace SebWindowsConfig
 			this.checkBoxDetectStoppedProcess.Name = "checkBoxDetectStoppedProcess";
 			this.checkBoxDetectStoppedProcess.Size = new System.Drawing.Size(214, 17);
 			this.checkBoxDetectStoppedProcess.TabIndex = 97;
-			this.checkBoxDetectStoppedProcess.Text = "Detect when SEB process was stopped";
-			this.toolTip1.SetToolTip(this.checkBoxDetectStoppedProcess, "SEB displays a lock screen (requiring to enter the quit/unlock password) if it de" +
+			this.checkBoxDetectStoppedProcess.Text = "Detect when Examina process was stopped";
+			this.toolTip1.SetToolTip(this.checkBoxDetectStoppedProcess, "Examina displays a lock screen (requiring to enter the quit/unlock password) if it de" +
         "tects that its process was stopped, which can indicate manipulation");
 			this.checkBoxDetectStoppedProcess.UseVisualStyleBackColor = true;
 			this.checkBoxDetectStoppedProcess.CheckedChanged += new System.EventHandler(this.checkBoxDetectStoppedProcess_CheckedChanged);
@@ -1651,7 +1651,7 @@ namespace SebWindowsConfig
 			this.checkBoxAllowUserAppFolderInstall.Size = new System.Drawing.Size(204, 17);
 			this.checkBoxAllowUserAppFolderInstall.TabIndex = 95;
 			this.checkBoxAllowUserAppFolderInstall.Text = "Allow also user\'s ~/Applications folder";
-			this.toolTip1.SetToolTip(this.checkBoxAllowUserAppFolderInstall, "SEB can also be installed in the Applications folder of the current user (~/Appli" +
+			this.toolTip1.SetToolTip(this.checkBoxAllowUserAppFolderInstall, "Examina can also be installed in the Applications folder of the current user (~/Appli" +
         "cations)");
 			this.checkBoxAllowUserAppFolderInstall.UseVisualStyleBackColor = true;
 			this.checkBoxAllowUserAppFolderInstall.CheckedChanged += new System.EventHandler(this.checkBoxAllowUserAppFolderInstall_CheckedChanged);
@@ -1682,7 +1682,7 @@ namespace SebWindowsConfig
 			this.checkBoxForceAppFolderInstall.Size = new System.Drawing.Size(205, 17);
 			this.checkBoxForceAppFolderInstall.TabIndex = 93;
 			this.checkBoxForceAppFolderInstall.Text = "Force installation in Applications folder";
-			this.toolTip1.SetToolTip(this.checkBoxForceAppFolderInstall, "SEB enforces to be installed in the Applications folder (/Applications)");
+			this.toolTip1.SetToolTip(this.checkBoxForceAppFolderInstall, "Examina enforces to be installed in the Applications folder (/Applications)");
 			this.checkBoxForceAppFolderInstall.UseVisualStyleBackColor = true;
 			this.checkBoxForceAppFolderInstall.CheckedChanged += new System.EventHandler(this.checkBoxForceAppFolderInstall_CheckedChanged);
 			// 
@@ -1696,8 +1696,8 @@ namespace SebWindowsConfig
 			this.checkBoxEnableAppSwitcherCheck.Size = new System.Drawing.Size(220, 17);
 			this.checkBoxEnableAppSwitcherCheck.TabIndex = 94;
 			this.checkBoxEnableAppSwitcherCheck.Text = "Disable app switcher when starting (Mac)";
-			this.toolTip1.SetToolTip(this.checkBoxEnableAppSwitcherCheck, "SEB checks for the command key being held down while SEB is starting up. This pre" +
-        "vents using the application switcher to mess with SEB\'s kiosk mode");
+			this.toolTip1.SetToolTip(this.checkBoxEnableAppSwitcherCheck, "Examina checks for the command key being held down while Examina is starting up. This pre" +
+        "vents using the application switcher to mess with Examina\'s kiosk mode");
 			this.checkBoxEnableAppSwitcherCheck.UseVisualStyleBackColor = true;
 			this.checkBoxEnableAppSwitcherCheck.CheckedChanged += new System.EventHandler(this.checkBoxEnableAppSwitcherCheck_CheckedChanged);
 			// 
@@ -1727,7 +1727,7 @@ namespace SebWindowsConfig
 			this.checkBoxEnableLogging.Size = new System.Drawing.Size(96, 17);
 			this.checkBoxEnableLogging.TabIndex = 5;
 			this.checkBoxEnableLogging.Text = "Enable logging";
-			this.toolTip1.SetToolTip(this.checkBoxEnableLogging, "The log can help debugging SEB (send it to the developers) and to find out about " +
+			this.toolTip1.SetToolTip(this.checkBoxEnableLogging, "The log can help debugging Examina (send it to the developers) and to find out about " +
         "possible manipulations");
 			this.checkBoxEnableLogging.UseVisualStyleBackColor = true;
 			this.checkBoxEnableLogging.CheckedChanged += new System.EventHandler(this.checkBoxEnableLogging_CheckedChanged);
@@ -1813,7 +1813,7 @@ namespace SebWindowsConfig
 			this.groupBox3.TabIndex = 81;
 			this.groupBox3.TabStop = false;
 			this.groupBox3.Text = "Kiosk Mode";
-			this.toolTip1.SetToolTip(this.groupBox3, "The kiosk mode setting reflects how the computer is locked down into SEB.");
+			this.toolTip1.SetToolTip(this.groupBox3, "The kiosk mode setting reflects how the computer is locked down into Examina.");
 			// 
 			// radioNoKiosMode
 			// 
@@ -1825,7 +1825,7 @@ namespace SebWindowsConfig
 			this.radioNoKiosMode.TabIndex = 84;
 			this.radioNoKiosMode.TabStop = true;
 			this.radioNoKiosMode.Text = "None (for debugging only)";
-			this.toolTip1.SetToolTip(this.radioNoKiosMode, "SEB runs without kiosk mode, switching to other applications is possible. Use thi" +
+			this.toolTip1.SetToolTip(this.radioNoKiosMode, "Examina runs without kiosk mode, switching to other applications is possible. Use thi" +
         "s for debugging purposes only.");
 			this.radioNoKiosMode.UseVisualStyleBackColor = true;
 			// 
@@ -1840,7 +1840,7 @@ namespace SebWindowsConfig
 			this.radioCreateNewDesktop.TabStop = true;
 			this.radioCreateNewDesktop.Text = "Create New Desktop";
 			this.toolTip1.SetToolTip(this.radioCreateNewDesktop, "This kiosk mode may prevent specific third party software to run correctly togeth" +
-        "er with SEB, like some screen recording software or the Windows onscreen keyboar" +
+        "er with Examina, like some screen recording software or the Windows onscreen keyboar" +
         "d.");
 			this.radioCreateNewDesktop.UseVisualStyleBackColor = true;
 			this.radioCreateNewDesktop.CheckedChanged += new System.EventHandler(this.radioCreateNewDesktop_CheckedChanged);
@@ -1870,7 +1870,7 @@ namespace SebWindowsConfig
 			this.checkBoxAllowVirtualMachine.Size = new System.Drawing.Size(185, 17);
 			this.checkBoxAllowVirtualMachine.TabIndex = 1;
 			this.checkBoxAllowVirtualMachine.Text = "Allow to run inside virtual machine";
-			this.toolTip1.SetToolTip(this.checkBoxAllowVirtualMachine, "Indicates if SEB is allowed to run in a virtual machine or not (in order to preve" +
+			this.toolTip1.SetToolTip(this.checkBoxAllowVirtualMachine, "Indicates if Examina is allowed to run in a virtual machine or not (in order to preve" +
         "nt potential manipulation).");
 			this.checkBoxAllowVirtualMachine.UseVisualStyleBackColor = true;
 			this.checkBoxAllowVirtualMachine.CheckedChanged += new System.EventHandler(this.checkBoxAllowVirtualMachine_CheckedChanged);
@@ -1997,8 +1997,8 @@ namespace SebWindowsConfig
 			this.checkBoxPinEmbeddedCertificates.TabIndex = 100;
 			this.checkBoxPinEmbeddedCertificates.Text = "Pin embedded certificates (Mac)";
 			this.toolTip1.SetToolTip(this.checkBoxPinEmbeddedCertificates, "Bypasses the browser\'s built-in certificate store, you have to embed TLS or CA ce" +
-        "rtificates into SEB settings which establish trust for the secure servers you wa" +
-        "nt SEB to connect to.");
+        "rtificates into Examina settings which establish trust for the secure servers you wa" +
+        "nt Examina to connect to.");
 			this.checkBoxPinEmbeddedCertificates.UseVisualStyleBackColor = true;
 			this.checkBoxPinEmbeddedCertificates.CheckedChanged += new System.EventHandler(this.checkBoxPinEmbeddedCertificates_CheckedChanged);
 			// 
@@ -2393,8 +2393,8 @@ namespace SebWindowsConfig
 			this.radioButtonUseSebProxySettings.Name = "radioButtonUseSebProxySettings";
 			this.radioButtonUseSebProxySettings.Size = new System.Drawing.Size(135, 17);
 			this.radioButtonUseSebProxySettings.TabIndex = 1;
-			this.radioButtonUseSebProxySettings.Text = "Use SEB proxy settings";
-			this.toolTip1.SetToolTip(this.radioButtonUseSebProxySettings, "Proxy settings provided in these SEB settings are used");
+			this.radioButtonUseSebProxySettings.Text = "Use Examina proxy settings";
+			this.toolTip1.SetToolTip(this.radioButtonUseSebProxySettings, "Proxy settings provided in these Examina settings are used");
 			this.radioButtonUseSebProxySettings.UseVisualStyleBackColor = true;
 			this.radioButtonUseSebProxySettings.CheckedChanged += new System.EventHandler(this.radioButtonUseSebProxySettings_CheckedChanged);
 			// 
@@ -2617,7 +2617,7 @@ namespace SebWindowsConfig
 			this.textBoxPermittedProcessOriginalName.Name = "textBoxPermittedProcessOriginalName";
 			this.textBoxPermittedProcessOriginalName.Size = new System.Drawing.Size(565, 20);
 			this.textBoxPermittedProcessOriginalName.TabIndex = 95;
-			this.toolTip1.SetToolTip(this.textBoxPermittedProcessOriginalName, "If the Original Name file metadata is available, SEB will prioritize this string " +
+			this.toolTip1.SetToolTip(this.textBoxPermittedProcessOriginalName, "If the Original Name file metadata is available, Examina will prioritize this string " +
         "over the executable file name string.");
 			this.textBoxPermittedProcessOriginalName.TextChanged += new System.EventHandler(this.textBoxPermittedProcessOriginalName_TextChanged);
 			// 
@@ -2907,7 +2907,7 @@ namespace SebWindowsConfig
 			this.checkBoxPermittedProcessAutohide.TabIndex = 11;
 			this.checkBoxPermittedProcessAutohide.Text = "Allow running in background";
 			this.checkBoxPermittedProcessAutohide.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
-			this.toolTip1.SetToolTip(this.checkBoxPermittedProcessAutohide, "Allow the permitted process to already be running when SEB starts. Such a process" +
+			this.toolTip1.SetToolTip(this.checkBoxPermittedProcessAutohide, "Allow the permitted process to already be running when Examina starts. Such a process" +
         " can\'t have an icon in the taskbar.");
 			this.checkBoxPermittedProcessAutohide.UseVisualStyleBackColor = true;
 			this.checkBoxPermittedProcessAutohide.CheckedChanged += new System.EventHandler(this.checkBoxPermittedProcessAutohide_CheckedChanged);
@@ -2921,7 +2921,7 @@ namespace SebWindowsConfig
 			this.checkBoxPermittedProcessAutostart.Size = new System.Drawing.Size(68, 17);
 			this.checkBoxPermittedProcessAutostart.TabIndex = 10;
 			this.checkBoxPermittedProcessAutostart.Text = "Autostart";
-			this.toolTip1.SetToolTip(this.checkBoxPermittedProcessAutostart, "Start the process automatically together with SEB.");
+			this.toolTip1.SetToolTip(this.checkBoxPermittedProcessAutostart, "Start the process automatically together with Examina.");
 			this.checkBoxPermittedProcessAutostart.UseVisualStyleBackColor = true;
 			this.checkBoxPermittedProcessAutostart.CheckedChanged += new System.EventHandler(this.checkBoxPermittedProcessAutostart_CheckedChanged);
 			// 
@@ -2949,7 +2949,7 @@ namespace SebWindowsConfig
 			this.checkBoxAllowSwitchToApplications.TabIndex = 0;
 			this.checkBoxAllowSwitchToApplications.Text = "Allow switching to third party applications (Mac)";
 			this.toolTip1.SetToolTip(this.checkBoxAllowSwitchToApplications, "Decreases security of the kiosk mode by allowing process switcher (Cmd+Tab). The " +
-        "blacked out background of SEB also doesn\'t cover some alerts and modal windows i" +
+        "blacked out background of Examina also doesn\'t cover some alerts and modal windows i" +
         "n this mode.");
 			this.checkBoxAllowSwitchToApplications.UseVisualStyleBackColor = true;
 			this.checkBoxAllowSwitchToApplications.CheckedChanged += new System.EventHandler(this.checkBoxAllowSwitchToApplications_CheckedChanged);
@@ -3296,8 +3296,8 @@ namespace SebWindowsConfig
 			this.checkBoxMonitorProcesses.Name = "checkBoxMonitorProcesses";
 			this.checkBoxMonitorProcesses.Size = new System.Drawing.Size(211, 17);
 			this.checkBoxMonitorProcesses.TabIndex = 0;
-			this.checkBoxMonitorProcesses.Text = "Monitor processes while SEB is running";
-			this.toolTip1.SetToolTip(this.checkBoxMonitorProcesses, "SEB monitors which processes/applications are running during an exam. Those which" +
+			this.checkBoxMonitorProcesses.Text = "Monitor processes while Examina is running";
+			this.toolTip1.SetToolTip(this.checkBoxMonitorProcesses, "Examina monitors which processes/applications are running during an exam. Those which" +
         " are not permitted are hiddden, those which are prohibited will be closed/killed" +
         ".");
 			this.checkBoxMonitorProcesses.UseVisualStyleBackColor = true;
@@ -3350,7 +3350,7 @@ namespace SebWindowsConfig
 			this.checkBoxUseStartUrlQuery.Size = new System.Drawing.Size(133, 17);
 			this.checkBoxUseStartUrlQuery.TabIndex = 0;
 			this.checkBoxUseStartUrlQuery.Text = "Allow Query Parameter";
-			this.toolTip1.SetToolTip(this.checkBoxUseStartUrlQuery, "If a seb(s):// link contains an additional query string, SEB appends it to the ex" +
+			this.toolTip1.SetToolTip(this.checkBoxUseStartUrlQuery, "If a seb(s):// link contains an additional query string, Examina appends it to the ex" +
         "am\'s Start URL");
 			this.checkBoxUseStartUrlQuery.UseVisualStyleBackColor = true;
 			this.checkBoxUseStartUrlQuery.CheckedChanged += new System.EventHandler(this.checkBoxUseStartUrlQuery_CheckedChanged);
@@ -3404,7 +3404,7 @@ namespace SebWindowsConfig
 			this.checkBoxAllowReconfiguration.TabIndex = 0;
 			this.checkBoxAllowReconfiguration.Text = "Allow reconfiguring secure/exam session";
 			this.toolTip1.SetToolTip(this.checkBoxAllowReconfiguration, "Allow reconfiguring while using a secure client config (with quit password) or du" +
-        "ring an exam session by loading an SEB config file");
+        "ring an exam session by loading an Examina config file");
 			this.checkBoxAllowReconfiguration.UseVisualStyleBackColor = true;
 			this.checkBoxAllowReconfiguration.CheckedChanged += new System.EventHandler(this.checkBoxAllowReconfiguration_CheckedChanged);
 			// 
@@ -3440,7 +3440,7 @@ namespace SebWindowsConfig
 			this.checkBoxClearSessionOnEnd.Name = "checkBoxClearSessionOnEnd";
 			this.checkBoxClearSessionOnEnd.Size = new System.Drawing.Size(570, 17);
 			this.checkBoxClearSessionOnEnd.TabIndex = 1;
-			this.checkBoxClearSessionOnEnd.Text = "Clear browser session when ending an exam or terminating SEB (prevents deletion o" +
+			this.checkBoxClearSessionOnEnd.Text = "Clear browser session when ending an exam or terminating Examina (prevents deletion o" +
     "f browser cache if deactivated!)";
 			this.checkBoxClearSessionOnEnd.UseVisualStyleBackColor = true;
 			this.checkBoxClearSessionOnEnd.CheckedChanged += new System.EventHandler(this.checkBoxClearSessionOnEnd_CheckedChanged);
@@ -3453,7 +3453,7 @@ namespace SebWindowsConfig
 			this.checkBoxClearSessionOnStart.Name = "checkBoxClearSessionOnStart";
 			this.checkBoxClearSessionOnStart.Size = new System.Drawing.Size(310, 17);
 			this.checkBoxClearSessionOnStart.TabIndex = 0;
-			this.checkBoxClearSessionOnStart.Text = "Clear browser session when starting an exam or starting SEB";
+			this.checkBoxClearSessionOnStart.Text = "Clear browser session when starting an exam or starting Examina";
 			this.checkBoxClearSessionOnStart.UseVisualStyleBackColor = true;
 			this.checkBoxClearSessionOnStart.CheckedChanged += new System.EventHandler(this.checkBoxClearSessionOnStart_CheckedChanged);
 			// 
@@ -3552,7 +3552,7 @@ namespace SebWindowsConfig
 			this.textBox3.Size = new System.Drawing.Size(525, 19);
 			this.textBox3.TabIndex = 118;
 			this.textBox3.Text = "Enter custom URL or select \"Use Start URL\" to display the back to start button in" +
-    " the SEB taskbar.";
+    " the Examina taskbar.";
 			// 
 			// groupBox8
 			// 
@@ -3565,7 +3565,7 @@ namespace SebWindowsConfig
 			this.groupBox8.Size = new System.Drawing.Size(610, 136);
 			this.groupBox8.TabIndex = 120;
 			this.groupBox8.TabStop = false;
-			this.groupBox8.Text = "Link to quit SEB after exam";
+			this.groupBox8.Text = "Link to quit Examina after exam";
 			// 
 			// checkBoxResetOnQuitUrl
 			// 
@@ -3576,8 +3576,8 @@ namespace SebWindowsConfig
 			this.checkBoxResetOnQuitUrl.TabIndex = 115;
 			this.checkBoxResetOnQuitUrl.Text = "Restart session instead of quitting. To end an active user session, both options " +
     "of \"Session Handling\" must be activated!";
-			this.toolTip1.SetToolTip(this.checkBoxResetOnQuitUrl, "Session in SEB is restarted after the quit URL has been detected, instead of quit" +
-        "ting SEB");
+			this.toolTip1.SetToolTip(this.checkBoxResetOnQuitUrl, "Session in Examina is restarted after the quit URL has been detected, instead of quit" +
+        "ting Examina");
 			this.checkBoxResetOnQuitUrl.UseVisualStyleBackColor = true;
 			this.checkBoxResetOnQuitUrl.CheckedChanged += new System.EventHandler(this.checkBoxResetOnQuitUrl_CheckedChanged);
 			// 
@@ -3591,8 +3591,8 @@ namespace SebWindowsConfig
 			this.checkBoxQuitURLConfirm.Size = new System.Drawing.Size(153, 17);
 			this.checkBoxQuitURLConfirm.TabIndex = 114;
 			this.checkBoxQuitURLConfirm.Text = "Ask user to confirm quitting";
-			this.toolTip1.SetToolTip(this.checkBoxQuitURLConfirm, "The user is asked to confirm quitting SEB after the quit URL has been detected by" +
-        " SEB. If disabled, SEB quits without displaying any dialog.");
+			this.toolTip1.SetToolTip(this.checkBoxQuitURLConfirm, "The user is asked to confirm quitting Examina after the quit URL has been detected by" +
+        " Examina. If disabled, Examina quits without displaying any dialog.");
 			this.checkBoxQuitURLConfirm.UseVisualStyleBackColor = true;
 			this.checkBoxQuitURLConfirm.CheckedChanged += new System.EventHandler(this.checkBoxQuitURLConfirm_CheckedChanged);
 			// 
@@ -3621,7 +3621,7 @@ namespace SebWindowsConfig
 			this.textBox1.Size = new System.Drawing.Size(456, 30);
 			this.textBox1.TabIndex = 113;
 			this.textBox1.Text = "Place this Quit Link to the \'feedback\' page displayed after an exam was successfu" +
-    "lly finished. Clicking that link will quit or restart SEB without having to ente" +
+    "lly finished. Clicking that link will quit or restart Examina without having to ente" +
     "r the quit password.";
 			// 
 			// groupBox7
@@ -3651,7 +3651,7 @@ namespace SebWindowsConfig
 			this.label26.Size = new System.Drawing.Size(527, 28);
 			this.label26.TabIndex = 120;
 			this.label26.Text = "The BEK is platform-specific, i.e. its value is different for the 32-bit (x86) an" +
-    "d 64-bit (x64) build of the same SEB version!";
+    "d 64-bit (x64) build of the same Examina version!";
 			// 
 			// label20
 			// 
@@ -3721,7 +3721,7 @@ namespace SebWindowsConfig
 			this.checkBoxSendBrowserExamKey.Size = new System.Drawing.Size(243, 17);
 			this.checkBoxSendBrowserExamKey.TabIndex = 2;
 			this.checkBoxSendBrowserExamKey.Text = "Use Browser Exam Key and Configuration Key";
-			this.toolTip1.SetToolTip(this.checkBoxSendBrowserExamKey, "Send Browser Exam Key in an HTTP header to authenticate the SEB client and its se" +
+			this.toolTip1.SetToolTip(this.checkBoxSendBrowserExamKey, "Send Browser Exam Key in an HTTP header to authenticate the Examina client and its se" +
         "ttings to a compatible exam system.");
 			this.checkBoxSendBrowserExamKey.UseVisualStyleBackColor = true;
 			this.checkBoxSendBrowserExamKey.CheckedChanged += new System.EventHandler(this.checkBoxSendBrowserExamKey_CheckedChanged);
@@ -3871,7 +3871,7 @@ namespace SebWindowsConfig
 			this.checkBoxDownloadOpenSEBFiles.Name = "checkBoxDownloadOpenSEBFiles";
 			this.checkBoxDownloadOpenSEBFiles.Size = new System.Drawing.Size(203, 17);
 			this.checkBoxDownloadOpenSEBFiles.TabIndex = 86;
-			this.checkBoxDownloadOpenSEBFiles.Text = "Download and open SEB Config Files";
+			this.checkBoxDownloadOpenSEBFiles.Text = "Download and open Examina Config Files";
 			this.toolTip1.SetToolTip(this.checkBoxDownloadOpenSEBFiles, "Download and open .seb config files regardless if downloading and opening other f" +
         "ile types is allowed.");
 			this.checkBoxDownloadOpenSEBFiles.UseVisualStyleBackColor = true;
@@ -3916,7 +3916,7 @@ namespace SebWindowsConfig
 			this.listBoxChooseFileToUploadPolicy.Name = "listBoxChooseFileToUploadPolicy";
 			this.listBoxChooseFileToUploadPolicy.Size = new System.Drawing.Size(348, 43);
 			this.listBoxChooseFileToUploadPolicy.TabIndex = 2;
-			this.toolTip1.SetToolTip(this.listBoxChooseFileToUploadPolicy, "SEB can let users choose the file to upload or automatically use the same file wh" +
+			this.toolTip1.SetToolTip(this.listBoxChooseFileToUploadPolicy, "Examina can let users choose the file to upload or automatically use the same file wh" +
         "ich was downloaded before. If not found, a file requester or an error is present" +
         "ed depending on this setting.");
 			this.listBoxChooseFileToUploadPolicy.SelectedIndexChanged += new System.EventHandler(this.listBoxChooseFileToUploadPolicy_SelectedIndexChanged);
@@ -3941,7 +3941,7 @@ namespace SebWindowsConfig
 			this.checkBoxDownloadPDFFiles.Size = new System.Drawing.Size(270, 17);
 			this.checkBoxDownloadPDFFiles.TabIndex = 3;
 			this.checkBoxDownloadPDFFiles.Text = "Download PDF files instead of displaying them inline";
-			this.toolTip1.SetToolTip(this.checkBoxDownloadPDFFiles, "PDF files will not be displayed by SEB but downloaded and openend (if \"Open files" +
+			this.toolTip1.SetToolTip(this.checkBoxDownloadPDFFiles, "PDF files will not be displayed by Examina but downloaded and openend (if \"Open files" +
         " after downloading\" is active!) by the application set in Finder (usually Previe" +
         "w or Adobe Acrobat).");
 			this.checkBoxDownloadPDFFiles.UseVisualStyleBackColor = true;
@@ -4188,7 +4188,7 @@ namespace SebWindowsConfig
 			this.textBoxBrowserSuffix.Name = "textBoxBrowserSuffix";
 			this.textBoxBrowserSuffix.Size = new System.Drawing.Size(214, 19);
 			this.textBoxBrowserSuffix.TabIndex = 123;
-			this.toolTip1.SetToolTip(this.textBoxBrowserSuffix, "This text is appended to the title string of any SEB browser window.");
+			this.toolTip1.SetToolTip(this.textBoxBrowserSuffix, "This text is appended to the title string of any Examina browser window.");
 			this.textBoxBrowserSuffix.Visible = false;
 			this.textBoxBrowserSuffix.TextChanged += new System.EventHandler(this.textBoxBrowserSuffix_TextChanged);
 			// 
@@ -4365,7 +4365,7 @@ namespace SebWindowsConfig
 			this.textBox6.ReadOnly = true;
 			this.textBox6.Size = new System.Drawing.Size(456, 22);
 			this.textBox6.TabIndex = 120;
-			this.textBox6.Text = "Custom desktop user agent string (SEB appends its version number automatically)";
+			this.textBox6.Text = "Custom desktop user agent string (Examina appends its version number automatically)";
 			// 
 			// textBoxUserAgentDesktopModeCustom
 			// 
@@ -4503,7 +4503,7 @@ namespace SebWindowsConfig
 			this.checkBoxDisableLocalStorage.TabIndex = 7;
 			this.checkBoxDisableLocalStorage.Text = "Disable local storage (Mac)";
 			this.toolTip1.SetToolTip(this.checkBoxDisableLocalStorage, "If your web application uses local storage, you have to be sure data is saved enc" +
-        "rypted and removed when no longer needed as SEB doesn\'t remove local storage");
+        "rypted and removed when no longer needed as Examina doesn\'t remove local storage");
 			this.checkBoxDisableLocalStorage.UseVisualStyleBackColor = true;
 			this.checkBoxDisableLocalStorage.Visible = false;
 			this.checkBoxDisableLocalStorage.CheckedChanged += new System.EventHandler(this.checkBoxDisableLocalStorage_CheckedChanged);
@@ -4514,7 +4514,7 @@ namespace SebWindowsConfig
 			this.checkBoxRemoveProfile.Name = "checkBoxRemoveProfile";
 			this.checkBoxRemoveProfile.Size = new System.Drawing.Size(481, 36);
 			this.checkBoxRemoveProfile.TabIndex = 6;
-			this.checkBoxRemoveProfile.Text = "Delete cache when re-configuring or terminating SEB (Win). This setting is ignore" +
+			this.checkBoxRemoveProfile.Text = "Delete cache when re-configuring or terminating Examina (Win). This setting is ignore" +
     "d if \"Clear browser session when ending\" in section Exam > Session Handling is d" +
     "eactivated!";
 			this.checkBoxRemoveProfile.UseVisualStyleBackColor = true;
@@ -4579,7 +4579,7 @@ namespace SebWindowsConfig
 			this.checkBoxEnableJava.TabIndex = 2;
 			this.checkBoxEnableJava.Text = "Enable Java";
 			this.toolTip1.SetToolTip(this.checkBoxEnableJava, "Enables Java applets. Note: Only applets with the highest Java security level wil" +
-        "l run in SEB.");
+        "l run in Examina.");
 			this.checkBoxEnableJava.UseVisualStyleBackColor = true;
 			this.checkBoxEnableJava.Visible = false;
 			this.checkBoxEnableJava.CheckedChanged += new System.EventHandler(this.checkBoxEnableJava_CheckedChanged);
@@ -4613,8 +4613,8 @@ namespace SebWindowsConfig
 			this.checkBoxUseSebWithoutBrowser.Name = "checkBoxUseSebWithoutBrowser";
 			this.checkBoxUseSebWithoutBrowser.Size = new System.Drawing.Size(185, 17);
 			this.checkBoxUseSebWithoutBrowser.TabIndex = 4;
-			this.checkBoxUseSebWithoutBrowser.Text = "Use SEB without browser window";
-			this.toolTip1.SetToolTip(this.checkBoxUseSebWithoutBrowser, "When SEB browser is disabled, no browser window is openend. Use this option with " +
+			this.checkBoxUseSebWithoutBrowser.Text = "Use Examina without browser window";
+			this.toolTip1.SetToolTip(this.checkBoxUseSebWithoutBrowser, "When Examina browser is disabled, no browser window is openend. Use this option with " +
         "specific third party applications allowed.");
 			this.checkBoxUseSebWithoutBrowser.UseVisualStyleBackColor = true;
 			this.checkBoxUseSebWithoutBrowser.CheckedChanged += new System.EventHandler(this.checkBoxUseSebWithoutBrowser_CheckedChanged);
@@ -4828,7 +4828,7 @@ namespace SebWindowsConfig
 			this.spellCheckerDescriptionLabel.Name = "spellCheckerDescriptionLabel";
 			this.spellCheckerDescriptionLabel.Size = new System.Drawing.Size(675, 27);
 			this.spellCheckerDescriptionLabel.TabIndex = 2;
-			this.spellCheckerDescriptionLabel.Text = "The list below shows all dictionaries currently available for spell checking. SEB" +
+			this.spellCheckerDescriptionLabel.Text = "The list below shows all dictionaries currently available for spell checking. Examina" +
     " comes with a list of standard dictionaries which cannot be removed, but may be " +
     "deactivated.";
 			// 
@@ -4864,7 +4864,7 @@ namespace SebWindowsConfig
 			this.addDictionaryButton.Size = new System.Drawing.Size(105, 23);
 			this.addDictionaryButton.TabIndex = 1;
 			this.addDictionaryButton.Text = "Add Dictionary...";
-			this.toolTip1.SetToolTip(this.addDictionaryButton, "SEB containts dictionaries with a compatible license, others can be embedded to c" +
+			this.toolTip1.SetToolTip(this.addDictionaryButton, "Examina containts dictionaries with a compatible license, others can be embedded to c" +
         "onfig files.");
 			this.addDictionaryButton.UseVisualStyleBackColor = true;
 			this.addDictionaryButton.Click += new System.EventHandler(this.addDictionaryButton_Click);
@@ -4929,7 +4929,7 @@ namespace SebWindowsConfig
 			this.checkBoxAllowSpellCheck.Size = new System.Drawing.Size(252, 17);
 			this.checkBoxAllowSpellCheck.TabIndex = 67;
 			this.checkBoxAllowSpellCheck.Text = "Allow spell checking (Win supports English only)";
-			this.toolTip1.SetToolTip(this.checkBoxAllowSpellCheck, "Spell checking in the SEB browser underlines incorrectly spelled words and displa" +
+			this.toolTip1.SetToolTip(this.checkBoxAllowSpellCheck, "Spell checking in the Examina browser underlines incorrectly spelled words and displa" +
         "ys word suggestions (right mouse button needs to be enabled in Hooked Keys tab)." +
         "");
 			this.checkBoxAllowSpellCheck.UseVisualStyleBackColor = true;
@@ -4969,7 +4969,7 @@ namespace SebWindowsConfig
 			this.checkBoxEnableAudioControl.Size = new System.Drawing.Size(122, 17);
 			this.checkBoxEnableAudioControl.TabIndex = 86;
 			this.checkBoxEnableAudioControl.Text = "Show audio controls";
-			this.toolTip1.SetToolTip(this.checkBoxEnableAudioControl, "Displays an audio control in the SEB taskbar");
+			this.toolTip1.SetToolTip(this.checkBoxEnableAudioControl, "Displays an audio control in the Examina taskbar");
 			this.checkBoxEnableAudioControl.UseVisualStyleBackColor = true;
 			this.checkBoxEnableAudioControl.CheckedChanged += new System.EventHandler(this.checkBoxEnableAudioControl_CheckedChanged);
 			// 
@@ -4982,7 +4982,7 @@ namespace SebWindowsConfig
 			this.checkBoxSetVolumeLevel.Size = new System.Drawing.Size(130, 17);
 			this.checkBoxSetVolumeLevel.TabIndex = 88;
 			this.checkBoxSetVolumeLevel.Text = "Set initial volume level";
-			this.toolTip1.SetToolTip(this.checkBoxSetVolumeLevel, "Volume level after starting SEB/the exam");
+			this.toolTip1.SetToolTip(this.checkBoxSetVolumeLevel, "Volume level after starting Examina/the exam");
 			this.checkBoxSetVolumeLevel.UseVisualStyleBackColor = true;
 			this.checkBoxSetVolumeLevel.CheckedChanged += new System.EventHandler(this.checkBoxSetVolumeLevel_CheckedChanged);
 			// 
@@ -4995,7 +4995,7 @@ namespace SebWindowsConfig
 			this.checkBoxMuteAudio.Size = new System.Drawing.Size(129, 17);
 			this.checkBoxMuteAudio.TabIndex = 87;
 			this.checkBoxMuteAudio.Text = "Mute audio on startup";
-			this.toolTip1.SetToolTip(this.checkBoxMuteAudio, "When SEB/the exam starts, audio is muted");
+			this.toolTip1.SetToolTip(this.checkBoxMuteAudio, "When Examina/the exam starts, audio is muted");
 			this.checkBoxMuteAudio.UseVisualStyleBackColor = true;
 			this.checkBoxMuteAudio.CheckedChanged += new System.EventHandler(this.checkBoxMuteAudio_CheckedChanged);
 			// 
@@ -5118,7 +5118,7 @@ namespace SebWindowsConfig
 			this.checkBoxShowVerificatorButton.Size = new System.Drawing.Size(133, 17);
 			this.checkBoxShowVerificatorButton.TabIndex = 83;
 			this.checkBoxShowVerificatorButton.Text = "Show QR verify button";
-			this.toolTip1.SetToolTip(this.checkBoxShowVerificatorButton, "Shows button to display QR code for SEB Verificator");
+			this.toolTip1.SetToolTip(this.checkBoxShowVerificatorButton, "Shows button to display QR code for Examina Verificator");
 			this.checkBoxShowVerificatorButton.UseVisualStyleBackColor = true;
 			this.checkBoxShowVerificatorButton.CheckedChanged += new System.EventHandler(this.checkBoxShowVerificatorButton_CheckedChanged);
 			// 
@@ -5143,7 +5143,7 @@ namespace SebWindowsConfig
 			this.checkBoxShowTaskBar.Size = new System.Drawing.Size(126, 17);
 			this.checkBoxShowTaskBar.TabIndex = 5;
 			this.checkBoxShowTaskBar.Text = "Show taskbar / dock";
-			this.toolTip1.SetToolTip(this.checkBoxShowTaskBar, "The SEB taskbar shows and switches between open browser windows, allowed resource" +
+			this.toolTip1.SetToolTip(this.checkBoxShowTaskBar, "The Examina taskbar shows and switches between open browser windows, allowed resource" +
         "s and applications and displays additional controls");
 			this.checkBoxShowTaskBar.UseVisualStyleBackColor = true;
 			this.checkBoxShowTaskBar.CheckedChanged += new System.EventHandler(this.checkBoxShowTaskBar_CheckedChanged);
@@ -5170,7 +5170,7 @@ namespace SebWindowsConfig
 			this.comboBoxTaskBarHeight.Name = "comboBoxTaskBarHeight";
 			this.comboBoxTaskBarHeight.Size = new System.Drawing.Size(92, 21);
 			this.comboBoxTaskBarHeight.TabIndex = 6;
-			this.toolTip1.SetToolTip(this.comboBoxTaskBarHeight, "Height of SEB dock/taskbar in points/pixels");
+			this.toolTip1.SetToolTip(this.comboBoxTaskBarHeight, "Height of Examina dock/taskbar in points/pixels");
 			this.comboBoxTaskBarHeight.Visible = false;
 			this.comboBoxTaskBarHeight.SelectedIndexChanged += new System.EventHandler(this.comboBoxTaskBarHeight_SelectedIndexChanged);
 			this.comboBoxTaskBarHeight.TextUpdate += new System.EventHandler(this.comboBoxTaskBarHeight_TextUpdate);
@@ -5325,7 +5325,7 @@ namespace SebWindowsConfig
 			this.checkBoxEnableTouchExit.Size = new System.Drawing.Size(108, 17);
 			this.checkBoxEnableTouchExit.TabIndex = 65;
 			this.checkBoxEnableTouchExit.Text = "Enable touch exit";
-			this.toolTip1.SetToolTip(this.checkBoxEnableTouchExit, "SEB can be quit with a swipe down from the upper display edge.");
+			this.toolTip1.SetToolTip(this.checkBoxEnableTouchExit, "Examina can be quit with a swipe down from the upper display edge.");
 			this.checkBoxEnableTouchExit.UseVisualStyleBackColor = true;
 			this.checkBoxEnableTouchExit.Visible = false;
 			this.checkBoxEnableTouchExit.CheckedChanged += new System.EventHandler(this.checkBoxEnableTouchExit_CheckedChanged);
@@ -5339,7 +5339,7 @@ namespace SebWindowsConfig
 			this.radioButtonUseBrowserWindow.Size = new System.Drawing.Size(123, 17);
 			this.radioButtonUseBrowserWindow.TabIndex = 0;
 			this.radioButtonUseBrowserWindow.Text = "Use browser window";
-			this.toolTip1.SetToolTip(this.radioButtonUseBrowserWindow, "Use a window for the SEB browser which can be scaled and moved around, also to an" +
+			this.toolTip1.SetToolTip(this.radioButtonUseBrowserWindow, "Use a window for the Examina browser which can be scaled and moved around, also to an" +
         "other screen when available.");
 			this.radioButtonUseBrowserWindow.UseVisualStyleBackColor = true;
 			this.radioButtonUseBrowserWindow.CheckedChanged += new System.EventHandler(this.radioButtonUseBrowserWindow_CheckedChanged);
@@ -5353,7 +5353,7 @@ namespace SebWindowsConfig
 			this.radioButtonUseFullScreenMode.Size = new System.Drawing.Size(124, 17);
 			this.radioButtonUseFullScreenMode.TabIndex = 1;
 			this.radioButtonUseFullScreenMode.Text = "Use full screen mode";
-			this.toolTip1.SetToolTip(this.radioButtonUseFullScreenMode, "Display the SEB browser full screen.");
+			this.toolTip1.SetToolTip(this.radioButtonUseFullScreenMode, "Display the Examina browser full screen.");
 			this.radioButtonUseFullScreenMode.UseVisualStyleBackColor = true;
 			this.radioButtonUseFullScreenMode.CheckedChanged += new System.EventHandler(this.radioButtonUseFullScreenMode_CheckedChanged);
 			// 
@@ -5505,7 +5505,7 @@ namespace SebWindowsConfig
 			this.checkBoxUseOldAsymmetricOnlyEncryption.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
 			this.checkBoxUseOldAsymmetricOnlyEncryption.Size = new System.Drawing.Size(263, 17);
 			this.checkBoxUseOldAsymmetricOnlyEncryption.TabIndex = 73;
-			this.checkBoxUseOldAsymmetricOnlyEncryption.Text = "Use old asymmetric-only encryption (for SEB < 2.2)";
+			this.checkBoxUseOldAsymmetricOnlyEncryption.Text = "Use old asymmetric-only encryption (for Examina < 2.2)";
 			this.toolTip1.SetToolTip(this.checkBoxUseOldAsymmetricOnlyEncryption, "The new asymmetric/symmetric encryption is much faster especially for large confi" +
         "g files with embedded resources.");
 			this.checkBoxUseOldAsymmetricOnlyEncryption.UseVisualStyleBackColor = true;
@@ -5555,8 +5555,8 @@ namespace SebWindowsConfig
 			this.buttonApplyAndStartSEB.Name = "buttonApplyAndStartSEB";
 			this.buttonApplyAndStartSEB.Size = new System.Drawing.Size(143, 32);
 			this.buttonApplyAndStartSEB.TabIndex = 70;
-			this.buttonApplyAndStartSEB.Text = "Apply and Start SEB";
-			this.toolTip1.SetToolTip(this.buttonApplyAndStartSEB, "Save current settings and start SEB using them");
+			this.buttonApplyAndStartSEB.Text = "Apply and Start Examina";
+			this.toolTip1.SetToolTip(this.buttonApplyAndStartSEB, "Save current settings and start Examina using them");
 			this.buttonApplyAndStartSEB.UseVisualStyleBackColor = true;
 			this.buttonApplyAndStartSEB.Visible = false;
 			this.buttonApplyAndStartSEB.Click += new System.EventHandler(this.buttonApplyAndStartSEB_Click);
@@ -5666,7 +5666,7 @@ namespace SebWindowsConfig
 			this.labelCryptoIdentity.Name = "labelCryptoIdentity";
 			this.labelCryptoIdentity.Size = new System.Drawing.Size(287, 13);
 			this.labelCryptoIdentity.TabIndex = 58;
-			this.labelCryptoIdentity.Text = "Choose identity to be used for encrypting SEB settings file...";
+			this.labelCryptoIdentity.Text = "Choose identity to be used for encrypting Examina settings file...";
 			// 
 			// comboBoxCryptoIdentity
 			// 
@@ -5726,7 +5726,7 @@ namespace SebWindowsConfig
 			this.textBoxSettingsPassword.Size = new System.Drawing.Size(180, 19);
 			this.textBoxSettingsPassword.TabIndex = 4;
 			this.toolTip1.SetToolTip(this.textBoxSettingsPassword, "Password to decrypt the settings file, if one is set then it will be prompted whe" +
-        "n SEB reads the settings.");
+        "n Examina reads the settings.");
 			this.textBoxSettingsPassword.WordWrap = false;
 			this.textBoxSettingsPassword.TextChanged += new System.EventHandler(this.textBoxSettingsPassword_TextChanged);
 			// 
@@ -5738,7 +5738,7 @@ namespace SebWindowsConfig
 			this.labelUseSEBSettingsFileFor.Name = "labelUseSEBSettingsFileFor";
 			this.labelUseSEBSettingsFileFor.Size = new System.Drawing.Size(129, 13);
 			this.labelUseSEBSettingsFileFor.TabIndex = 52;
-			this.labelUseSEBSettingsFileFor.Text = "Use SEB settings file for...";
+			this.labelUseSEBSettingsFileFor.Text = "Use Examina settings file for...";
 			// 
 			// radioButtonConfiguringAClient
 			// 
@@ -5765,7 +5765,7 @@ namespace SebWindowsConfig
 			this.radioButtonStartingAnExam.TabIndex = 0;
 			this.radioButtonStartingAnExam.Text = "starting an exam";
 			this.toolTip1.SetToolTip(this.radioButtonStartingAnExam, "A settings file saved with this option will start the exam with the according set" +
-        "tings, but won\'t change the local SEB settings");
+        "tings, but won\'t change the local Examina settings");
 			this.radioButtonStartingAnExam.UseVisualStyleBackColor = true;
 			this.radioButtonStartingAnExam.CheckedChanged += new System.EventHandler(this.radioButtonStartingAnExam_CheckedChanged);
 			// 
@@ -5793,7 +5793,7 @@ namespace SebWindowsConfig
 			this.buttonRevertToDefaultSettings.Size = new System.Drawing.Size(143, 32);
 			this.buttonRevertToDefaultSettings.TabIndex = 6;
 			this.buttonRevertToDefaultSettings.Text = "Default Settings";
-			this.toolTip1.SetToolTip(this.buttonRevertToDefaultSettings, "Revert current settings to SEB defaults");
+			this.toolTip1.SetToolTip(this.buttonRevertToDefaultSettings, "Revert current settings to Examina defaults");
 			this.buttonRevertToDefaultSettings.UseVisualStyleBackColor = true;
 			this.buttonRevertToDefaultSettings.Click += new System.EventHandler(this.buttonRevertToDefaultSettings_Click);
 			// 
@@ -5913,7 +5913,7 @@ namespace SebWindowsConfig
 			this.groupBoxExitSequence.TabStop = false;
 			this.groupBoxExitSequence.Text = "Exit Sequence";
 			this.toolTip1.SetToolTip(this.groupBoxExitSequence, "Function keys which have to be pressed and held down together in the right order " +
-        "to exit SEB.");
+        "to exit Examina.");
 			this.groupBoxExitSequence.Visible = false;
 			// 
 			// listBoxExitKey1
@@ -5948,8 +5948,8 @@ namespace SebWindowsConfig
 			this.checkBoxIgnoreExitKeys.Size = new System.Drawing.Size(100, 17);
 			this.checkBoxIgnoreExitKeys.TabIndex = 8;
 			this.checkBoxIgnoreExitKeys.Text = "Ignore exit keys";
-			this.toolTip1.SetToolTip(this.checkBoxIgnoreExitKeys, "SEB ignores the exit keys and can only be quit manually by entering the quit pass" +
-        "word (click Quit button in SEB taskbar, press Ctrl-Q or click the main browser w" +
+			this.toolTip1.SetToolTip(this.checkBoxIgnoreExitKeys, "Examina ignores the exit keys and can only be quit manually by entering the quit pass" +
+        "word (click Quit button in Examina taskbar, press Ctrl-Q or click the main browser w" +
         "indow close button).");
 			this.checkBoxIgnoreExitKeys.UseVisualStyleBackColor = true;
 			this.checkBoxIgnoreExitKeys.Visible = false;
@@ -5976,7 +5976,7 @@ namespace SebWindowsConfig
 			this.labelSebServerURL.Name = "labelSebServerURL";
 			this.labelSebServerURL.Size = new System.Drawing.Size(87, 13);
 			this.labelSebServerURL.TabIndex = 47;
-			this.labelSebServerURL.Text = "SEB Server URL";
+			this.labelSebServerURL.Text = "Examina Server URL";
 			this.labelSebServerURL.Visible = false;
 			// 
 			// textBoxSebServerURL
@@ -6014,7 +6014,7 @@ namespace SebWindowsConfig
 			this.textBoxAdminPassword.Size = new System.Drawing.Size(180, 19);
 			this.textBoxAdminPassword.TabIndex = 2;
 			this.toolTip1.SetToolTip(this.textBoxAdminPassword, "Password required to open the configuration file for editing or to enter the pref" +
-        "erences window in SEB MacOSX. It\'s recommended to set one!");
+        "erences window in Examina MacOSX. It\'s recommended to set one!");
 			this.textBoxAdminPassword.WordWrap = false;
 			this.textBoxAdminPassword.TextChanged += new System.EventHandler(this.textBoxAdminPassword_TextChanged);
 			// 
@@ -6040,7 +6040,7 @@ namespace SebWindowsConfig
 			this.textBoxQuitPassword.PasswordChar = '●';
 			this.textBoxQuitPassword.Size = new System.Drawing.Size(180, 19);
 			this.textBoxQuitPassword.TabIndex = 4;
-			this.toolTip1.SetToolTip(this.textBoxQuitPassword, "This password is prompted when users try to quit SEB and when the restart exam bu" +
+			this.toolTip1.SetToolTip(this.textBoxQuitPassword, "This password is prompted when users try to quit Examina and when the restart exam bu" +
         "tton is pressed. Not prompted when using a quit link");
 			this.textBoxQuitPassword.WordWrap = false;
 			this.textBoxQuitPassword.TextChanged += new System.EventHandler(this.textBoxQuitPassword_TextChanged);
@@ -6053,7 +6053,7 @@ namespace SebWindowsConfig
 			this.textBoxStartURL.Name = "textBoxStartURL";
 			this.textBoxStartURL.Size = new System.Drawing.Size(402, 19);
 			this.textBoxStartURL.TabIndex = 0;
-			this.toolTip1.SetToolTip(this.textBoxStartURL, "Full URL (starting with http:// or https://) of the page to open when SEB is star" +
+			this.toolTip1.SetToolTip(this.textBoxStartURL, "Full URL (starting with http:// or https://) of the page to open when Examina is star" +
         "ted.");
 			this.textBoxStartURL.TextChanged += new System.EventHandler(this.textBoxStartURL_TextChanged);
 			// 
@@ -6122,8 +6122,8 @@ namespace SebWindowsConfig
 			this.checkBoxAllowQuit.Name = "checkBoxAllowQuit";
 			this.checkBoxAllowQuit.Size = new System.Drawing.Size(130, 17);
 			this.checkBoxAllowQuit.TabIndex = 6;
-			this.checkBoxAllowQuit.Text = "Allow user to quit SEB";
-			this.toolTip1.SetToolTip(this.checkBoxAllowQuit, "Users can quit SEB with Control-Q, window close or quit button. Otherwise use a q" +
+			this.checkBoxAllowQuit.Text = "Allow user to quit Examina";
+			this.toolTip1.SetToolTip(this.checkBoxAllowQuit, "Users can quit Examina with Control-Q, window close or quit button. Otherwise use a q" +
         "uit link in your exam system or shutdown/restart the computer.");
 			this.checkBoxAllowQuit.UseVisualStyleBackColor = true;
 			this.checkBoxAllowQuit.CheckedChanged += new System.EventHandler(this.checkBoxAllowQuit_CheckedChanged);
@@ -6319,7 +6319,7 @@ namespace SebWindowsConfig
 			this.applyAndStartSEBToolStripMenuItem.ShortcutKeyDisplayString = "F5";
 			this.applyAndStartSEBToolStripMenuItem.ShortcutKeys = System.Windows.Forms.Keys.F5;
 			this.applyAndStartSEBToolStripMenuItem.Size = new System.Drawing.Size(196, 22);
-			this.applyAndStartSEBToolStripMenuItem.Text = "Apply and Start SEB";
+			this.applyAndStartSEBToolStripMenuItem.Text = "Apply and Start Examina";
 			this.applyAndStartSEBToolStripMenuItem.Visible = false;
 			this.applyAndStartSEBToolStripMenuItem.Click += new System.EventHandler(this.applyAndStartSEBToolStripMenuItem_Click);
 			// 
