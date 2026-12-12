@@ -6,8 +6,8 @@ using System.Windows;
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
 [assembly: AssemblyTitle("SafeExamBrowser.UserInterface.Desktop")]
-[assembly: AssemblyDescription("Safe Exam Browser")]
-[assembly: AssemblyCompany("ETH Zürich")]
+[assembly: AssemblyDescription("Elimusmart Examina")]
+[assembly: AssemblyCompany("JTN Africa")]
 [assembly: AssemblyProduct("SafeExamBrowser.UserInterface.Desktop")]
 [assembly: AssemblyCopyright("Copyright © 2026 ETH Zürich, IT Services")]
 

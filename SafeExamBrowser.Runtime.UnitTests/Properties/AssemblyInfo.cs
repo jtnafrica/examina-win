@@ -2,8 +2,8 @@ using System.Reflection;
 using System.Runtime.InteropServices;
 
 [assembly: AssemblyTitle("SafeExamBrowser.Runtime.UnitTests")]
-[assembly: AssemblyDescription("Safe Exam Browser")]
-[assembly: AssemblyCompany("ETH Zürich")]
+[assembly: AssemblyDescription("Elimusmart Examina")]
+[assembly: AssemblyCompany("JTN Africa")]
 [assembly: AssemblyProduct("SafeExamBrowser.Runtime.UnitTests")]
 [assembly: AssemblyCopyright("Copyright © 2026 ETH Zürich, IT Services")]
 

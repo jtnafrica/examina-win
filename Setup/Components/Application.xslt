@@ -21,13 +21,13 @@
             </wix:Extension>
         </wix:ProgId>
         <wix:RegistryKey Root="HKCR" Key="seb">
-            <wix:RegistryValue Value="URL:Safe Exam Browser Protocol" Type="string" />
+            <wix:RegistryValue Value="URL:Elimusmart Examina Protocol" Type="string" />
             <wix:RegistryValue Name="URL Protocol" Value="" Type="string" />
             <wix:RegistryValue Key="DefaultIcon" Value="[#ApplicationIconFile]" Type="string" />
             <wix:RegistryValue Key="shell\open\command" Value="&quot;[ApplicationDirectory]$(var.SafeExamBrowser.Runtime.TargetFileName)&quot; &quot;%1&quot;" Type="string" />
         </wix:RegistryKey>
         <wix:RegistryKey Root="HKCR" Key="sebs">
-            <wix:RegistryValue Value="URL:Safe Exam Browser Secure Protocol" Type="string" />
+            <wix:RegistryValue Value="URL:Elimusmart Examina Secure Protocol" Type="string" />
             <wix:RegistryValue Name="URL Protocol" Value="" Type="string" />
             <wix:RegistryValue Key="DefaultIcon" Value="[#ApplicationIconFile]" Type="string" />
             <wix:RegistryValue Key="shell\open\command" Value="&quot;[ApplicationDirectory]$(var.SafeExamBrowser.Runtime.TargetFileName)&quot; &quot;%1&quot;" Type="string" />
