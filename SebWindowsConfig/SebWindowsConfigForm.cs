@@ -140,7 +140,7 @@ namespace SebWindowsConfig
 
 			statusStrip.Dock = DockStyle.Bottom;
 			statusStrip.SizingGrip = false;
-			statusStrip.Items.Add($"SEB Information: Version {programVersion}, Build {programBuild}");
+			statusStrip.Items.Add($"Examina Information: Version {programVersion}, Build {programBuild}");
 
 			Controls.Add(statusStrip);
 
@@ -227,7 +227,7 @@ namespace SebWindowsConfig
 			//		var messageBoxResult = MessageBox.Show(
 			//			this,
 			//			"Settings contain at least one of the default prohibited processes (mostly web browsers), " +
-			//			"which should not run when SEB is used with the Disable Explorer Shell kiosk mode. " +
+			//			"which should not run when Examina is used with the Disable Explorer Shell kiosk mode. " +
 			//			"As your settings are not using Disable Explorer Shell, " +
 			//			"do you want to remove those default prohibited processes from the configuration?",
 			//			"Default Prohibited Processes Found",
@@ -1266,7 +1266,7 @@ namespace SebWindowsConfig
 			openFileDialogSebConfigFile.InitialDirectory = currentDireSebConfigFile;
 			openFileDialogSebConfigFile.FileName = "";
 			openFileDialogSebConfigFile.DefaultExt = "seb";
-			openFileDialogSebConfigFile.Filter = "SEB Files|*.seb";
+			openFileDialogSebConfigFile.Filter = "Examina Files|*.seb";
 
 			// Get the user inputs in the File Dialog
 			DialogResult fileDialogResult = openFileDialogSebConfigFile.ShowDialog();
@@ -1345,7 +1345,7 @@ namespace SebWindowsConfig
 			String fileName = sebClientSettingsAppDataBuilder.ToString();
 
 			// Update URL filter rules, also the seb-Browser white/blacklist keys, 
-			// which are necessary for compatibility to SEB 2.1.x
+			// which are necessary for compatibility to Examina 2.1.x
 			urlFilter.UpdateFilterRules();
 
 			/// Generate Browser Exam Key and its salt, in case settings or the settings password changed
@@ -1410,7 +1410,7 @@ namespace SebWindowsConfig
 			if (fileDialogResult.Equals(DialogResult.Cancel)) return;
 
 			// Update URL filter rules, also the seb-Browser white/blacklist keys, 
-			// which are necessary for compatibility to SEB 2.1.x
+			// which are necessary for compatibility to Examina 2.1.x
 			urlFilter.UpdateFilterRules();
 
 			// Generate Browser Exam Key and its salt, if settings changed
@@ -1487,7 +1487,7 @@ namespace SebWindowsConfig
 			}
 
 			// Update URL filter rules, also the seb-Browser white/blacklist keys, 
-			// which are necessary for compatibility to SEB 2.1.x
+			// which are necessary for compatibility to Examina 2.1.x
 			urlFilter.UpdateFilterRules();
 
 			UpdateAllWidgetsOfProgram();
@@ -1531,7 +1531,7 @@ namespace SebWindowsConfig
 				SEBSettings.AddDefaultProhibitedProcesses();
 				currentPathSebConfigFile = SEBUIStrings.settingsTitleDefaultSettings;
 				// Update URL filter rules, also the seb-Browser white/blacklist keys, 
-				// which are necessary for compatibility to SEB 2.1.x
+				// which are necessary for compatibility to Examina 2.1.x
 				urlFilter.UpdateFilterRules();
 				UpdateAllWidgetsOfProgram();
 			}
@@ -1651,7 +1651,7 @@ namespace SebWindowsConfig
 			string filename = sebClientSettingsAppDataBuilder.ToString();
 
 			// Update URL filter rules, also the seb-Browser white/blacklist keys, 
-			// which are necessary for compatibility to SEB 2.1.x
+			// which are necessary for compatibility to Examina 2.1.x
 			urlFilter.UpdateFilterRules();
 
 			// Generate Browser Exam Key and its salt, if settings changed
@@ -1690,7 +1690,7 @@ namespace SebWindowsConfig
 			if (ArePasswordsUnconfirmed()) return;
 
 			// Update URL filter rules, also the seb-Browser white/blacklist keys, 
-			// which are necessary for compatibility to SEB 2.1.x
+			// which are necessary for compatibility to Examina 2.1.x
 			urlFilter.UpdateFilterRules();
 
 			// Check if settings changed and save them if yes
@@ -2798,7 +2798,7 @@ namespace SebWindowsConfig
 					}
 				}
 
-				//Replace all the seach locations - SEB looks in all these directories
+				//Replace all the seach locations - Examina looks in all these directories
 				filePath = filePath
 					.Replace(SEBClientInfo.ProgramFilesX86Directory.ToLower() + "\\", "")
 					.Replace(SEBClientInfo.ProgramFilesX86Directory.ToLower(), "")
@@ -3484,7 +3484,7 @@ namespace SebWindowsConfig
 			}
 			else
 			{
-				// We also save the certificate data into the deprecated subkey certificateDataWin (for downwards compatibility to < SEB 2.2)
+				// We also save the certificate data into the deprecated subkey certificateDataWin (for downwards compatibility to < Examina 2.2)
 				certData[SEBSettings.KeyCertificateDataWin] = exportToPEM(cert);
 				certData[SEBSettings.KeyType] = IntSSLClientCertificate;
 				stringSSLCertificateType = StringSSLServerCertificate;
@@ -4499,7 +4499,7 @@ namespace SebWindowsConfig
 		{
 			if (!string.IsNullOrEmpty((string) resource[SEBSettings.KeyAdditionalResourcesResourceData]))
 			{
-				//check if SEB is the launcher
+				//check if Examina is the launcher
 				//if (
 				//    (string)((DictObj)((ListObj)SEBSettings.settingsCurrent[SEBSettings.KeyPermittedProcesses])[
 				//        (int)resource[SEBSettings.KeyAdditionalResourcesResourceDataLauncher]])[SEBSettings.KeyTitle] ==
