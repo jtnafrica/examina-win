@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <Text>
     <Entry key="AboutWindow_LicenseInfo">
         Aplikasi ini tunduk pada ketentuan Lisensi Publik Mozilla, versi 2.0. Elimusmart Examina menggunakan kerangka kerja dan pustaka pihak ketiga berikut ini:
@@ -478,7 +478,7 @@
         Mengunggah Tidak Diizinkan!
     </Entry>
     <Entry key="MessageBox_VersionRestrictionError">
-        Versi Examina yang diinstal %%_VERSION_%% tidak dapat digunakan karena konfigurasi yang dipilih mengharuskan untuk menggunakan versi tertentu:%%_REQUIRED_VERSIONS_%%Silakan unduh dan instal versi yang diperlukan dari situs web resmi (safeexambrowser.org/download) atau dari repositori Examina untuk Windows di GitHub (github.com/safeexambrowser).
+        Versi Examina yang diinstal %%_VERSION_%% tidak dapat digunakan karena konfigurasi yang dipilih mengharuskan untuk menggunakan versi tertentu:%%_REQUIRED_VERSIONS_%%Silakan unduh dan instal versi yang diperlukan dari situs web resmi (github.com/jtnafrica/examina-win/releases) atau dari repositori Examina untuk Windows di GitHub (github.com/jtnafrica/examina-win).
     </Entry>
     <Entry key="MessageBox_VersionRestrictionErrorTitle">
         Versi Examina Tidak Valid

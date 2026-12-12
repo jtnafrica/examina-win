@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <Text>
     <Entry key="AboutWindow_LicenseInfo">
         Questa applicazione è soggetta ai termini della Mozilla Public License, versione 2.0. Elimusmart Examina utilizza i seguenti framework e librerie di terze parti:
@@ -478,7 +478,7 @@
         Upload non consentito!
     </Entry>
     <Entry key="MessageBox_VersionRestrictionError">
-        La versione di Examina installata %%_VERSION_%% non può essere usata perché la configurazione selezionata richiede l'uso di una versione specifica:%%_REQUIRED_VERSIONS_%%Si prega di scaricare e installare la versione richiesta dal sito ufficiale (safeexambrowser.org/download) o dal repository di Examina per Windows su GitHub (github.com/safeexambrowser).
+        La versione di Examina installata %%_VERSION_%% non può essere usata perché la configurazione selezionata richiede l'uso di una versione specifica:%%_REQUIRED_VERSIONS_%%Si prega di scaricare e installare la versione richiesta dal sito ufficiale (github.com/jtnafrica/examina-win/releases) o dal repository di Examina per Windows su GitHub (github.com/jtnafrica/examina-win).
     </Entry>
     <Entry key="MessageBox_VersionRestrictionErrorTitle">
         Versione Examina non valida

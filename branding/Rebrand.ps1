@@ -45,6 +45,8 @@ $Company     = 'JTN Africa'
 $TextSubs = [ordered]@{
     'Safe Exam Browser' = $ProductName   # full product name
     '(?<![\w])SEB(?![\w])' = 'Examina'   # whole-word SEB only (never .seb / Seb* / safeexambrowser)
+    'safeexambrowser\.org/download' = 'github.com/jtnafrica/examina-win/releases'  # point users at JTN releases
+    'github\.com/safeexambrowser'   = 'github.com/jtnafrica/examina-win'           # JTN repository
 }
 
 $script:changed = @()
@@ -109,9 +111,26 @@ Get-ChildItem -Path (Join-Path $repo 'SebWindowsConfig') -Filter 'SEBUIStrings*.
 Edit-CSharpStrings (Join-Path $repo 'SebWindowsConfig\SebWindowsConfigForm.Designer.cs')
 Edit-CSharpStrings (Join-Path $repo 'SebWindowsConfig\SebWindowsConfigForm.cs')
 
-# NOTE: Assembly identity (AssemblyTitle/Product = "SafeExamBrowser.*") and the
-# AssemblyCompany = "JTN Africa" line are left to the committed source on purpose
-# - they are code/module identity + MPL attribution, not user-visible display text.
+# 4) Assembly copyright: keep the upstream ETH Zürich attribution (MPL requirement) and
+#    append JTN Africa. Idempotent - only appends when JTN isn't already present, and
+#    preserves whatever year/text upstream carries so merges don't fight over it.
+Get-ChildItem -Path $repo -Recurse -Filter 'AssemblyInfo.cs' -ErrorAction SilentlyContinue |
+    Where-Object { $_.FullName -notmatch '\\(bin|obj|packages|\.vs)\\' } | ForEach-Object {
+        $p = $_.FullName
+        $orig = Get-Content -Raw -Encoding UTF8 $p
+        $new = [regex]::Replace($orig, '(?m)^(\[assembly:\s*AssemblyCopyright\(")(.*?)("\)\])', {
+            param($m)
+            if ($m.Groups[2].Value -match 'JTN Africa') { return $m.Value }
+            return $m.Groups[1].Value + $m.Groups[2].Value + ('; ' + [char]0x00A9 + ' JTN Africa') + $m.Groups[3].Value
+        })
+        if ($new -ne $orig) {
+            $script:changed += $p
+            if (-not $Check) { Set-Content -NoNewline -Encoding UTF8 $p $new }
+        }
+    }
+
+# NOTE: Assembly identity (AssemblyTitle/Product = "SafeExamBrowser.*") is left to the
+# committed source on purpose - it's code/module identity, not user-visible display text.
 
 # ---- Report ----------------------------------------------------------------
 if ($script:changed.Count -eq 0) {

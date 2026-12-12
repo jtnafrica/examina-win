@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <Text>
     <Entry key="AboutWindow_LicenseInfo">
         Это приложение подпадает под действие условий публичной лицензии Mozilla версии 2.0. Браузер Safe Exam использует следующие фреймворки и сторонние библиотеки:
@@ -479,7 +479,7 @@
         Загрузка запрещена!
     </Entry>
     <Entry key="MessageBox_VersionRestrictionError">
-        Установленная версия Examina %%_VERSION_%% не может быть использована, поскольку выбранная конфигурация требует использования определенной версии:%%_REQUIRED_VERSIONS_%%Пожалуйста, загрузите и установите требуемую версию с официального веб-сайта (safeexambrowser.org/download ) или из репозитория Examina для Windows на GitHub (github.com/safeexambrowser).
+        Установленная версия Examina %%_VERSION_%% не может быть использована, поскольку выбранная конфигурация требует использования определенной версии:%%_REQUIRED_VERSIONS_%%Пожалуйста, загрузите и установите требуемую версию с официального веб-сайта (github.com/jtnafrica/examina-win/releases ) или из репозитория Examina для Windows на GitHub (github.com/jtnafrica/examina-win).
     </Entry>
     <Entry key="MessageBox_VersionRestrictionErrorTitle">
         Неверная версия Examina

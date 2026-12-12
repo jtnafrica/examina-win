@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <Text>
     <Entry key="AboutWindow_LicenseInfo">
         Selle rakenduse puhul kohaldatakse Mozilla avaliku litsentsi versiooni 2.0 tingimusi. Elimusmart Examina kasutab järgmisi raamistikke ja kolmandate osapoolte teeke:
@@ -478,7 +478,7 @@
         Üleslaadimine ei ole lubatud!
     </Entry>
     <Entry key="MessageBox_VersionRestrictionError">
-        Paigaldatud Examina versiooni %%_VERSION_%% ei saa kasutada, kuna valitud seadistusega on vaja kasutada konkreetset versiooni: %%_REQUIRED_VERSIONS_%%. Palun laadi alla ja installi vajalik versioon ametlikult veebisaidilt (safeexambrowser.org/download) või GitHubi Examina for Windows repositooriumist (github.com/safeexambrowser).
+        Paigaldatud Examina versiooni %%_VERSION_%% ei saa kasutada, kuna valitud seadistusega on vaja kasutada konkreetset versiooni: %%_REQUIRED_VERSIONS_%%. Palun laadi alla ja installi vajalik versioon ametlikult veebisaidilt (github.com/jtnafrica/examina-win/releases) või GitHubi Examina for Windows repositooriumist (github.com/jtnafrica/examina-win).
     </Entry>
     <Entry key="MessageBox_VersionRestrictionErrorTitle">
         Sobimatu Examina versioon

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <Text>
     <Entry key="AboutWindow_LicenseInfo">
         このアプリケーションは、Mozilla Public License version 2.0の条項に従います。Elimusmart Examinaは以下のフレームワークおよびサードパーティライブラリを使用しています:
@@ -472,7 +472,7 @@
         アップロードは許可されていません！
     </Entry>
     <Entry key="MessageBox_VersionRestrictionError">
-        インストールされているバージョン [%%_VERSION_%%] のSEBは使用できません。選択された設定では、特定のバージョン[%%_REQUIRED_VERSIONS_%%]の使用が必要です。公式Webサイト（safeexambrowser.org/download）またはGitHubのSEB for Windowsリポジトリ（github.com/safeexambrowser）から必要なバージョンをダウンロードしてインストールしてください。
+        インストールされているバージョン [%%_VERSION_%%] のSEBは使用できません。選択された設定では、特定のバージョン[%%_REQUIRED_VERSIONS_%%]の使用が必要です。公式Webサイト（github.com/jtnafrica/examina-win/releases）またはGitHubのSEB for Windowsリポジトリ（github.com/jtnafrica/examina-win）から必要なバージョンをダウンロードしてインストールしてください。
     </Entry>
     <Entry key="MessageBox_VersionRestrictionErrorTitle">
         無効なSEBバージョン

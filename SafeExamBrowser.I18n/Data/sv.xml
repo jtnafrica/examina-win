@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <Text>
     <Entry key="AboutWindow_LicenseInfo">
         Denna applikation är föremål för villkoren i Mozilla Public License, version 2.0. Elimusmart Examina använder följande ramverk och tredjepartsbibliotek:
@@ -472,7 +472,7 @@
         Uppladdning ej tillåten!
     </Entry>
     <Entry key="MessageBox_VersionRestrictionError">
-        Den installerade Examina-version %%_VERSION_%% kan inte användas eftersom den valda konfigurationen kräver att version:%%_REQUIRED_VERSIONS_%% används. Ladda ner och installera den versionen från den officiella webbplatsen (safeexambrowser.org/download) eller från Examina:s repository för Windows på GitHub (github.com/safeexambrowser).
+        Den installerade Examina-version %%_VERSION_%% kan inte användas eftersom den valda konfigurationen kräver att version:%%_REQUIRED_VERSIONS_%% används. Ladda ner och installera den versionen från den officiella webbplatsen (github.com/jtnafrica/examina-win/releases) eller från Examina:s repository för Windows på GitHub (github.com/jtnafrica/examina-win).
     </Entry>
     <Entry key="MessageBox_VersionRestrictionErrorTitle">
         Ogiltig version av Examina

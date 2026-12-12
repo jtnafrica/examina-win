@@ -8,7 +8,7 @@ using System.Runtime.InteropServices;
 [assembly: AssemblyDescription("Elimusmart Examina")]
 [assembly: AssemblyCompany("JTN Africa")]
 [assembly: AssemblyProduct("SafeExamBrowser.ResetUtility")]
-[assembly: AssemblyCopyright("Copyright © 2026 ETH Zürich, IT Services")]
+[assembly: AssemblyCopyright("Copyright © 2026 ETH Zürich, IT Services; © JTN Africa")]
 
 // Setting ComVisible to false makes the types in this assembly not visible
 // to COM components.  If you need to access a type in this assembly from

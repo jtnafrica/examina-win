@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <Text>
     <Entry key="AboutWindow_LicenseInfo">
         Această aplicație este supusă termenilor Mozilla Public License, versiunea 2.0. Elimusmart Examina utilizează următoarele cadre și biblioteci terțe:
@@ -478,7 +478,7 @@
         Încărcarea nu este permisă!
     </Entry>
     <Entry key="MessageBox_VersionRestrictionError">
-        Versiunea instalată a Examina %%_VERSION_%% nu poate fi utilizată deoarece configurația selectată necesită o versiune specifică: %%_REQUIRED_VERSIONS_%%. Descărcați și instalați versiunea necesară de pe site-ul oficial (safeexambrowser.org/download) sau din repository-ul Examina pentru Windows pe GitHub (github.com/safeexambrowser).
+        Versiunea instalată a Examina %%_VERSION_%% nu poate fi utilizată deoarece configurația selectată necesită o versiune specifică: %%_REQUIRED_VERSIONS_%%. Descărcați și instalați versiunea necesară de pe site-ul oficial (github.com/jtnafrica/examina-win/releases) sau din repository-ul Examina pentru Windows pe GitHub (github.com/jtnafrica/examina-win).
     </Entry>
     <Entry key="MessageBox_VersionRestrictionErrorTitle">
         Versiune Examina nevalidă

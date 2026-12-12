@@ -1,11 +1,11 @@
-using System.Reflection;
+﻿using System.Reflection;
 using System.Runtime.InteropServices;
 
 [assembly: AssemblyTitle("SafeExamBrowser.Lockdown.UnitTests")]
 [assembly: AssemblyDescription("Elimusmart Examina")]
 [assembly: AssemblyCompany("JTN Africa")]
 [assembly: AssemblyProduct("SafeExamBrowser.Lockdown.UnitTests")]
-[assembly: AssemblyCopyright("Copyright © 2026 ETH Zürich, IT Services")]
+[assembly: AssemblyCopyright("Copyright © 2026 ETH Zürich, IT Services; © JTN Africa")]
 
 [assembly: ComVisible(false)]
 
