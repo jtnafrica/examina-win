@@ -81,12 +81,14 @@
 	-->
   <PropertyGroup>
     <SignOutput>true</SignOutput>
+    <!-- Cert thumbprint supplied via -p:SigningThumbprint=... ; /sm added with -p:SignMachineStore=true -->
+    <SignStoreArg Condition="'$(SignMachineStore)' == 'true'">/sm</SignStoreArg>
   </PropertyGroup>
   <Target Name="SignBundleEngine">
-    <Exec Command="signtool sign /sha1 ecac9df025f5d208f6190fc4d6f9d329576598c7 /sm /tr http://timestamp.digicert.com /td sha256 /fd sha256 &quot;@(SignBundleEngine)&quot;" />
+    <Exec Condition="'$(SigningThumbprint)' != ''" Command="signtool sign /sha1 $(SigningThumbprint) $(SignStoreArg) /tr http://timestamp.digicert.com /td sha256 /fd sha256 &quot;@(SignBundleEngine)&quot;" />
   </Target>
   <Target Name="SignBundle">
-    <Exec Command="signtool sign /sha1 ecac9df025f5d208f6190fc4d6f9d329576598c7 /sm /tr http://timestamp.digicert.com /td sha256 /fd sha256 &quot;@(SignBundle)&quot;" />
+    <Exec Condition="'$(SigningThumbprint)' != ''" Command="signtool sign /sha1 $(SigningThumbprint) $(SignStoreArg) /tr http://timestamp.digicert.com /td sha256 /fd sha256 &quot;@(SignBundle)&quot;" />
   </Target>
   <PropertyGroup>
     <PreBuildEvent>IF NOT EXIST "C:\Temp" (

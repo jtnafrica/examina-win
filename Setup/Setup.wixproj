@@ -132,12 +132,15 @@ git -C $(SolutionDir) checkout -- Setup/Components/Service.wxs</PostBuildEvent>
 	-->
   <PropertyGroup>
     <SignOutput>true</SignOutput>
+    <!-- Cert thumbprint is supplied via -p:SigningThumbprint=... (merge-safe; no hardcoded cert).
+         Pass -p:SignMachineStore=true to sign from the LocalMachine store (adds /sm). -->
+    <SignStoreArg Condition="'$(SignMachineStore)' == 'true'">/sm</SignStoreArg>
   </PropertyGroup>
   <Target Name="SignCabs">
-    <Exec Command="signtool sign /sha1 ecac9df025f5d208f6190fc4d6f9d329576598c7 /sm /tr http://timestamp.digicert.com /td sha256 /fd sha256 &quot;%(SignCabs.FullPath)&quot;" />
+    <Exec Condition="'$(SigningThumbprint)' != ''" Command="signtool sign /sha1 $(SigningThumbprint) $(SignStoreArg) /tr http://timestamp.digicert.com /td sha256 /fd sha256 &quot;%(SignCabs.FullPath)&quot;" />
   </Target>
   <Target Name="SignMsi">
-    <Exec Command="signtool sign /sha1 ecac9df025f5d208f6190fc4d6f9d329576598c7 /sm /tr http://timestamp.digicert.com /td sha256 /fd sha256 /d &quot;Safe Exam Browser&quot; &quot;%(SignMsi.FullPath)&quot;" />
+    <Exec Condition="'$(SigningThumbprint)' != ''" Command="signtool sign /sha1 $(SigningThumbprint) $(SignStoreArg) /tr http://timestamp.digicert.com /td sha256 /fd sha256 /d &quot;Elimusmart Examina&quot; &quot;%(SignMsi.FullPath)&quot;" />
   </Target>
   <PropertyGroup>
     <PreBuildEvent>set SIGN=powershell -NoProfile -NonInteractive -ExecutionPolicy Bypass -File "$(ProjectDir)Sign.ps1" -Directory

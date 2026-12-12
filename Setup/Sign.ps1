@@ -1,5 +1,5 @@
 # 
-# Copyright (c) 2026 ETH Zürich, IT Services
+# Copyright (c) 2026 ETH Zï¿½rich, IT Services
 # 
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this
@@ -14,6 +14,14 @@ param
 )
 
 $ErrorActionPreference = 'Stop'
+
+# Signing cert thumbprint comes from the SIGNING_THUMBPRINT env var (merge-safe; no
+# hardcoded certificate). If it's unset, skip signing so unsigned builds still succeed.
+if ([string]::IsNullOrWhiteSpace($env:SIGNING_THUMBPRINT))
+{
+	Write-Host "SIGNING_THUMBPRINT not set - skipping signing of '$Directory'."
+	exit 0
+}
 
 try
 {
@@ -42,15 +50,17 @@ try
 
 	try
 	{
-		$thumbprint = 'ecac9df025f5d208f6190fc4d6f9d329576598c7'
+		$thumbprint = $env:SIGNING_THUMBPRINT
 		$timestampServer = 'http://timestamp.digicert.com'
+		$storeArgs = @()
+		if ($env:SIGN_MACHINE_STORE -eq '1') { $storeArgs += '/sm' }
 
 		Push-Location -LiteralPath $root
 		[System.Environment]::CurrentDirectory = $root
 
 		Write-Host "Attempting to sign $($binaries.Count) binaries in '$root'..."
 
-		& $signtool sign /sha1 $thumbprint /sm /tr $timestampServer /td sha256 /fd sha256 $paths
+		& $signtool sign /sha1 $thumbprint @storeArgs /tr $timestampServer /td sha256 /fd sha256 $paths
 
 		if ($LASTEXITCODE -ne 0)
 		{
