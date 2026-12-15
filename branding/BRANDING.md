@@ -142,3 +142,11 @@ These encode choices only JTN can make, so the script leaves them alone:
 * **Installer licence** — `Setup/Resources/License.rtf` names Safe Exam Browser and
   ETH Zürich and links to `safeexambrowser.org`. It is the MPL-2.0 notice, so it was left
   as is; say if the link line should go.
+
+## Releases
+
+`branding/Build-Release.ps1` builds, signs and checks the three installers for a version,
+and with `-Publish` creates a draft GitHub Release. Steps for installing and releasing are in
+[signing/INSTALL-AND-RELEASE.md](./signing/INSTALL-AND-RELEASE.md); the certificate is described in
+[signing/SIGNING.md](./signing/SIGNING.md). The version is stamped for the build only, so
+`AssemblyInfo.cs` files keep following upstream.
