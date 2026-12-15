@@ -1,0 +1,56 @@
+name: Upstream Release
+
+# Proposes the merge of a new upstream Safe Exam Browser release into the branded branch.
+# It only ever pushes a work branch (upstream/<tag>) and opens a pull request for review.
+# Details: branding/BRANDING.md, "Automatic upstream release pull requests".
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Upstream release tag to merge (empty = latest stable release)"
+        required: false
+        default: ""
+  schedule:
+    - cron: "30 5 * * *"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: upstream-release
+  cancel-in-progress: false
+
+env:
+  BASE_BRANCH: branding/examina
+  UPSTREAM_REPO: SafeExamBrowser/seb-win-refactoring
+  REVIEWER: DennohDev
+
+jobs:
+  propose-merge:
+    name: Propose merge of new upstream release
+    # Rebrand.ps1 uses Windows paths.
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out the branded branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ env.BASE_BRANCH }}
+          fetch-depth: 0
+          # A release that changes workflow files can only be pushed with a personal
+          # access token that has the "workflow" scope; store it as UPSTREAM_SYNC_TOKEN.
+          token: ${{ secrets.UPSTREAM_SYNC_TOKEN || github.token }}
+
+      - name: Merge, re-apply branding, check, open pull request
+        shell: powershell
+        env:
+          GH_TOKEN: ${{ secrets.UPSTREAM_SYNC_TOKEN || github.token }}
+          RELEASE_TAG: ${{ inputs.tag }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          $arguments = @{ Base = $env:BASE_BRANCH; Upstream = $env:UPSTREAM_REPO; Reviewer = $env:REVIEWER }
+          if ($env:RELEASE_TAG) { $arguments.Tag = $env:RELEASE_TAG }
+          ./branding/Sync-Upstream.ps1 @arguments
