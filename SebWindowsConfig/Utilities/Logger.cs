@@ -61,7 +61,7 @@ namespace SebWindowsConfig.Utilities
 			}
 
 			HandleFileSize();
-			AddInformation(String.Format("SEB version: {0}", Assembly.GetExecutingAssembly().GetName().Version));
+			AddInformation(String.Format("Examina version: {0}", Assembly.GetExecutingAssembly().GetName().Version));
 		}
 
 		private static void Log(Severity severity, string message, object eventSource, Exception exception, string details = null)

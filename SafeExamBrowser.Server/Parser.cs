@@ -95,7 +95,7 @@ namespace SafeExamBrowser.Server
 
 					if (!success)
 					{
-						logger.Error("The selected SEB server instance does not support the required API version!");
+						logger.Error("The selected Examina server instance does not support the required API version!");
 					}
 				}
 			}

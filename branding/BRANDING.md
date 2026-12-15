@@ -28,9 +28,9 @@ Note the spellings above (`Seb…`, `.seb`, `safeexambrowser…`) are deliberate
 * **`Safe Exam Browser` → `Elimusmart Examina`**
 * **`SEB` (whole word only) → `Examina`** — the word boundary is ASCII-only, so `SEB`
   directly next to Japanese / Chinese characters is rebranded too
-* **Upstream links** — `safeexambrowser.org/download` → our GitHub releases;
-  `safeexambrowser.org/alliance` and `github.com/SafeExamBrowser[/seb-win-refactoring]`
-  → `github.com/jtnafrica/examina-win`
+* **Upstream links** — `safeexambrowser.org/download` → our GitHub releases; every other
+  `safeexambrowser.org/...` page (alliance, faq) and
+  `github.com/SafeExamBrowser[/seb-win-refactoring]` → `github.com/jtnafrica/examina-win`
 
 Applied to display text in:
 
@@ -40,11 +40,14 @@ Applied to display text in:
   base64 entries are skipped)
 * config-tool UI labels, tooltips, list entries (inside C# string literals only):
   `SebWindowsConfigForm.Designer.cs`, `SebWindowsConfigForm.cs`,
-  `SebWindowsConfigGUIManagement.cs`, `Controls/AdditionalResources[.Designer].cs`
+  `SebWindowsConfigGUIManagement.cs`, `Controls/AdditionalResources[.Designer].cs`,
+  and the log text in `Utilities/Logger.cs`, `Utilities/SEBConfigFileManager.cs`,
+  `Utilities/SEBProtectionController.cs`
 * hard-coded user-facing text in the application (C# string literals only):
   `SafeExamBrowser.Client/App.cs`, `SafeExamBrowser.Runtime/App.cs`,
   `SafeExamBrowser.Runtime/CompositionRoot.cs`,
-  `SafeExamBrowser.Runtime/Operations/Session/VersionRestrictionOperation.cs`,
+  `SafeExamBrowser.Runtime/Operations/Session/{VersionRestriction,RemoteSession,VirtualMachine}Operation.cs`,
+  `SafeExamBrowser.Server/Parser.cs`,
   `SafeExamBrowser.ResetUtility/Procedure/*.cs`,
   plus `SafeExamBrowser.Runtime.UnitTests/…/VersionRestrictionOperationTests.cs`, whose
   assertions quote that text
@@ -119,5 +122,8 @@ These encode choices only JTN can make, so the script leaves them alone:
   members" (only its link was repointed); JTN has no such programme.
 * **Repository docs** — `README.md` and the `.github` templates are still upstream's.
 
-The installer licence (`Setup/Resources/License.rtf`) names Safe Exam Browser and
-ETH Zürich. That is the MPL-2.0 copyright notice and stays.
+* **Installer licence** — `Setup/Resources/License.rtf` names Safe Exam Browser and
+  ETH Zürich and links to `safeexambrowser.org`. It is the MPL-2.0 notice, so it was left
+  as is; say if the link line should go.
+* **Default start URL in the config tool** — `SebWindowsConfig/SEBSettings.cs` also
+  defaults to `https://safeexambrowser.org/start`; change it together with the one above.

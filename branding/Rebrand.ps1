@@ -48,7 +48,8 @@ $TextSubs = [ordered]@{
     # purpose: .NET's \w also matches CJK letters, so "SEBが" (ja) would otherwise be skipped.
     '(?<![A-Za-z0-9_])SEB(?![A-Za-z0-9_])' = 'Examina'
     '(?i:safeexambrowser\.org/download)' = 'github.com/jtnafrica/examina-win/releases'  # point users at JTN releases
-    '(?i:safeexambrowser\.org/alliance)' = 'github.com/jtnafrica/examina-win'           # no upstream alliance page
+    # any other upstream page (alliance, faq, ...) has no JTN counterpart: point at our repository
+    '(?i:(?:www\.)?safeexambrowser\.org(?:/[\w/-]+(?:\.[\w/-]+)*)?)' = 'github.com/jtnafrica/examina-win'
     '(?i:github\.com/safeexambrowser)(?:/seb-win-refactoring)?(?![\w-])' = 'github.com/jtnafrica/examina-win'  # JTN repository
 }
 
@@ -77,12 +78,22 @@ function Save-Text([string]$path, [string]$text) {
 function Edit-CSharpStrings([string]$path) {
     if (-not (Test-Path $path)) { return }
     $orig = Read-Text $path
-    $new  = [regex]::Replace($orig, '"(?:[^"\\]|\\.)*"', {
+    # Tokenise so that quotes are paired correctly: comments and char literals are matched
+    # (and left alone) so a quote inside them cannot start a string, and verbatim strings
+    # such as @"\" end at their real closing quote.
+    $token = '//[^\r\n]*' +                              # line comment
+             '|/\*[\s\S]*?\*/' +                         # block comment
+             '|(?<verbatim>(?:\$@|@\$|@)"(?:[^"]|"")*")' + # @"..." / $@"..." (quote escaped as "")
+             '|(?<regular>\$?"(?:[^"\\\r\n]|\\.)*")' +    # "..." / $"..."
+             "|'(?:[^'\\\r\n]|\\.)+'"                    # char literal
+    $new  = [regex]::Replace($orig, $token, {
         param($m)
-        $inner = $m.Value.Substring(1, $m.Value.Length - 2)
+        if (-not ($m.Groups['verbatim'].Success -or $m.Groups['regular'].Success)) { return $m.Value }
+        $open  = $m.Value.IndexOf('"') + 1
+        $inner = $m.Value.Substring($open, $m.Value.Length - $open - 1)
         $repl  = Invoke-Subs $inner
         if ($repl -eq $inner) { return $m.Value }
-        return '"' + $repl + '"'
+        return $m.Value.Substring(0, $open) + $repl + '"'
     })
     if ($new -ne $orig) {
         $script:changed += $path
@@ -152,6 +163,9 @@ Get-ChildItem -Path (Join-Path $repo 'SebWindowsConfig') -Recurse -Filter '*.res
     'SebWindowsConfig\SebWindowsConfigGUIManagement.cs'
     'SebWindowsConfig\Controls\AdditionalResources.Designer.cs'
     'SebWindowsConfig\Controls\AdditionalResources.cs'
+    'SebWindowsConfig\Utilities\Logger.cs'                    # log text only
+    'SebWindowsConfig\Utilities\SEBConfigFileManager.cs'      # log text only
+    'SebWindowsConfig\Utilities\SEBProtectionController.cs'   # log text only
 ) | ForEach-Object { Edit-CSharpStrings (Join-Path $repo $_) }
 
 # 3b) Hard-coded user-facing text in the application itself (single-instance message box,
@@ -162,6 +176,9 @@ Get-ChildItem -Path (Join-Path $repo 'SebWindowsConfig') -Recurse -Filter '*.res
     'SafeExamBrowser.Runtime\App.cs'
     'SafeExamBrowser.Runtime\CompositionRoot.cs'
     'SafeExamBrowser.Runtime\Operations\Session\VersionRestrictionOperation.cs'
+    'SafeExamBrowser.Runtime\Operations\Session\RemoteSessionOperation.cs'      # log text only
+    'SafeExamBrowser.Runtime\Operations\Session\VirtualMachineOperation.cs'     # log text only
+    'SafeExamBrowser.Server\Parser.cs'                                           # log text only
     # its unit test asserts on the required-version text shown to the user, so it follows along
     'SafeExamBrowser.Runtime.UnitTests\Operations\Session\VersionRestrictionOperationTests.cs'
 ) | ForEach-Object { Edit-CSharpStrings (Join-Path $repo $_) }

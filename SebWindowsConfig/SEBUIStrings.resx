@@ -247,7 +247,7 @@
     <value>Wrong Password: Quitting Examina Failed</value>
   </data>
   <data name="quittingFailedReason" xml:space="preserve">
-    <value>You can only quit Examina by entering the correct quit password. Ask your exam supporter for the correct password. DO NOT RESET YOUR MACHINE! This may have undesired effects on your system's settings (see www.safeexambrowser.org/faq).</value>
+    <value>You can only quit Examina by entering the correct quit password. Ask your exam supporter for the correct password. DO NOT RESET YOUR MACHINE! This may have undesired effects on your system's settings (see github.com/jtnafrica/examina-win).</value>
   </data>
   <data name="reconfiguringLocalSettings" xml:space="preserve">
     <value>Opening Settings for Reconfiguring Client</value>
