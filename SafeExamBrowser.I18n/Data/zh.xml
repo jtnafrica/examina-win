@@ -220,7 +220,7 @@
         暂时允许轻松访问的配置。这只适用于当前运行的会话!
     </Entry>
     <Entry key="LockScreen_EaseOfAccessMessage">
-        检测到一个被禁止的Windows安全屏幕的访问方便配置。为了解锁SEB，请选择一个可用的选项并输入正确的解锁密码。
+        检测到一个被禁止的Windows安全屏幕的访问方便配置。为了解锁Examina，请选择一个可用的选项并输入正确的解锁密码。
     </Entry>
     <Entry key="LockScreen_EaseOfAccessTerminateOption">
         终止安全考试浏览器。警告：将没有可能保存数据或执行任何进一步的行动，关闭将立即启动!
@@ -229,7 +229,7 @@
         Elimusmart Examina 的运行完整性已受损！请输入正确的解锁密码以解锁 Examina。
     </Entry>
     <Entry key="LockScreen_SessionIntegrityMessage">
-        当前激活的配置或启动URL的最后一个会话没有被正确终止! 请输入正确的密码以解锁SEB。
+        当前激活的配置或启动URL的最后一个会话没有被正确终止! 请输入正确的密码以解锁Examina。
     </Entry>
     <Entry key="LockScreen_StickyKeysContinueOption">
         暂时允许粘性按键的状态。这仅适用于当前运行的会话！
@@ -340,7 +340,7 @@
         下载错误
     </Entry>
     <Entry key="MessageBox_DisplayConfigurationError">
-        不允许使用活动的显示配置。 允许使用 %%_ALLOWED_COUNT_%% 个%%_TYPE_%%显示器，但检测到 %%_INTERNAL_COUNT_%% 个内部和 %%_EXTERNAL_COUNT_%% 个外部显示器。 请查阅日志文件以获取更多信息。 SEB现在将关闭...
+        不允许使用活动的显示配置。 允许使用 %%_ALLOWED_COUNT_%% 个%%_TYPE_%%显示器，但检测到 %%_INTERNAL_COUNT_%% 个内部和 %%_EXTERNAL_COUNT_%% 个外部显示器。 请查阅日志文件以获取更多信息。 Examina现在将关闭...
     </Entry>
     <Entry key="MessageBox_DisplayConfigurationErrorTitle">
         禁止的显示配置
@@ -442,7 +442,7 @@
         重置错误
     </Entry>
     <Entry key="MessageBox_RemoteSessionNotAllowed">
-        系统似乎正在远程会话中运行。所选的配置不允许SEB在远程会话中运行。
+        系统似乎正在远程会话中运行。所选的配置不允许Examina在远程会话中运行。
     </Entry>
     <Entry key="MessageBox_RemoteSessionNotAllowedTitle">
         检测到远程会话
@@ -487,7 +487,7 @@
         Examina %%_VERSION_%% 或更新的版本
     </Entry>
     <Entry key="MessageBox_VideoProctoringDisclaimer">
-        当前会话将使用实时视频和音频流进行远程管理，并将其发送到单独配置的服务器。 向考官询问他们的隐私政策。 SEB本身不连接到任何集中式SEB代理服务器，您的考试提供商决定要使用哪个代理服务/服务器。
+        当前会话将使用实时视频和音频流进行远程管理，并将其发送到单独配置的服务器。 向考官询问他们的隐私政策。 Examina本身不连接到任何集中式Examina代理服务器，您的考试提供商决定要使用哪个代理服务/服务器。
     </Entry>
     <Entry key="MessageBox_VideoProctoringDisclaimerTitle">
         远程代理会话
@@ -502,7 +502,7 @@
         是
     </Entry>
     <Entry key="MessageBox_ZoomNotSupported">
-        所选配置要求使用 Zoom 进行远程监考，而此 Examina 版本不支持远程监考。请下载并安装考试组织者指定的 Examina 版本。由于许可问题，只有 Examina 联盟成员才能使用 Zoom 进行远程监考。有关详细信息，请参阅 https://safeexambrowser.org/alliance。
+        所选配置要求使用 Zoom 进行远程监考，而此 Examina 版本不支持远程监考。请下载并安装考试组织者指定的 Examina 版本。由于许可问题，只有 Examina 联盟成员才能使用 Zoom 进行远程监考。有关详细信息，请参阅 https://github.com/jtnafrica/examina-win。
     </Entry>
     <Entry key="MessageBox_ZoomNotSupportedTitle">
         需要放大监考

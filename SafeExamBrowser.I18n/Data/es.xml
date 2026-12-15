@@ -502,7 +502,7 @@
         Sí
     </Entry>
     <Entry key="MessageBox_ZoomNotSupported">
-        La configuración seleccionada requiere supervisión remota con Zoom, que esta versión de Examina no admite. Por favor descargue e instale la versión Examina especificada por el organizador de su examen. Debido a problemas de licencia, la supervisión remota con Zoom sólo está disponible para los miembros de Examina Alliance. Consulte https://safeexambrowser.org/alliance para obtener más información.
+        La configuración seleccionada requiere supervisión remota con Zoom, que esta versión de Examina no admite. Por favor descargue e instale la versión Examina especificada por el organizador de su examen. Debido a problemas de licencia, la supervisión remota con Zoom sólo está disponible para los miembros de Examina Alliance. Consulte https://github.com/jtnafrica/examina-win para obtener más información.
     </Entry>
     <Entry key="MessageBox_ZoomNotSupportedTitle">
         Supervisión remota con Zoom requerido

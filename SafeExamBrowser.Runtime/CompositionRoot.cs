@@ -194,7 +194,7 @@ namespace SafeExamBrowser.Runtime
 			logger.Log($"/* {appConfig.ProgramTitle}, Version {appConfig.ProgramInformationalVersion}, Build {appConfig.ProgramBuildVersion}");
 			logger.Log($"/* {appConfig.ProgramCopyright}");
 			logger.Log($"/* ");
-			logger.Log($"/* Please visit https://www.github.com/SafeExamBrowser for more information.");
+			logger.Log($"/* Please visit https://www.github.com/jtnafrica/examina-win for more information.");
 			logger.Log(string.Empty);
 			logger.Log($"# Application started at {appConfig.ApplicationStartTime:yyyy-MM-dd HH:mm:ss.fff}");
 			logger.Log($"# Running on {systemInfo.OperatingSystemInfo}");

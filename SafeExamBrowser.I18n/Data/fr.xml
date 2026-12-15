@@ -502,7 +502,7 @@
         Oui
     </Entry>
     <Entry key="MessageBox_ZoomNotSupported">
-        La configuration sélectionnée nécessite une surveillance à distance avec Zoom, que cette version Examina ne prend pas en charge. Veuillez télécharger et installer la version Examina spécifiée par votre organisateur d'examen. En raison de problèmes de licence, la surveillance à distance avec Zoom n'est disponible que pour les membres de l'Alliance Examina. Veuillez consulter le site https://safeexambrowser.org/alliance pour plus d'informations.
+        La configuration sélectionnée nécessite une surveillance à distance avec Zoom, que cette version Examina ne prend pas en charge. Veuillez télécharger et installer la version Examina spécifiée par votre organisateur d'examen. En raison de problèmes de licence, la surveillance à distance avec Zoom n'est disponible que pour les membres de l'Alliance Examina. Veuillez consulter le site https://github.com/jtnafrica/examina-win pour plus d'informations.
     </Entry>
     <Entry key="MessageBox_ZoomNotSupportedTitle">
         Surveillance à distance avec Zoom requis

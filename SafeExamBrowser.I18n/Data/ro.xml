@@ -502,7 +502,7 @@
         Da
     </Entry>
     <Entry key="MessageBox_ZoomNotSupported">
-        Configurația selectată necesită proctoring la distanță cu Zoom, ceea ce această versiune de Examina nu suportă. Descărcați și instalați versiunea Examina specificată de organizatorul examenului. Din cauza problemelor de licență, proctoring-ul la distanță cu Zoom este disponibil doar pentru membrii Examina Alliance. Vizitați https://safeexambrowser.org/alliance pentru mai multe informații.
+        Configurația selectată necesită proctoring la distanță cu Zoom, ceea ce această versiune de Examina nu suportă. Descărcați și instalați versiunea Examina specificată de organizatorul examenului. Din cauza problemelor de licență, proctoring-ul la distanță cu Zoom este disponibil doar pentru membrii Examina Alliance. Vizitați https://github.com/jtnafrica/examina-win pentru mai multe informații.
     </Entry>
     <Entry key="MessageBox_ZoomNotSupportedTitle">
         Proctoring Zoom necesar

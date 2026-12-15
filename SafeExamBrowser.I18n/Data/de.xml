@@ -529,7 +529,7 @@
         Ja
     </Entry>
     <Entry key="MessageBox_ZoomNotSupported">
-        Die gewählte Konfiguration erfordert Fernüberwachung mit Zoom, die von dieser Examina-Version nicht unterstützt wird. Bitte laden Sie die von Ihrem Prüfungsorganisator angegebene Examina-Version herunter und installieren Sie diese. Aus lizenzrechtlichen Gründen ist die Fernüberwachung mit Zoom nur für Mitglieder der Examina-Allianz verfügbar. Weitere Informationen finden Sie unter https://safeexambrowser.org/alliance.
+        Die gewählte Konfiguration erfordert Fernüberwachung mit Zoom, die von dieser Examina-Version nicht unterstützt wird. Bitte laden Sie die von Ihrem Prüfungsorganisator angegebene Examina-Version herunter und installieren Sie diese. Aus lizenzrechtlichen Gründen ist die Fernüberwachung mit Zoom nur für Mitglieder der Examina-Allianz verfügbar. Weitere Informationen finden Sie unter https://github.com/jtnafrica/examina-win.
     </Entry>
     <Entry key="MessageBox_ZoomNotSupportedTitle">
         Zoom Fernüberwachung erforderlich

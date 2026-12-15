@@ -47,7 +47,7 @@ namespace SafeExamBrowser.Runtime.UnitTests.Operations.Session
 			text = new Mock<IText>();
 
 			appConfig.ProgramBuildVersion = "3.7.1.512";
-			appConfig.ProgramInformationalVersion = "SEB 3.7.1";
+			appConfig.ProgramInformationalVersion = "Examina 3.7.1";
 			nextSession.AppConfig = appConfig;
 			nextSession.Settings = nextSettings;
 			runtimeContext.Current = default;
@@ -147,7 +147,7 @@ namespace SafeExamBrowser.Runtime.UnitTests.Operations.Session
 			AddRestriction(major: 3, minor: 7, requiresAllianceEdition: true);
 			Assert.AreEqual(OperationResult.Aborted, sut.Perform());
 
-			appConfig.ProgramInformationalVersion = "SEB 3.7.1 Alliance Edition";
+			appConfig.ProgramInformationalVersion = "Examina 3.7.1 Alliance Edition";
 			Assert.AreEqual(OperationResult.Success, sut.Perform());
 		}
 
@@ -211,7 +211,7 @@ namespace SafeExamBrowser.Runtime.UnitTests.Operations.Session
 			AddRestriction(major: 3, minor: 5, isMinimum: true, requiresAllianceEdition: true);
 			Assert.AreEqual(OperationResult.Aborted, sut.Perform());
 
-			appConfig.ProgramInformationalVersion = "SEB 3.7.1 Alliance Edition";
+			appConfig.ProgramInformationalVersion = "Examina 3.7.1 Alliance Edition";
 			Assert.AreEqual(OperationResult.Success, sut.Perform());
 		}
 
@@ -248,7 +248,7 @@ namespace SafeExamBrowser.Runtime.UnitTests.Operations.Session
 			var result = sut.Perform();
 
 			messageBox.Verify(m => m.Show(
-				It.Is<string>(message => message.Contains("SEB 3.7.1")),
+				It.Is<string>(message => message.Contains("Examina 3.7.1")),
 				It.IsAny<string>(),
 				MessageBoxAction.Ok,
 				MessageBoxIcon.Error,
@@ -265,7 +265,7 @@ namespace SafeExamBrowser.Runtime.UnitTests.Operations.Session
 			sut.Perform();
 
 			messageBox.Verify(m => m.Show(
-				It.Is<string>(message => message.Contains("SEB 4.1.2 Alliance Edition")),
+				It.Is<string>(message => message.Contains("Examina 4.1.2 Alliance Edition")),
 				It.IsAny<string>(),
 				It.IsAny<MessageBoxAction>(),
 				It.IsAny<MessageBoxIcon>(),

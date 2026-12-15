@@ -490,13 +490,13 @@ namespace SebWindowsConfig.Utilities
 			}
 			catch (CryptographicException cex)
 			{
-				Logger.AddError("Decrypting SEB config data encrypted with an identity failed with cryptographic exception:", null, cex, cex.Message);
+				Logger.AddError("Decrypting Examina config data encrypted with an identity failed with cryptographic exception:", null, cex, cex.Message);
 				MessageBox.Show(SEBUIStrings.errorDecryptingSettings, SEBUIStrings.certificateDecryptingError + cex.Message, MessageBoxButtons.OK, MessageBoxIcon.Error);
 				return null;
 			}
 			catch (Exception ex)
 			{
-				Logger.AddError("Decrypting SEB config data encrypted with an identity failed with exception:", null, ex, ex.Message);
+				Logger.AddError("Decrypting Examina config data encrypted with an identity failed with exception:", null, ex, ex.Message);
 				MessageBox.Show(SEBUIStrings.errorDecryptingSettings, SEBUIStrings.certificateDecryptingError + ex.Message, MessageBoxButtons.OK, MessageBoxIcon.Error);
 				return null;
 			}

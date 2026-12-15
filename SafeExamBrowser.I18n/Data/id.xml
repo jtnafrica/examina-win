@@ -502,7 +502,7 @@
         Ya
     </Entry>
     <Entry key="MessageBox_ZoomNotSupported">
-        Konfigurasi yang dipilih memerlukan pengawasan jarak jauh dengan Zoom, yang tidak didukung oleh versi Examina ini. Silakan unduh dan instal versi Examina yang ditentukan oleh penyelenggara ujian Anda. Karena masalah lisensi, pengawasan jarak jauh dengan Zoom hanya tersedia untuk anggota Examina Alliance. Silakan merujuk ke https://safeexambrowser.org/alliance untuk informasi lebih lanjut.
+        Konfigurasi yang dipilih memerlukan pengawasan jarak jauh dengan Zoom, yang tidak didukung oleh versi Examina ini. Silakan unduh dan instal versi Examina yang ditentukan oleh penyelenggara ujian Anda. Karena masalah lisensi, pengawasan jarak jauh dengan Zoom hanya tersedia untuk anggota Examina Alliance. Silakan merujuk ke https://github.com/jtnafrica/examina-win untuk informasi lebih lanjut.
     </Entry>
     <Entry key="MessageBox_ZoomNotSupportedTitle">
         Pemeriksaan dengan Zoom Diperlukan

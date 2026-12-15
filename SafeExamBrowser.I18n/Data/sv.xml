@@ -496,7 +496,7 @@
         Ja
     </Entry>
     <Entry key="MessageBox_ZoomNotSupported">
-        Den valda konfigurationen kräver fjärrövervakning med Zoom, vilket denna version av Examina inte stöder. Ladda ner och installera den version av Examina som angetts av din provorganisatör. Av licensskäl är fjärrövervakning med Zoom endast tillgänglig för medlemmar i Examina Alliance. Se https://safeexambrowser.org/alliance för mer information.
+        Den valda konfigurationen kräver fjärrövervakning med Zoom, vilket denna version av Examina inte stöder. Ladda ner och installera den version av Examina som angetts av din provorganisatör. Av licensskäl är fjärrövervakning med Zoom endast tillgänglig för medlemmar i Examina Alliance. Se https://github.com/jtnafrica/examina-win för mer information.
     </Entry>
     <Entry key="MessageBox_ZoomNotSupportedTitle">
         Övervakning med Zoom krävs

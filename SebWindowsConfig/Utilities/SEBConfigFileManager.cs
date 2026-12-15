@@ -104,7 +104,7 @@ namespace SebWindowsConfig.Utilities
 
 				try
 				{
-					Logger.AddInformation("Cropping config file, as this SEB version cannot process additional parts of multipart config files.");
+					Logger.AddInformation("Cropping config file, as this Examina version cannot process additional parts of multipart config files.");
 
 					byte[] dataFirstPart = new byte[sebData.Length - multipartConfigLength];
 					Buffer.BlockCopy(sebData, 0, dataFirstPart, 0, dataFirstPart.Length);
@@ -127,7 +127,7 @@ namespace SebWindowsConfig.Utilities
 				Logger.AddInformation("Custom Config File Header length: " + customHeaderLength);
 				try
 				{
-					Logger.AddInformation("Removing custom header from config file data. This SEB version cannot process this header type and will ignore it.");
+					Logger.AddInformation("Removing custom header from config file data. This Examina version cannot process this header type and will ignore it.");
 
 					byte[] customHeaderData = GetPrefixDataFromData(ref sebData, customHeaderLength);
 

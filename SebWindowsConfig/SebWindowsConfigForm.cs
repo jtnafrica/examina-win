@@ -2818,7 +2818,7 @@ namespace SebWindowsConfig
 				catch (Exception e)
 				{
 					Logger.AddWarning($"Signature for application {filename} could not be loaded! {e.Message}", exception: e);
-					MessageBox.Show(this, "The chosen application has no signature and therefore its integrity cannot be verified when SEB is running.", "Signature Load Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+					MessageBox.Show(this, "The chosen application has no signature and therefore its integrity cannot be verified when Examina is running.", "Signature Load Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
 				}
 
 				return permittedApplicationInformation;
