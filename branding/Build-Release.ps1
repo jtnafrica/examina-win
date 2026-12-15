@@ -107,6 +107,24 @@ function Set-Version([string]$platform) {
     }
 }
 
+# A release build only treats its own windows as its own when the running programs are
+# signed with one fixed certificate, written into the source as upstream's thumbprint.
+# With any other certificate the exam client closes its own windows and stops with
+# "An unrecoverable error has occurred". The thumbprint used for signing is therefore
+# written in for the build only, like the version.
+$selfCheckFile = Join-Path $repo 'SafeExamBrowser.Monitoring\Applications\ApplicationMonitor.cs'
+$upstreamThumbprint = 'ecac9df025f5d208f6190fc4d6f9d329576598c7'
+
+function Set-SelfCheckThumbprint {
+    $bytes = [System.IO.File]::ReadAllBytes($selfCheckFile)
+    $hasBom = $bytes.Length -ge 3 -and $bytes[0] -eq 0xEF -and $bytes[1] -eq 0xBB -and $bytes[2] -eq 0xBF
+    $text = [System.IO.File]::ReadAllText($selfCheckFile)
+    $found = [regex]::Matches($text, [regex]::Escape("process.Signature == `"$upstreamThumbprint`"")).Count
+    if ($found -ne 2) { throw "Expected the upstream signing thumbprint twice in ApplicationMonitor.cs, found it $found time(s). Upstream changed its self-check: update Build-Release.ps1 before releasing." }
+    $text = $text.Replace($upstreamThumbprint, $Thumbprint.ToLowerInvariant())
+    [System.IO.File]::WriteAllText($selfCheckFile, $text, $(if ($hasBom) { $utf8Bom } else { New-Object System.Text.UTF8Encoding($false) }))
+}
+
 function Invoke-MSBuild([string]$platform, [string]$project, [string]$targets, [switch]$Restore) {
     $arguments = @(
         $project, '-nologo', '-v:minimal', '-m',
@@ -148,6 +166,11 @@ function Test-MsiContent([string]$msi, [string]$platform) {
             if ($fileVersion -ne "$Version.0") { throw "$($file.Name) in the $platform installer has version '$fileVersion', expected $Version.0." }
         }
         if ($Thumbprint) {
+            # Strings in a .NET library are stored as UTF-16: search for the characters with a zero byte between them.
+            $monitoring = [System.Text.Encoding]::GetEncoding(28591).GetString([System.IO.File]::ReadAllBytes((Join-Path $app 'Application\SafeExamBrowser.Monitoring.dll')))
+            $expected = $Thumbprint.ToLowerInvariant().ToCharArray() -join "`0"
+            $original = $upstreamThumbprint.ToCharArray() -join "`0"
+            if (-not $monitoring.Contains($expected) -or $monitoring.Contains($original)) { throw "The $platform exam client would not recognise its own signature and would stop at start." }
             foreach ($file in $binaries) {
                 $signature = Get-AuthenticodeSignature $file.FullName
                 if (-not $signature.SignerCertificate -or $signature.Status -eq 'HashMismatch') { throw "$($file.Name) inside the $platform installer is not signed." }
@@ -176,6 +199,8 @@ $env:SIGNING_THUMBPRINT = $Thumbprint
 $env:SIGN_MACHINE_STORE = if ($MachineStore) { '1' } else { '' }
 
 try {
+    if ($Thumbprint) { Set-SelfCheckThumbprint }
+    else { Write-Warning 'Unsigned build: the installers are for inspection only. An unsigned release build of Examina stops at start, because it cannot recognise its own windows.' }
     foreach ($platform in 'x64', 'x86') {
         Step "Building $Version ($platform)"
         Set-Version $platform
@@ -194,6 +219,7 @@ try {
 finally {
     # Never leave the stamped versions or the generated component lists behind.
     & git checkout -- $assemblyInfos 2>$null
+    & git checkout -- $selfCheckFile 2>$null
     & git checkout -- 'Setup/Components' 2>$null
 }
 
