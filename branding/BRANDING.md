@@ -59,6 +59,25 @@ stay as upstream has them (`"SEB/<version>"` user agent, `"SEB-LMS-USER-ID"`,
 `"---SEB---"`). Add a file to the list in `Rebrand.ps1` only after checking every string
 literal in it is display text.
 
+## Default start page
+
+A bare launch (no exam, fresh profile) opens the ElimuSmart lobby,
+`https://elimusmart.com/examina`, instead of upstream's start page.
+
+**Owner: `Rebrand.ps1`** (`$StartUrl` at the top of the script), not hand-edited source.
+Upstream owns the two files that hold the default, so a hand edit would conflict or be
+lost on a merge; the script re-applies it and `-Check` guards it. It is set in:
+
+* `SafeExamBrowser.Configuration/ConfigurationData/DataValues.cs` — the application default
+* `SebWindowsConfig/SEBSettings.cs` — the config tool's default for new settings files
+
+To move the lobby, change `$StartUrl` and run the script. If upstream changes its own
+default so the script can no longer find it, the script exits with an error instead of
+reporting a clean result.
+
+An exam's settings file always carries its own start URL, so this default never affects
+a running exam or its Config Key.
+
 ## Brand assets (committed, not scripted)
 
 | Asset | Where | Notes |
@@ -114,8 +133,6 @@ upstream strings get branded automatically and you never hand-merge branding aga
 
 These encode choices only JTN can make, so the script leaves them alone:
 
-* Default **Start URL** — currently upstream `https://www.safeexambrowser.org/start`
-  (`SafeExamBrowser.Configuration/ConfigurationData/DataValues.cs`).
 * **Draft e-mail sender** — `no-reply@safeexambrowser.org` in
   `SafeExamBrowser.SystemComponents/MailClient.cs`; needs a real JTN mailbox.
 * **"Alliance" wording** — the Zoom-proctoring message still speaks of "Examina Alliance
@@ -125,5 +142,3 @@ These encode choices only JTN can make, so the script leaves them alone:
 * **Installer licence** — `Setup/Resources/License.rtf` names Safe Exam Browser and
   ETH Zürich and links to `safeexambrowser.org`. It is the MPL-2.0 notice, so it was left
   as is; say if the link line should go.
-* **Default start URL in the config tool** — `SebWindowsConfig/SEBSettings.cs` also
-  defaults to `https://safeexambrowser.org/start`; change it together with the one above.

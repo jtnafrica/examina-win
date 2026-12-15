@@ -39,6 +39,8 @@ $repo = Split-Path -Parent $PSScriptRoot
 # ---- Brand constants -------------------------------------------------------
 $ProductName = 'Elimusmart Examina'
 $Company     = 'JTN Africa'
+# Page a bare launch (no exam, fresh profile) opens: the ElimuSmart lobby.
+$StartUrl    = 'https://elimusmart.com/examina'
 
 # Ordered, case-sensitive display-text substitutions.
 # Longest / most specific first.
@@ -54,6 +56,7 @@ $TextSubs = [ordered]@{
 }
 
 $script:changed = @()
+$script:missing = @()
 
 function Invoke-Subs([string]$text) {
     foreach ($pat in $TextSubs.Keys) { $text = [regex]::Replace($text, $pat, $TextSubs[$pat]) }
@@ -210,10 +213,35 @@ Get-ChildItem -Path $repo -Recurse -Filter 'AssemblyInfo.cs' -ErrorAction Silent
         }
     }
 
+# 5) Default start page: upstream's start page -> the ElimuSmart lobby, in the application
+#    defaults and in the config tool's defaults. Only the exact upstream literal is
+#    replaced. If upstream ever changes that literal the lobby URL would silently be lost,
+#    so each file must contain the lobby URL afterwards or the run fails.
+@(
+    'SafeExamBrowser.Configuration\ConfigurationData\DataValues.cs'
+    'SebWindowsConfig\SEBSettings.cs'
+) | ForEach-Object {
+    $p = Join-Path $repo $_
+    if (Test-Path $p) {
+        $orig = Read-Text $p
+        $new  = [regex]::Replace($orig, '"https?://(?:www\.)?safeexambrowser\.org/start/?"', { param($m) '"' + $StartUrl + '"' })
+        if ($new -ne $orig) {
+            $script:changed += $p
+            if (-not $Check) { Save-Text $p $new }
+        }
+        if (-not $new.Contains('"' + $StartUrl + '"')) { $script:missing += "$_ (default start page is not $StartUrl)" }
+    }
+}
+
 # NOTE: Assembly identity (AssemblyTitle/Product = "SafeExamBrowser.*") is left to the
 # committed source on purpose - it's code/module identity, not user-visible display text.
 
 # ---- Report ----------------------------------------------------------------
+if ($script:missing.Count -gt 0) {
+    Write-Host "Branding could not be applied - fix Rebrand.ps1:" -ForegroundColor Red
+    $script:missing | ForEach-Object { Write-Host "  $_" }
+    exit 2
+}
 if ($script:changed.Count -eq 0) {
     Write-Host "Already fully branded - no changes." -ForegroundColor Green
     exit 0
