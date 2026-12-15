@@ -82,6 +82,8 @@ if (& git status --porcelain) { throw 'The working tree is not clean. Commit or 
 & powershell -NoProfile -ExecutionPolicy Bypass -File (Join-Path $repo 'branding\Rebrand.ps1') -Check | Out-Host
 if ($LASTEXITCODE -ne 0) { throw 'Rebrand.ps1 -Check is not clean. Run Rebrand.ps1 and commit before releasing.' }
 $commit = (& git rev-parse --short HEAD)
+$commitFull = (& git rev-parse HEAD)
+if ($Publish -and -not (& git branch -r --contains $commitFull)) { throw 'This commit is not pushed. Push it before publishing a release from it.' }
 
 # release\ ignores itself, so build output never shows up as a change.
 $releaseRoot = Join-Path $repo 'release'
@@ -245,7 +247,7 @@ if ($Publish) {
     $notesFile = [System.IO.Path]::GetTempFileName()
     [System.IO.File]::WriteAllText($notesFile, $notes, (New-Object System.Text.UTF8Encoding($false)))
     $assets = @(Get-ChildItem $out -File | ForEach-Object { $_.FullName })
-    & gh release create "v$Version" @assets --draft --prerelease --target $commit --title "Elimusmart Examina $Version" --notes-file $notesFile
+    & gh release create "v$Version" @assets --draft --prerelease --target $commitFull --title "Elimusmart Examina $Version" --notes-file $notesFile
     $created = $LASTEXITCODE
     Remove-Item $notesFile -Force
     if ($created -ne 0) { throw 'gh release create failed.' }
