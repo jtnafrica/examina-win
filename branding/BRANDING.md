@@ -83,7 +83,7 @@ a running exam or its Config Key.
 | Asset | Where | Notes |
 |-------|-------|-------|
 | App / file / shortcut icons | every `*.ico` (13 identical copies) | ElimuSmart lightbulb mark, frames 16/24/32/48/64/128/256 |
-| Splash image | `SafeExamBrowser.UserInterface.{Desktop,Mobile}/Images/SplashScreen.png` | 550×300, caption in Montserrat Bold, navy `#152c89` |
+| Splash image | `SafeExamBrowser.UserInterface.{Desktop,Mobile}/Images/SplashScreen.png` | 550×300, caption in Montserrat Bold, navy `#152c89`. Mark on the left, wordmark and caption top right: the area right of x=305 and below y=125 must stay empty, the app draws version and copyright text there |
 | Splash border | `…/Windows/SplashScreen.xaml` (`BorderBrush`) | navy `#152c89` — an attribute value only, layout untouched |
 | Installer art | `Setup/Resources/{Banner,Dialog}.bmp`, `SetupBundle/Resources/Logo.png` | lightbulb mark |
 
@@ -142,3 +142,11 @@ These encode choices only JTN can make, so the script leaves them alone:
 * **Installer licence** — `Setup/Resources/License.rtf` names Safe Exam Browser and
   ETH Zürich and links to `safeexambrowser.org`. It is the MPL-2.0 notice, so it was left
   as is; say if the link line should go.
+
+## Releases
+
+`branding/Build-Release.ps1` builds, signs and checks the three installers for a version,
+and with `-Publish` creates a draft GitHub Release. Steps for installing and releasing are in
+[signing/INSTALL-AND-RELEASE.md](./signing/INSTALL-AND-RELEASE.md); the certificate is described in
+[signing/SIGNING.md](./signing/SIGNING.md). The version is stamped for the build only, so
+`AssemblyInfo.cs` files keep following upstream.

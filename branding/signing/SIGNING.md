@@ -32,11 +32,18 @@ $pw = ConvertTo-SecureString "<strong-password>" -AsPlainText -Force
 Export-PfxCertificate -Cert $cert -FilePath JTNAfrica-CodeSigning.pfx -Password $pw  # PRIVATE — never commit
 ```
 
-> The current build was signed with a self-signed cert whose **public** key is
-> [`JTNAfrica-CodeSigning.cer`](./JTNAfrica-CodeSigning.cer). For production, generate a
-> fresh cert on a secure machine and guard its `.pfx`.
+> Releases from 1.0.1 are signed with the self-signed cert whose **public** half is
+> [`JTNAfrica-CodeSigning.cer`](./JTNAfrica-CodeSigning.cer) (SHA-1 thumbprint
+> `792E8FC9691631CEA610197E6534CCE8C98DB363`, valid to December 2031). It replaces the
+> earlier pilot cert `2120D06F…`, whose private key was not available; PCs that trusted
+> the old `.cer` must import this one. The private key is on the release build PC only:
+> export a password-protected `.pfx` backup and keep it out of the repo.
 
 ### 2. Build signed
+Use [`branding/Build-Release.ps1`](../Build-Release.ps1), which runs the sequence below in
+the right order and verifies every signature; see
+[INSTALL-AND-RELEASE.md](./INSTALL-AND-RELEASE.md). The manual equivalent:
+
 `signtool` must be on PATH (Windows SDK, or the `Microsoft.Windows.SDK.BuildTools` NuGet).
 Build the **whole solution per platform** (so the app compiles before signing), then the
 installers, e.g.:
@@ -73,8 +80,10 @@ unknown-publisher prompts**. On un-managed PCs, a self-signed cert is still untr
 use a purchased **EV** cert or **Azure Trusted Signing** for public distribution.
 
 ## Production options (paid, publicly trusted)
-- **EV code-signing cert** (~$250–500/yr, HSM/token) — instant SmartScreen reputation.
-- **Azure Trusted Signing** (~$10/mo, cloud) — change the signtool commands to
+- **OV or EV code-signing cert** (roughly $250–500/yr, HSM/token). Prices and SmartScreen
+  behaviour change; confirm both with the issuer before buying.
+- **Azure Trusted Signing** (~$10/mo, cloud; check that it is offered to organisations
+  registered in Kenya) — change the signtool commands to
   `/dlib <AzureCodeSigning.dll> /dmdf <metadata.json>` instead of `/sha1 <thumbprint>`.
 - For CI, use a **cloud HSM** (DigiCert KeyLocker, SSL.com eSigner, Azure Trusted Signing) —
   a USB token can't be used in cloud build agents.
