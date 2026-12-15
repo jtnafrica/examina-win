@@ -115,7 +115,7 @@
         ネットワーク認証が必要です
     </Entry>
     <Entry key="ErrorDialog_SessionStartMessage">
-        SEBが新しいセッションを開始できませんでした！詳細はログファイルを確認してください。
+        Examinaが新しいセッションを開始できませんでした！詳細はログファイルを確認してください。
     </Entry>
     <Entry key="ErrorDialog_SessionStartTitle">
         セッション開始エラー
@@ -142,7 +142,7 @@
         選択
     </Entry>
     <Entry key="ExamSelectionDialog_Title">
-        SEBサーバー試験
+        Examinaサーバー試験
     </Entry>
     <Entry key="FileSystemDialog_Cancel">
         キャンセル
@@ -184,16 +184,16 @@
         アプリケーション ["%%NAME%%"] がシステム上に見つかりませんでした！メイン実行ファイル ["%%EXECUTABLE%%"] を含むフォルダを指定してください。
     </Entry>
     <Entry key="LockScreen_ApplicationIntegrityMessage">
-        非公式なバージョンのSEBを使用しています！公式のElimusmart Examinaを使用してください。SEBのロックを解除するには、正しいロック解除パスワードを入力してください。
+        非公式なバージョンのExaminaを使用しています！公式のElimusmart Examinaを使用してください。Examinaのロックを解除するには、正しいロック解除パスワードを入力してください。
     </Entry>
     <Entry key="LockScreen_ApplicationSuspensionMessage">
-        Elimusmart Examinaが一時停止されました！SEBのロックを解除するには、正しいロック解除パスワードを入力してください。
+        Elimusmart Examinaが一時停止されました！Examinaのロックを解除するには、正しいロック解除パスワードを入力してください。
     </Entry>
     <Entry key="LockScreen_ApplicationsAllowOption">
         ブラックリストに登録されたアプリケーションを一時的に許可します。これは現在実行中のインスタンスとセッションにのみ適用されます！
     </Entry>
     <Entry key="LockScreen_ApplicationsMessage">
-        以下のブラックリストに登録されたアプリケーションが起動され、自動的に終了できませんでした！SEBのロックを解除するには、利用可能なオプションの1つを選択し、正しいロック解除パスワードを入力してください。
+        以下のブラックリストに登録されたアプリケーションが起動され、自動的に終了できませんでした！Examinaのロックを解除するには、利用可能なオプションの1つを選択し、正しいロック解除パスワードを入力してください。
     </Entry>
     <Entry key="LockScreen_ApplicationsTerminateOption">
         Elimusmart Examinaを終了します。警告: データを保存したり、その他の操作を実行する機会はなく、直ちにシャットダウンが開始されます！
@@ -202,7 +202,7 @@
         カーソル設定を一時的に許可します。これは現在実行中のセッションにのみ適用されます！
     </Entry>
     <Entry key="LockScreen_CursorMessage">
-        禁止されたカーソル設定が検出されました。SEBのロックを解除するには、利用可能なオプションの1つを選択し、正しいロック解除パスワードを入力してください。
+        禁止されたカーソル設定が検出されました。Examinaのロックを解除するには、利用可能なオプションの1つを選択し、正しいロック解除パスワードを入力してください。
     </Entry>
     <Entry key="LockScreen_CursorTerminateOption">
         Elimusmart Examinaを終了します。警告: データを保存したり、その他の操作を実行する機会はなく、直ちにシャットダウンが開始されます！
@@ -211,7 +211,7 @@
         ディスプレイ設定を一時的に許可します。これは現在実行中のセッションにのみ適用されます！
     </Entry>
     <Entry key="LockScreen_DisplayConfigurationMessage">
-        禁止されたディスプレイ設定が検出されました。SEBのロックを解除するには、利用可能なオプションの1つを選択し、正しいロック解除パスワードを入力してください。
+        禁止されたディスプレイ設定が検出されました。Examinaのロックを解除するには、利用可能なオプションの1つを選択し、正しいロック解除パスワードを入力してください。
     </Entry>
     <Entry key="LockScreen_DisplayConfigurationTerminateOption">
         Elimusmart Examinaを終了します。警告: データを保存したり、その他の操作を実行する機会はなく、直ちにシャットダウンが開始されます！
@@ -220,28 +220,28 @@
         簡単操作の設定を一時的に許可します。これは現在実行中のセッションにのみ適用されます！
     </Entry>
     <Entry key="LockScreen_EaseOfAccessMessage">
-        禁止されているWindowsセキュリティ画面における簡単操作設定(Ease of Access)が検出されました。SEBのロックを解除するには、利用可能なオプションの1つを選択し、正しいロック解除パスワードを入力してください。
+        禁止されているWindowsセキュリティ画面における簡単操作設定(Ease of Access)が検出されました。Examinaのロックを解除するには、利用可能なオプションの1つを選択し、正しいロック解除パスワードを入力してください。
     </Entry>
     <Entry key="LockScreen_EaseOfAccessTerminateOption">
         Elimusmart Examinaを終了します。警告: データを保存したり、その他の操作を実行する機会はなく、直ちにシャットダウンが開始されます！
     </Entry>
     <Entry key="LockScreen_RuntimeIntegrityMessage">
-        Elimusmart Examinaの実行時の整合性が損なわれました！SEBのロックを解除するには、正しい解除パスワードを入力してください。
+        Elimusmart Examinaの実行時の整合性が損なわれました！Examinaのロックを解除するには、正しい解除パスワードを入力してください。
     </Entry>
     <Entry key="LockScreen_SessionIntegrityMessage">
-        現在アクティブな設定または開始URLによる前回のセッションが正常に終了しませんでした！SEBのロックを解除するには、正しいパスワードを入力してください。
+        現在アクティブな設定または開始URLによる前回のセッションが正常に終了しませんでした！Examinaのロックを解除するには、正しいパスワードを入力してください。
     </Entry>
     <Entry key="LockScreen_StickyKeysContinueOption">
         固定キー機能の状態を一時的に許可します。これは現在実行中のセッションにのみ適用されます！
     </Entry>
     <Entry key="LockScreen_StickyKeysMessage">
-        禁止された固定キー機能の状態が検出されました。SEBのロックを解除するには、利用可能なオプションの1つを選択し、正しいロック解除パスワードを入力してください。
+        禁止された固定キー機能の状態が検出されました。Examinaのロックを解除するには、利用可能なオプションの1つを選択し、正しいロック解除パスワードを入力してください。
     </Entry>
     <Entry key="LockScreen_StickyKeysTerminateOption">
         Elimusmart Examinaを終了します。警告: データを保存したり、その他の操作を実行する機会はなく、直ちにシャットダウンが開始されます！
     </Entry>
     <Entry key="LockScreen_Title">
-        SEBがロックされました
+        Examinaがロックされました
     </Entry>
     <Entry key="LockScreen_UnlockButton">
         ロック解除
@@ -250,13 +250,13 @@
         Elimusmart Examinaのロックを解除します。
     </Entry>
     <Entry key="LockScreen_UserSessionMessage">
-        アクティブなユーザーが変更されたか、コンピューターがロックされました！SEBのロックを解除するには、利用可能なオプションの1つを選択し、正しいロック解除パスワードを入力してください。
+        アクティブなユーザーが変更されたか、コンピューターがロックされました！Examinaのロックを解除するには、利用可能なオプションの1つを選択し、正しいロック解除パスワードを入力してください。
     </Entry>
     <Entry key="LockScreen_UserSessionTerminateOption">
         Elimusmart Examinaを終了します。警告: データを保存したり、その他の操作を実行する機会はなく、直ちにシャットダウンが開始されます！
     </Entry>
     <Entry key="LockScreen_UserSwitchMessage">
-        アクティブなユーザーが変更されました！SEBのロックを解除するには、利用可能なオプションの1つを選択し、正しいロック解除パスワードを入力してください。
+        アクティブなユーザーが変更されました！Examinaのロックを解除するには、利用可能なオプションの1つを選択し、正しいロック解除パスワードを入力してください。
     </Entry>
     <Entry key="LogWindow_AlwaysOnTop">
         常に手前に表示
@@ -277,7 +277,7 @@
         警告: 保存されていないアプリケーションデータが失われる可能性があります！
     </Entry>
     <Entry key="MessageBox_ApplicationError">
-        回復不可能なエラーが発生しました！詳細はログファイルを確認してください。SEBは終了します...
+        回復不可能なエラーが発生しました！詳細はログファイルを確認してください。Examinaは終了します...
     </Entry>
     <Entry key="MessageBox_ApplicationErrorTitle">
         アプリケーションエラー
@@ -313,7 +313,7 @@
         ページがブロックされました
     </Entry>
     <Entry key="MessageBox_BrowserQuitUrlConfirmation">
-        ブラウザアプリケーションが終了URLを検出しました！今すぐSEBを終了しますか？
+        ブラウザアプリケーションが終了URLを検出しました！今すぐExaminaを終了しますか？
     </Entry>
     <Entry key="MessageBox_BrowserQuitUrlConfirmationTitle">
         終了URLが検出されました
@@ -322,13 +322,13 @@
         キャンセル
     </Entry>
     <Entry key="MessageBox_ClientConfigurationError">
-        ローカルクライアント設定に失敗しました！詳細はログファイルを確認してください。SEBは終了します...
+        ローカルクライアント設定に失敗しました！詳細はログファイルを確認してください。Examinaは終了します...
     </Entry>
     <Entry key="MessageBox_ClientConfigurationErrorTitle">
         設定エラー
     </Entry>
     <Entry key="MessageBox_ClientConfigurationQuestion">
-        クライアント設定が保存されました。次回SEBを起動する際に使用されます。今すぐ終了しますか？
+        クライアント設定が保存されました。次回Examinaを起動する際に使用されます。今すぐ終了しますか？
     </Entry>
     <Entry key="MessageBox_ClientConfigurationQuestionTitle">
         設定が完了しました
@@ -340,7 +340,7 @@
         ダウンロードエラー
     </Entry>
     <Entry key="MessageBox_DisplayConfigurationError">
-        現在のマルチディスプレイ設定は許可されていません。%%_ALLOWED_COUNT_%% 台の %%_TYPE_%% ディスプレイが許可されていますが、%%_INTERNAL_COUNT_%% 台の内蔵ディスプレイと %%_EXTERNAL_COUNT_%% 台の外部ディスプレイが検出されました。詳細はログファイルを確認してください。SEBは終了します…
+        現在のマルチディスプレイ設定は許可されていません。%%_ALLOWED_COUNT_%% 台の %%_TYPE_%% ディスプレイが許可されていますが、%%_INTERNAL_COUNT_%% 台の内蔵ディスプレイと %%_EXTERNAL_COUNT_%% 台の外部ディスプレイが検出されました。詳細はログファイルを確認してください。Examinaは終了します…
     </Entry>
     <Entry key="MessageBox_DisplayConfigurationErrorTitle">
         禁止されたディスプレイ設定
@@ -352,7 +352,7 @@
         内蔵または外部
     </Entry>
     <Entry key="MessageBox_DownloadNotAllowed">
-        現在のSEB設定では、ファイルのダウンロードは許可されていません。試験担当者に報告してください。
+        現在のExamina設定では、ファイルのダウンロードは許可されていません。試験担当者に報告してください。
     </Entry>
     <Entry key="MessageBox_DownloadNotAllowedTitle">
         ダウンロードは許可されていません！
@@ -370,19 +370,19 @@
         無効なパスワード
     </Entry>
     <Entry key="MessageBox_InvalidPasswordError">
-        5回以内に正しいパスワードを入力できませんでした。SEBは終了します...
+        5回以内に正しいパスワードを入力できませんでした。Examinaは終了します...
     </Entry>
     <Entry key="MessageBox_InvalidPasswordErrorTitle">
         無効なパスワード
     </Entry>
     <Entry key="MessageBox_InvalidQuitPassword">
-        SEBを終了するには、正しい終了パスワードを入力する必要があります。
+        Examinaを終了するには、正しい終了パスワードを入力する必要があります。
     </Entry>
     <Entry key="MessageBox_InvalidQuitPasswordTitle">
         無効な終了パスワード
     </Entry>
     <Entry key="MessageBox_InvalidUnlockPassword">
-        SEBのロックを解除するには、正しいパスワードを入力する必要があります。
+        Examinaのロックを解除するには、正しいパスワードを入力する必要があります。
     </Entry>
     <Entry key="MessageBox_InvalidUnlockPasswordTitle">
         無効なロック解除パスワード
@@ -412,7 +412,7 @@
         再読み込みしますか？
     </Entry>
     <Entry key="MessageBox_Quit">
-        SEBを終了しますか？
+        Examinaを終了しますか？
     </Entry>
     <Entry key="MessageBox_QuitTitle">
         終了しますか？
@@ -424,7 +424,7 @@
         終了エラー
     </Entry>
     <Entry key="MessageBox_ReconfigurationDenied">
-        SEBを再設定する権限がありません。
+        Examinaを再設定する権限がありません。
     </Entry>
     <Entry key="MessageBox_ReconfigurationDeniedTitle">
         再設定が拒否されました
@@ -436,7 +436,7 @@
         再設定エラー
     </Entry>
     <Entry key="MessageBox_RemoteSessionNotAllowed">
-        システムがリモートセッションで実行されているようです。選択された設定では、リモートセッションでのSEBの実行は許可されていません。
+        システムがリモートセッションで実行されているようです。選択された設定では、リモートセッションでのExaminaの実行は許可されていません。
     </Entry>
     <Entry key="MessageBox_RemoteSessionNotAllowedTitle">
         リモートセッションが検出されました
@@ -448,13 +448,13 @@
         画面監視付きセッション
     </Entry>
     <Entry key="MessageBox_ServiceUnavailableError">
-        SEBサービスの初期化に失敗しました！サービスは必須として設定されているため、SEBは終了します。
+        Examinaサービスの初期化に失敗しました！サービスは必須として設定されているため、Examinaは終了します。
     </Entry>
     <Entry key="MessageBox_ServiceUnavailableErrorTitle">
         サービスを利用できません
     </Entry>
     <Entry key="MessageBox_ServiceUnavailableWarning">
-        SEBサービスの初期化に失敗しました。サービスはオプションとして設定されているため、SEBは初期化を続行します。
+        Examinaサービスの初期化に失敗しました。サービスはオプションとして設定されているため、Examinaは初期化を続行します。
     </Entry>
     <Entry key="MessageBox_ServiceUnavailableWarningTitle">
         サービスを利用できません
@@ -466,28 +466,28 @@
         設定エラー
     </Entry>
     <Entry key="MessageBox_UploadNotAllowed">
-        現在のSEB設定では、ファイルのアップロードは許可されていません。試験担当者に報告してください。
+        現在のExamina設定では、ファイルのアップロードは許可されていません。試験担当者に報告してください。
     </Entry>
     <Entry key="MessageBox_UploadNotAllowedTitle">
         アップロードは許可されていません！
     </Entry>
     <Entry key="MessageBox_VersionRestrictionError">
-        インストールされているバージョン [%%_VERSION_%%] のSEBは使用できません。選択された設定では、特定のバージョン[%%_REQUIRED_VERSIONS_%%]の使用が必要です。公式Webサイト（github.com/jtnafrica/examina-win/releases）またはGitHubのSEB for Windowsリポジトリ（github.com/jtnafrica/examina-win）から必要なバージョンをダウンロードしてインストールしてください。
+        インストールされているバージョン [%%_VERSION_%%] のExaminaは使用できません。選択された設定では、特定のバージョン[%%_REQUIRED_VERSIONS_%%]の使用が必要です。公式Webサイト（github.com/jtnafrica/examina-win/releases）またはGitHubのExamina for Windowsリポジトリ（github.com/jtnafrica/examina-win）から必要なバージョンをダウンロードしてインストールしてください。
     </Entry>
     <Entry key="MessageBox_VersionRestrictionErrorTitle">
-        無効なSEBバージョン
+        無効なExaminaバージョン
     </Entry>
     <Entry key="MessageBox_VersionRestrictionMinimum">
         Examina [%%_VERSION_%%] 以降
     </Entry>
     <Entry key="MessageBox_VideoProctoringDisclaimer">
-        現在のセッションは、個別に設定されたサーバーに送信されるライブビデオおよびオーディオストリームを使用してリモート監視されます。プライバシーポリシーについては、試験監督者にお尋ねください。SEB自体は集中型のSEB監視サーバーには接続しません。どの監視サービス/サーバーを使用するかは試験提供者が決定します。
+        現在のセッションは、個別に設定されたサーバーに送信されるライブビデオおよびオーディオストリームを使用してリモート監視されます。プライバシーポリシーについては、試験監督者にお尋ねください。Examina自体は集中型のExamina監視サーバーには接続しません。どの監視サービス/サーバーを使用するかは試験提供者が決定します。
     </Entry>
     <Entry key="MessageBox_VideoProctoringDisclaimerTitle">
         リモート監視付きセッション
     </Entry>
     <Entry key="MessageBox_VirtualMachineNotAllowed">
-        このコンピューターは仮想マシンのようです。選択された設定では仮想マシンでのSEBの実行は許可されていません。
+        このコンピューターは仮想マシンのようです。選択された設定では仮想マシンでのExaminaの実行は許可されていません。
     </Entry>
     <Entry key="MessageBox_VirtualMachineNotAllowedTitle">
         仮想マシンが検出されました
@@ -496,13 +496,13 @@
         はい
     </Entry>
     <Entry key="MessageBox_ZoomNotSupported">
-        選択された設定ではZoomによるリモート監視が必要ですが、このSEBバージョンではサポートされていません。試験担当者が指定したSEBバージョンをダウンロードしてインストールしてください。ライセンスの問題により、Zoomによるリモート監視はSEBアライアンスメンバーのみが利用できます。詳細は https://safeexambrowser.org/alliance を参照してください。
+        選択された設定ではZoomによるリモート監視が必要ですが、このExaminaバージョンではサポートされていません。試験担当者が指定したExaminaバージョンをダウンロードしてインストールしてください。ライセンスの問題により、Zoomによるリモート監視はExaminaアライアンスメンバーのみが利用できます。詳細は https://github.com/jtnafrica/examina-win を参照してください。
     </Entry>
     <Entry key="MessageBox_ZoomNotSupportedTitle">
         Zoom監視が必要です
     </Entry>
     <Entry key="Notification_AboutTooltip">
-        SEBについて
+        Examinaについて
     </Entry>
     <Entry key="Notification_LogTooltip">
         アプリケーションログ
@@ -535,7 +535,7 @@
         クリップボードを終了しています
     </Entry>
     <Entry key="OperationStatus_FinalizeServer">
-        SEBサーバーを終了しています
+        Examinaサーバーを終了しています
     </Entry>
     <Entry key="OperationStatus_FinalizeServiceSession">
         サービスセッションを終了しています
@@ -568,7 +568,7 @@
         ランタイム接続を初期化しています
     </Entry>
     <Entry key="OperationStatus_InitializeServer">
-        SEBサーバーを初期化しています
+        Examinaサーバーを初期化しています
     </Entry>
     <Entry key="OperationStatus_InitializeServiceSession">
         サービスセッションを初期化しています
@@ -688,7 +688,7 @@
         パスワードが必要です
     </Entry>
     <Entry key="PasswordDialog_QuitPasswordRequired">
-        SEBを終了するには、終了パスワードを入力してください:
+        Examinaを終了するには、終了パスワードを入力してください:
     </Entry>
     <Entry key="PasswordDialog_QuitPasswordRequiredTitle">
         パスワードが必要です
@@ -730,7 +730,7 @@
         画面監視の終了処理
     </Entry>
     <Entry key="RuntimeWindow_ApplicationRunning">
-        SEBは実行中です。
+        Examinaは実行中です。
     </Entry>
     <Entry key="ServerFailureDialog_Abort">
         中止
@@ -739,13 +739,13 @@
         フォールバック
     </Entry>
     <Entry key="ServerFailureDialog_Message">
-        SEBサーバーとの通信中にエラーが発生しました。
+        Examinaサーバーとの通信中にエラーが発生しました。
     </Entry>
     <Entry key="ServerFailureDialog_Retry">
         再試行
     </Entry>
     <Entry key="ServerFailureDialog_Title">
-        SEBサーバーエラー
+        Examinaサーバーエラー
     </Entry>
     <Entry key="Shell_QuitButton">
         セッションを終了

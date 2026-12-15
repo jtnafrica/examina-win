@@ -120,5 +120,3 @@ flag). To de-risk:
 - Verify the WiX release installer actually builds here and produce the signed-package
   checklist (needs the signing cert — yours to provide).
 - Capture the 4 listing screenshots from a running build.
-- Swap the stale `SetupBundle/Resources/Logo.png` (still the old SEB globe/key) for the
-  ElimuSmart mark.

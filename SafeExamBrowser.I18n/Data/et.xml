@@ -502,7 +502,7 @@
         Jah
     </Entry>
     <Entry key="MessageBox_ZoomNotSupported">
-        Valitud seadistus nõuab Zoomi kaugkontrolli, mida Examina versioon ei toeta. Palun laadi alla ja installi eksamikorraldaja poolt määratud Examina versioon. Vastavalt litsentsitingimustele on Zoom kaugkontroll kättesaadav ainult Examina Alliance'i liikmetele. Lisateavet leiate aadressilt https://safeexambrowser.org/alliance.
+        Valitud seadistus nõuab Zoomi kaugkontrolli, mida Examina versioon ei toeta. Palun laadi alla ja installi eksamikorraldaja poolt määratud Examina versioon. Vastavalt litsentsitingimustele on Zoom kaugkontroll kättesaadav ainult Examina Alliance'i liikmetele. Lisateavet leiate aadressilt https://github.com/jtnafrica/examina-win.
     </Entry>
     <Entry key="MessageBox_ZoomNotSupportedTitle">
         Nõutav Zoomi kaugkontroll

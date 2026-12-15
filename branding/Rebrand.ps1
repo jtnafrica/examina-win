@@ -44,9 +44,12 @@ $Company     = 'JTN Africa'
 # Longest / most specific first.
 $TextSubs = [ordered]@{
     'Safe Exam Browser' = $ProductName   # full product name
-    '(?<![\w])SEB(?![\w])' = 'Examina'   # whole-word SEB only (never .seb / Seb* / safeexambrowser)
-    'safeexambrowser\.org/download' = 'github.com/jtnafrica/examina-win/releases'  # point users at JTN releases
-    'github\.com/safeexambrowser'   = 'github.com/jtnafrica/examina-win'           # JTN repository
+    # Whole-word SEB only (never .seb / Seb* / safeexambrowser). The boundary is ASCII-only on
+    # purpose: .NET's \w also matches CJK letters, so "SEBが" (ja) would otherwise be skipped.
+    '(?<![A-Za-z0-9_])SEB(?![A-Za-z0-9_])' = 'Examina'
+    '(?i:safeexambrowser\.org/download)' = 'github.com/jtnafrica/examina-win/releases'  # point users at JTN releases
+    '(?i:safeexambrowser\.org/alliance)' = 'github.com/jtnafrica/examina-win'           # no upstream alliance page
+    '(?i:github\.com/safeexambrowser)(?:/seb-win-refactoring)?(?![\w-])' = 'github.com/jtnafrica/examina-win'  # JTN repository
 }
 
 $script:changed = @()
@@ -56,13 +59,24 @@ function Invoke-Subs([string]$text) {
     return $text
 }
 
-# Rewrite display text only inside the given XML block (<value>..</value>, <Entry..>..</Entry>).
+# Read / write UTF-8 text while keeping each file's BOM exactly as upstream has it, so the
+# script produces the same bytes under Windows PowerShell 5.1 and PowerShell 7.
+function Read-Text([string]$path) {
+    return [System.IO.File]::ReadAllText($path, [System.Text.Encoding]::UTF8)
+}
+
+function Save-Text([string]$path, [string]$text) {
+    $bytes  = [System.IO.File]::ReadAllBytes($path)
+    $hasBom = $bytes.Length -ge 3 -and $bytes[0] -eq 0xEF -and $bytes[1] -eq 0xBB -and $bytes[2] -eq 0xBF
+    [System.IO.File]::WriteAllText($path, $text, (New-Object System.Text.UTF8Encoding($hasBom)))
+}
+
 # Rewrite display text only inside C# double-quoted string literals (never in code
 # identifiers). Safe for WinForms designer files: control Names like "OpenSEBFiles"
 # keep SEB embedded in word chars, so the whole-word pattern never matches them.
 function Edit-CSharpStrings([string]$path) {
     if (-not (Test-Path $path)) { return }
-    $orig = Get-Content -Raw -Encoding UTF8 $path
+    $orig = Read-Text $path
     $new  = [regex]::Replace($orig, '"(?:[^"\\]|\\.)*"', {
         param($m)
         $inner = $m.Value.Substring(1, $m.Value.Length - 2)
@@ -72,14 +86,14 @@ function Edit-CSharpStrings([string]$path) {
     })
     if ($new -ne $orig) {
         $script:changed += $path
-        if (-not $Check) { Set-Content -NoNewline -Encoding UTF8 $path $new }
+        if (-not $Check) { Save-Text $path $new }
     }
 }
 
 # Rewrite display text only inside the given XML block (<value>..</value>, <Entry..>..</Entry>).
 function Edit-Blocks([string]$path, [string]$blockRegex, [int]$innerGroup) {
     if (-not (Test-Path $path)) { return }
-    $orig = Get-Content -Raw -Encoding UTF8 $path
+    $orig = Read-Text $path
     $new  = [regex]::Replace($orig, $blockRegex, {
         param($m)
         $inner = $m.Groups[$innerGroup].Value
@@ -91,7 +105,23 @@ function Edit-Blocks([string]$path, [string]$blockRegex, [int]$innerGroup) {
 
     if ($new -ne $orig) {
         $script:changed += $path
-        if (-not $Check) { Set-Content -NoNewline -Encoding UTF8 $path $new }
+        if (-not $Check) { Save-Text $path $new }
+    }
+}
+
+# Rewrite display text only inside the listed XML attributes (installer sources). Identity
+# attributes such as the service Name="SafeExamBrowser" contain no whole-word match.
+function Edit-Attributes([string]$path, [string[]]$attributes) {
+    if (-not (Test-Path $path)) { return }
+    $orig = Read-Text $path
+    $names = ($attributes | ForEach-Object { [regex]::Escape($_) }) -join '|'
+    $new  = [regex]::Replace($orig, "(?<=\s(?:$names)=`")[^`"]*(?=`")", {
+        param($m)
+        return Invoke-Subs $m.Value
+    })
+    if ($new -ne $orig) {
+        $script:changed += $path
+        if (-not $Check) { Save-Text $path $new }
     }
 }
 
@@ -107,9 +137,43 @@ Get-ChildItem -Path (Join-Path $repo 'SebWindowsConfig') -Filter 'SEBUIStrings*.
     Edit-Blocks $_.FullName '(?s)<value>(.*?)</value>' 1
 }
 
+# 2b) Legacy config tool form resources: plain string <data> values only. Entries that carry
+#     a type= / mimetype= attribute (sizes, points, base64 images) are never touched.
+Get-ChildItem -Path (Join-Path $repo 'SebWindowsConfig') -Recurse -Filter '*.resx' -ErrorAction SilentlyContinue |
+    Where-Object { $_.Name -notlike 'SEBUIStrings*.resx' -and $_.FullName -notmatch '\\(bin|obj|Properties)\\' } | ForEach-Object {
+        Edit-Blocks $_.FullName '(?s)(<data\s+name="[^"]*"(?:\s+xml:space="preserve")?\s*>\s*<value>)(.*?)(</value>)' 2
+    }
+
 # 3) Legacy config tool WinForms UI (control labels, tooltips, status bar) - string literals only.
-Edit-CSharpStrings (Join-Path $repo 'SebWindowsConfig\SebWindowsConfigForm.Designer.cs')
-Edit-CSharpStrings (Join-Path $repo 'SebWindowsConfig\SebWindowsConfigForm.cs')
+#    Deliberately an explicit list: other files hold protocol constants such as "---SEB---".
+@(
+    'SebWindowsConfig\SebWindowsConfigForm.Designer.cs'
+    'SebWindowsConfig\SebWindowsConfigForm.cs'
+    'SebWindowsConfig\SebWindowsConfigGUIManagement.cs'
+    'SebWindowsConfig\Controls\AdditionalResources.Designer.cs'
+    'SebWindowsConfig\Controls\AdditionalResources.cs'
+) | ForEach-Object { Edit-CSharpStrings (Join-Path $repo $_) }
+
+# 3b) Hard-coded user-facing text in the application itself (single-instance message box,
+#     required-version list, log header, Reset Utility console). Explicit list again, so
+#     protocol strings elsewhere ("SEB/<version>" user agent, "SEB-LMS-USER-ID") stay intact.
+@(
+    'SafeExamBrowser.Client\App.cs'
+    'SafeExamBrowser.Runtime\App.cs'
+    'SafeExamBrowser.Runtime\CompositionRoot.cs'
+    'SafeExamBrowser.Runtime\Operations\Session\VersionRestrictionOperation.cs'
+    # its unit test asserts on the required-version text shown to the user, so it follows along
+    'SafeExamBrowser.Runtime.UnitTests\Operations\Session\VersionRestrictionOperationTests.cs'
+) | ForEach-Object { Edit-CSharpStrings (Join-Path $repo $_) }
+Get-ChildItem -Path (Join-Path $repo 'SafeExamBrowser.ResetUtility\Procedure') -Filter '*.cs' -ErrorAction SilentlyContinue | ForEach-Object {
+    Edit-CSharpStrings $_.FullName
+}
+
+# 3c) Installer display text: exit-dialog note, file-type description, shortcut and feature names.
+Get-ChildItem -Path (Join-Path $repo 'Setup'), (Join-Path $repo 'Setup\Components'), (Join-Path $repo 'SetupBundle') -File -ErrorAction SilentlyContinue |
+    Where-Object { $_.Extension -in '.wxs', '.xslt' } | ForEach-Object {
+        Edit-Attributes $_.FullName @('Description', 'Value', 'Title', 'Name', 'DisplayName')
+    }
 
 # 4) Assembly copyright: keep the upstream ETH Zürich attribution (MPL requirement) and
 #    append JTN Africa. Idempotent - only appends when JTN isn't already present, and
@@ -117,7 +181,7 @@ Edit-CSharpStrings (Join-Path $repo 'SebWindowsConfig\SebWindowsConfigForm.cs')
 Get-ChildItem -Path $repo -Recurse -Filter 'AssemblyInfo.cs' -ErrorAction SilentlyContinue |
     Where-Object { $_.FullName -notmatch '\\(bin|obj|packages|\.vs)\\' } | ForEach-Object {
         $p = $_.FullName
-        $orig = Get-Content -Raw -Encoding UTF8 $p
+        $orig = Read-Text $p
         $new = [regex]::Replace($orig, '(?m)^(\[assembly:\s*AssemblyCopyright\(")(.*?)("\)\])', {
             param($m)
             if ($m.Groups[2].Value -match 'JTN Africa') { return $m.Value }
@@ -125,7 +189,7 @@ Get-ChildItem -Path $repo -Recurse -Filter 'AssemblyInfo.cs' -ErrorAction Silent
         })
         if ($new -ne $orig) {
             $script:changed += $p
-            if (-not $Check) { Set-Content -NoNewline -Encoding UTF8 $p $new }
+            if (-not $Check) { Save-Text $p $new }
         }
     }
 

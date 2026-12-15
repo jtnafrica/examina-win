@@ -7,7 +7,7 @@
         mc:Ignorable="d"
         Title="SplashScreen" Background="White" Height="200" Width="350" WindowStyle="None" WindowStartupLocation="CenterScreen"
         Cursor="Wait" Icon="../Images/SafeExamBrowser.ico" ResizeMode="NoResize" Topmost="True">
-    <Border BorderBrush="DodgerBlue" BorderThickness="1">
+    <Border BorderBrush="#152c89" BorderThickness="1">
         <Grid>
             <Grid.RowDefinitions>
                 <RowDefinition Height="*" />

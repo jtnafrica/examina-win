@@ -502,7 +502,7 @@
         Si
     </Entry>
     <Entry key="MessageBox_ZoomNotSupported">
-        La configurazione selezionata richiede il proctoring remoto con Zoom, che questa versione di Examina non supporta. Scaricare e installare la versione Examina specificata dall'organizzatore dell'esame. A causa di problemi di licenza, il proctoring remoto con Zoom è disponibile solo per i membri di Examina Alliance. Per ulteriori informazioni, consultare il sito https://safeexambrowser.org/alliance.
+        La configurazione selezionata richiede il proctoring remoto con Zoom, che questa versione di Examina non supporta. Scaricare e installare la versione Examina specificata dall'organizzatore dell'esame. A causa di problemi di licenza, il proctoring remoto con Zoom è disponibile solo per i membri di Examina Alliance. Per ulteriori informazioni, consultare il sito https://github.com/jtnafrica/examina-win.
     </Entry>
     <Entry key="MessageBox_ZoomNotSupportedTitle">
         È richiesta il proctoring remoto con Zoom

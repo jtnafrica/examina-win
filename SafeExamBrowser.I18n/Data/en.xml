@@ -529,7 +529,7 @@
         Yes
     </Entry>
     <Entry key="MessageBox_ZoomNotSupported">
-        The selected configuration requires remote proctoring with Zoom, which this Examina version does not support. Please download and install the Examina version specified by your exam organizer. Due to licensing issues, remote proctoring with Zoom is only available for Examina Alliance members. Please refer to https://safeexambrowser.org/alliance for more information.
+        The selected configuration requires remote proctoring with Zoom, which this Examina version does not support. Please download and install the Examina version specified by your exam organizer. Due to licensing issues, remote proctoring with Zoom is only available for Examina Alliance members. Please refer to https://github.com/jtnafrica/examina-win for more information.
     </Entry>
     <Entry key="MessageBox_ZoomNotSupportedTitle">
         Zoom Proctoring Required

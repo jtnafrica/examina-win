@@ -26,14 +26,48 @@ Note the spellings above (`Seb…`, `.seb`, `safeexambrowser…`) are deliberate
 ## What IS rebranded
 
 * **`Safe Exam Browser` → `Elimusmart Examina`**
-* **`SEB` (whole word only) → `Examina`**
+* **`SEB` (whole word only) → `Examina`** — the word boundary is ASCII-only, so `SEB`
+  directly next to Japanese / Chinese characters is rebranded too
+* **Upstream links** — `safeexambrowser.org/download` → our GitHub releases;
+  `safeexambrowser.org/alliance` and `github.com/SafeExamBrowser[/seb-win-refactoring]`
+  → `github.com/jtnafrica/examina-win`
 
 Applied to display text in:
 
 * `SafeExamBrowser.I18n/Data/*.xml` — runtime localization (`<Entry>` text)
 * `SebWindowsConfig/SEBUIStrings*.resx` — config-tool dialog strings (`<value>` text)
-* `SebWindowsConfig/SebWindowsConfigForm.Designer.cs` + `SebWindowsConfigForm.cs`
-  — config-tool UI labels, tooltips, status bar (inside C# string literals only)
+* every other `SebWindowsConfig/**/*.resx` — plain string `<data>` values only (typed /
+  base64 entries are skipped)
+* config-tool UI labels, tooltips, list entries (inside C# string literals only):
+  `SebWindowsConfigForm.Designer.cs`, `SebWindowsConfigForm.cs`,
+  `SebWindowsConfigGUIManagement.cs`, `Controls/AdditionalResources[.Designer].cs`
+* hard-coded user-facing text in the application (C# string literals only):
+  `SafeExamBrowser.Client/App.cs`, `SafeExamBrowser.Runtime/App.cs`,
+  `SafeExamBrowser.Runtime/CompositionRoot.cs`,
+  `SafeExamBrowser.Runtime/Operations/Session/VersionRestrictionOperation.cs`,
+  `SafeExamBrowser.ResetUtility/Procedure/*.cs`,
+  plus `SafeExamBrowser.Runtime.UnitTests/…/VersionRestrictionOperationTests.cs`, whose
+  assertions quote that text
+* installer display attributes (`Description`, `Value`, `Title`, `Name`, `DisplayName`)
+  in `Setup/*.wxs`, `Setup/Components/*.xslt`, `SetupBundle/*.wxs`
+
+The C# lists are explicit on purpose. Files outside them hold protocol strings that must
+stay as upstream has them (`"SEB/<version>"` user agent, `"SEB-LMS-USER-ID"`,
+`"---SEB---"`). Add a file to the list in `Rebrand.ps1` only after checking every string
+literal in it is display text.
+
+## Brand assets (committed, not scripted)
+
+| Asset | Where | Notes |
+|-------|-------|-------|
+| App / file / shortcut icons | every `*.ico` (13 identical copies) | ElimuSmart lightbulb mark, frames 16/24/32/48/64/128/256 |
+| Splash image | `SafeExamBrowser.UserInterface.{Desktop,Mobile}/Images/SplashScreen.png` | 550×300, caption in Montserrat Bold, navy `#152c89` |
+| Splash border | `…/Windows/SplashScreen.xaml` (`BorderBrush`) | navy `#152c89` — an attribute value only, layout untouched |
+| Installer art | `Setup/Resources/{Banner,Dialog}.bmp`, `SetupBundle/Resources/Logo.png` | lightbulb mark |
+
+Only the lightbulb mark is used. Palette: navy `#152c89`, Smart-orange, Elimu-green.
+Montserrat is used inside the artwork only; the application keeps upstream's system
+fonts so the window layout stays byte-compatible with upstream.
 
 Assembly `AssemblyCompany` is set to `JTN Africa` in the committed source.
 `AssemblyTitle`/`AssemblyProduct` keep upstream's per-assembly identity
@@ -79,6 +113,11 @@ These encode choices only JTN can make, so the script leaves them alone:
 
 * Default **Start URL** — currently upstream `https://www.safeexambrowser.org/start`
   (`SafeExamBrowser.Configuration/ConfigurationData/DataValues.cs`).
-* **External links** in a few runtime strings: `safeexambrowser.org/download`,
-  `github.com/safeexambrowser`, `safeexambrowser.org/alliance`.
-* **Copyright / attribution** wording (keep MPL-2.0 notice, add JTN).
+* **Draft e-mail sender** — `no-reply@safeexambrowser.org` in
+  `SafeExamBrowser.SystemComponents/MailClient.cs`; needs a real JTN mailbox.
+* **"Alliance" wording** — the Zoom-proctoring message still speaks of "Examina Alliance
+  members" (only its link was repointed); JTN has no such programme.
+* **Repository docs** — `README.md` and the `.github` templates are still upstream's.
+
+The installer licence (`Setup/Resources/License.rtf`) names Safe Exam Browser and
+ETH Zürich. That is the MPL-2.0 copyright notice and stays.

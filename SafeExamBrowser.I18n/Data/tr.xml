@@ -502,7 +502,7 @@
         Evet
     </Entry>
     <Entry key="MessageBox_ZoomNotSupported">
-        Seçilen yapılandırma Zoom ile uzaktan gözetim gerektiriyor, ancak bu Examina sürümü bunu desteklemiyor. Lütfen sınav düzenleyicinizin belirttiği Examina sürümünü indirip yükleyin. Lisans sorunları nedeniyle Zoom ile uzaktan gözetim yalnızca Examina Alliance üyelerine açıktır. Daha fazla bilgi için https://safeexambrowser.org/alliance adresine bakın.
+        Seçilen yapılandırma Zoom ile uzaktan gözetim gerektiriyor, ancak bu Examina sürümü bunu desteklemiyor. Lütfen sınav düzenleyicinizin belirttiği Examina sürümünü indirip yükleyin. Lisans sorunları nedeniyle Zoom ile uzaktan gözetim yalnızca Examina Alliance üyelerine açıktır. Daha fazla bilgi için https://github.com/jtnafrica/examina-win adresine bakın.
     </Entry>
     <Entry key="MessageBox_ZoomNotSupportedTitle">
         Zoom Gözetimi Gerekli
