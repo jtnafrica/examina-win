@@ -83,7 +83,7 @@ a running exam or its Config Key.
 | Asset | Where | Notes |
 |-------|-------|-------|
 | App / file / shortcut icons | every `*.ico` (13 identical copies) | ElimuSmart lightbulb mark, frames 16/24/32/48/64/128/256 |
-| Splash image | `SafeExamBrowser.UserInterface.{Desktop,Mobile}/Images/SplashScreen.png` | 550×300, caption in Montserrat Bold, navy `#152c89` |
+| Splash image | `SafeExamBrowser.UserInterface.{Desktop,Mobile}/Images/SplashScreen.png` | 550×300, caption in Montserrat Bold, navy `#152c89`. Mark on the left, wordmark and caption top right: the area right of x=305 and below y=125 must stay empty, the app draws version and copyright text there |
 | Splash border | `…/Windows/SplashScreen.xaml` (`BorderBrush`) | navy `#152c89` — an attribute value only, layout untouched |
 | Installer art | `Setup/Resources/{Banner,Dialog}.bmp`, `SetupBundle/Resources/Logo.png` | lightbulb mark |
 
